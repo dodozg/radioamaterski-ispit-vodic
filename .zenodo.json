@@ -1,0 +1,23 @@
+{
+  "title": "Radioamaterski ispit: vizualni vodič (Hrvatska, 9A — P i A razred)",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (P i A razred) prema Pravilniku NN 150/22, CEPT T/R 61-02 (HAREC) i ERC Report 32. Izrađen u Typstu s čistim vektorskim SVG shemama, 100 ispitnih pitanja i 16 referentnih kartica.",
+  "license": "cc-by-4.0",
+  "language": "hrv",
+  "keywords": [
+    "radioamaterizam",
+    "radioamaterski ispit",
+    "9A",
+    "Hrvatska",
+    "NN 150/22",
+    "CEPT HAREC",
+    "ERC Report 32",
+    "amateur radio"
+  ],
+  "creators": [
+    {
+      "name": "Domagoj (dodozg)"
+    }
+  ]
+}
