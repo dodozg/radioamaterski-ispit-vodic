@@ -12,11 +12,12 @@ Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i
 - **Dodatak B:** 16 referentnih A6 kartica spremnih za ispis i izrezivanje.
 
 ## Struktura projekta
-- `Radioamaterski-ispit-vizualni-vodic-9A.pdf` — gotov, preveden PDF priručnik (59 stranica)
-- `knjiga.typ` — glavna Typst datoteka koja spaja sva poglavlja
+- `Radioamaterski-ispit-vizualni-vodic-9A.pdf` — glavni vizualni priručnik (59 stranica)
+- `Zbirka-sluzbenih-pitanja-P-i-A.pdf` — prateća zbirka svih 384 jedinstvenih službenih pitanja (P i A razred) s ključem odgovora (29 stranica)
+- `knjiga.typ` / `zbirka.typ` — glavne Typst datoteke
 - `template.typ` — dizajnerski sustav (paleta boja, oznake razreda, okviri)
-- `poglavlja/` — uvod, 7 poglavlja, Dodatak A (pitanja) i Dodatak B (kartice)
-- `slike/` — sve vektorske SVG sheme
+- `poglavlja/` — uvod, 7 poglavlja, Dodatak A (100 pitanja + simulacija) i Dodatak B (16 kartica)
+- `slike/` i `slike_zbirka/` — vektorske SVG sheme i crteži za ispitna pitanja
 - `fonts/` — ugrađeni fontovi (`Inter` i `JetBrains Mono`)
 
 ## Kako prevesti PDF lokalno
@@ -24,6 +25,7 @@ Potreban je [Typst](https://typst.app/):
 
 ```powershell
 typst compile --font-path fonts knjiga.typ Radioamaterski-ispit-vizualni-vodic-9A.pdf
+typst compile --font-path fonts zbirka.typ Zbirka-sluzbenih-pitanja-P-i-A.pdf
 ```
 
 ## Licenca i citiranje
