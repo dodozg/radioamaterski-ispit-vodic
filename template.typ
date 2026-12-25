@@ -44,7 +44,7 @@
 }
 
 // Naslovnica knjige
-#let naslovnica(naslov: "", podnaslov: "", izdanje: "Izdanje 2027. · Prema Pravilniku NN 150/22 i ispitnom programu HRS-a · Licenca: CC BY 4.0") = {
+#let naslovnica(naslov: "", podnaslov: "", izdanje: "Izdanje 2027. · NN 150/22 & HRS · CC BY 4.0 · DOI: 10.5281/zenodo.25639855") = {
   set page(margin: 0mm, footer: none)
   box(width: 100%, height: 100%, fill: c-tekst)[
     #place(top + left, rect(width: 100%, height: 14mm, fill: c-p))

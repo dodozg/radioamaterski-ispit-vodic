@@ -1,7 +1,7 @@
 # Radioamaterski ispit: vizualni vodič (9A)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-<!-- Nakon aktivacije Zenodo integracije ovdje dodaj Zenodo DOI značku -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25639855.svg)](https://doi.org/10.5281/zenodo.25639855)
 
 Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i **A razred**) prema važećem **Pravilniku o amaterskim radijskim komunikacijama (NN 150/22)**, CEPT preporuci **T/R 61-02 (HAREC)** i **ERC Report 32**.
 
@@ -29,5 +29,7 @@ typst compile --font-path fonts knjiga.typ Radioamaterski-ispit-vizualni-vodic-9
 ## Licenca i citiranje
 Ovaj priručnik objavljen je pod licencom **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)** — slobodno ga dijeli, ispisuj i prilagođavaj uz navođenje izvora.
 
-Metapodaci za citiranje i automatsku dodjelu DOI oznake putem servisa **Zenodo** nalaze se u datotekama `CITATION.cff` i `.zenodo.json`.
+**DOI:** [10.5281/zenodo.25639855](https://doi.org/10.5281/zenodo.25639855)
+
+Metapodaci za citiranje nalaze se u datotekama `CITATION.cff` i `.zenodo.json`.
 
