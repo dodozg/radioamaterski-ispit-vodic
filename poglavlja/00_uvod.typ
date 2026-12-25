@@ -44,6 +44,12 @@
   *Službeni ispit u RH (HRS / HAKOM 2026.):* tri cjeline — *(a) Tehnički sadržaj*, *(b) Propisi* i *(c) Operativna pravila*. *P razred:* 60 pitanja (20+20+20), 3×30 min, prolaz *≥ 60% iz svakog područja*, *besplatno (0 €)*. *A razred:* 80 pitanja (40+20+20), 45+30+30 min, prolaz *≥ 70% iz svakog područja*, naknada *30 €* (popravni *11 €*; −30% za HRVI i osobe s invaliditetom). Maloljetnici (< 18 g.) prilažu odobrenje roditelja; kod pada ponovno se rješavaju sva tri područja (najranije nakon 2 mj.).
 ]
 
+#v(6pt)
+#block(width: 100%, fill: c-bg, stroke: 0.5pt + c-border, radius: 4pt, inset: (x: 8pt, y: 5pt))[
+  #set text(size: 7.5pt, fill: c-muted)
+  *Impresum:* Autor i urednik: *Domagoj Zoričić* · Izdanje 2027. · Priprema i prijelom: Typst + SVG (uz podršku AI alata) · Izvori: Pravilnik NN 150/22, HRS, HAKOM · Licenca: *CC BY 4.0* · DOI: `10.5281/zenodo.25639855`.
+]
+
 #pagebreak()
 
 // --- STRANICA 3: KAKO KORISTITI OVU KNJIGU ---

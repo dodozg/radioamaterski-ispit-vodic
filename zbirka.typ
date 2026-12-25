@@ -3,7 +3,7 @@
 
 #set document(
   title: "Zbirka službenih radioamaterskih ispitnih pitanja (P i A razred)",
-  author: "9A Vizualna edicija",
+  author: "Domagoj Zoričić",
 )
 #set page(
   paper: "a4",
@@ -87,7 +87,7 @@
 ]
 #v(8pt)
 #okvir-primjer(naslov: "Licenca i napomena o izvoru")[
-  Službena ispitna pitanja temelje se na javno dostupnim ispitnim programima i materijalima Hrvatskog radioamaterskog saveza (HRS) i HAKOM-a (*Pravilnik o amaterskim radijskim komunikacijama, NN 150/22*). Prijelom, dizajn, organizacija zbirke i prateći priručnik objavljeni su pod licencom *Creative Commons Attribution 4.0 International (CC BY 4.0)* · *DOI: 10.5281/zenodo.25639855*.
+  Službena ispitna pitanja temelje se na javno dostupnim ispitnim programima i materijalima Hrvatskog radioamaterskog saveza (HRS) i HAKOM-a (*Pravilnik o amaterskim radijskim komunikacijama, NN 150/22*). Autor i urednik izdanja: *Domagoj Zoričić*. Prijelom, dizajn i organizacija zbirke objavljeni su pod licencom *Creative Commons Attribution 4.0 International (CC BY 4.0)* · *DOI: 10.5281/zenodo.25639855*.
 ]
 #pagebreak()
 

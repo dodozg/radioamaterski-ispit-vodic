@@ -16,7 +16,7 @@
 #let postavi-dokument(doc) = {
   set document(
     title: "Radioamaterski ispit: vizualni vodič",
-    author: "9A Vizualna edicija",
+    author: "Domagoj Zoričić",
   )
   set page(
     paper: "a4",
@@ -44,7 +44,7 @@
 }
 
 // Naslovnica knjige
-#let naslovnica(naslov: "", podnaslov: "", izdanje: "Izdanje 2027. · NN 150/22 & HRS · CC BY 4.0 · DOI: 10.5281/zenodo.25639855") = {
+#let naslovnica(naslov: "", podnaslov: "", autor: "Domagoj Zoričić", izdanje: "Izdanje 2027. · NN 150/22 & HRS · CC BY 4.0 · DOI: 10.5281/zenodo.25639855") = {
   set page(margin: 0mm, footer: none)
   box(width: 100%, height: 100%, fill: c-tekst)[
     #place(top + left, rect(width: 100%, height: 14mm, fill: c-p))
@@ -63,10 +63,14 @@
       #line(length: 62mm, stroke: 3pt + c-a)
       #v(14pt)
       #text(fill: rgb("#CBD5E1"), size: 13.5pt)[#podnaslov]
+      #v(14pt)
+      #text(fill: rgb("#94A3B8"), size: 9pt, tracking: 0.8pt)[AUTOR I UREDNIK]\
+      #v(2pt)
+      #text(fill: white, size: 13pt, weight: "bold")[#autor]
     ])
 
     // Dekorativna vektorska traka spektra na naslovnici
-    #place(top + left, dx: 20mm, dy: 148mm, block(width: 170mm)[
+    #place(top + left, dx: 20mm, dy: 170mm, block(width: 170mm)[
       #grid(
         columns: (1fr, 1fr, 1fr, 1fr),
         gutter: 8pt,

@@ -33,6 +33,7 @@ typst compile --font-path fonts zbirka_rijeseno.typ Zbirka-sluzbenih-pitanja-P-i
 ## Licenca i citiranje
 Ovaj priručnik objavljen je pod licencom **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)** — slobodno ga dijeli, ispisuj i prilagođavaj uz navođenje izvora.
 
+**Autor i urednik:** Domagoj Zoričić  
 **DOI:** [10.5281/zenodo.25639855](https://doi.org/10.5281/zenodo.25639855)
 
 Metapodaci za citiranje nalaze se u datotekama `CITATION.cff` i `.zenodo.json`.
