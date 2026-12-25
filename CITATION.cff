@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Ako koristiš ili citiraš ovaj priručnik, molimo navedi sljedeće podatke."
 title: "Radioamaterski ispit: vizualni vodič (Hrvatska, 9A — P i A razred)"
 type: book
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-25"
 license: CC-BY-4.0
 repository-code: "https://github.com/dodozg/radioamaterski-ispit-vodic"
