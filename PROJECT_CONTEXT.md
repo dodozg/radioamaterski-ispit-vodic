@@ -24,5 +24,5 @@
 
 ## Naredba za kompilaciju
 ```powershell
-typst compile --font-path fonts knjiga.typ
+typst compile --font-path fonts knjiga.typ Radioamaterski-ispit-vizualni-vodic-9A.pdf
 ```

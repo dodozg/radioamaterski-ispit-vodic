@@ -12,7 +12,7 @@ Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i
 - **Dodatak B:** 16 referentnih A6 kartica spremnih za ispis i izrezivanje.
 
 ## Struktura projekta
-- `knjiga.pdf` — gotov, preveden PDF priručnik (59 stranica)
+- `Radioamaterski-ispit-vizualni-vodic-9A.pdf` — gotov, preveden PDF priručnik (59 stranica)
 - `knjiga.typ` — glavna Typst datoteka koja spaja sva poglavlja
 - `template.typ` — dizajnerski sustav (paleta boja, oznake razreda, okviri)
 - `poglavlja/` — uvod, 7 poglavlja, Dodatak A (pitanja) i Dodatak B (kartice)
@@ -23,7 +23,7 @@ Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i
 Potreban je [Typst](https://typst.app/):
 
 ```powershell
-typst compile --font-path fonts knjiga.typ
+typst compile --font-path fonts knjiga.typ Radioamaterski-ispit-vizualni-vodic-9A.pdf
 ```
 
 ## Licenca i citiranje
