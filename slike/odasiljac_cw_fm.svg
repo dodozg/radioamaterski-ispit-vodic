@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 268" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <!-- GORNJI RED: CW ODAŠILJAČ -->
+  <rect x="6" y="6" width="768" height="118" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">A) CW ODAŠILJAČ (TELEGRAFIJA, A1A) — PRSTOM PO SIGNALU 1 → 5</text>
+
+  <rect x="24" y="46" width="104" height="54" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="76" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">1. Oscilator</text>
+  <text x="76" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">stvara stabilan f₀</text>
+  <line x1="128" y1="73" x2="156" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="160" y="46" width="108" height="54" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="214" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">2. Odvojni st.</text>
+  <text x="214" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">(buffer) štiti f₀</text>
+  <line x1="268" y1="73" x2="296" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="300" y="46" width="108" height="54" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="354" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">3. Umnoživač</text>
+  <text x="354" y="83" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#0F172A">f_iz = n · f₀</text>
+  <line x1="408" y1="73" x2="436" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="440" y="46" width="114" height="54" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="497" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">4. Izlazno pojačalo</text>
+  <text x="497" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">klasa C (puna snaga)</text>
+  <line x1="554" y1="73" x2="582" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="586" y="46" width="112" height="54" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="642" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B91C1C">5. LPF filtar</text>
+  <text x="642" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">guši harmonike</text>
+  <line x1="698" y1="73" x2="728" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+  <!-- Antena -->
+  <line x1="742" y1="90" x2="742" y2="54" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="730" y1="54" x2="742" y2="70" stroke="#0F172A" stroke-width="2"/>
+  <line x1="754" y1="54" x2="742" y2="70" stroke="#0F172A" stroke-width="2"/>
+  <text x="742" y="106" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#0F172A">ANT</text>
+
+  <!-- Taster -->
+  <text x="354" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#D97706">↑ Telegrafski taster uključuje/isključuje pobudu (sklop 2/3/4)</text>
+
+  <!-- DONJI RED: FM ODAŠILJAČ -->
+  <rect x="6" y="138" width="768" height="124" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="159" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">B) FM ODAŠILJAČ (FONIJA, F3E) — GOVOR MIJENJA FREKVENCIJU</text>
+
+  <rect x="24" y="178" width="94" height="54" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="71" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">1. Mikrofon</text>
+  <text x="71" y="215" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">NF govorni signal</text>
+  <line x1="118" y1="205" x2="144" y2="205" stroke="#15803D" stroke-width="2" marker-end="url(#arr-ok)"/>
+
+  <rect x="148" y="178" width="118" height="54" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="207" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">2. FM modulator</text>
+  <text x="207" y="215" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">+ oscilator (VCO)</text>
+  <line x1="266" y1="205" x2="294" y2="205" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="298" y="178" width="114" height="54" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="355" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">3. Umnoživač</text>
+  <text x="355" y="215" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#0F172A">Δf_iz = n · Δf_ul</text>
+  <line x1="412" y1="205" x2="438" y2="205" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="442" y="178" width="112" height="54" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="498" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">4. Izlazno pojačalo</text>
+  <text x="498" y="215" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">klasa C (učinkovito)</text>
+  <line x1="554" y1="205" x2="582" y2="205" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="586" y="178" width="112" height="54" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="642" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B91C1C">5. LPF filtar</text>
+  <text x="642" y="215" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">čist izlazni signal</text>
+  <line x1="698" y1="205" x2="728" y2="205" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+  <!-- Antena -->
+  <line x1="742" y1="222" x2="742" y2="186" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="730" y1="186" x2="742" y2="202" stroke="#0F172A" stroke-width="2"/>
+  <line x1="754" y1="186" x2="742" y2="202" stroke="#0F172A" stroke-width="2"/>
+  <text x="742" y="238" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#0F172A">ANT</text>
+
+  <text x="390" y="251" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#64748B">Budući da FM ima stalnu amplitudu, izlazno pojačalo smije raditi u nelinearnoj (ali štedljivoj) <tspan font-weight="bold" fill="#0F172A">klasi C</tspan>.</text>
+</svg>

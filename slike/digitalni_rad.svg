@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 265" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <rect x="6" y="6" width="768" height="114" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">KAKO RAČUNALO I PRIMOPREDAJNIK RADE DIGITALNE VEZE (FT8, JS8, RTTY, APRS)</text>
+
+  <rect x="28" y="46" width="142" height="54" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="99" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">Računalo / mobitel</text>
+  <text x="99" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">softver (WSJT-X, APRSdroid)</text>
+  <line x1="170" y1="73" x2="218" y2="73" stroke="#15803D" stroke-width="2" marker-end="url(#arr-ok)"/>
+  <text x="194" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#15803D">USB/audio</text>
+
+  <rect x="222" y="46" width="142" height="54" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="293" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">Zvučno sučelje</text>
+  <text x="293" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">pretvara podatke u tonove</text>
+  <line x1="364" y1="73" x2="412" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+  <text x="388" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.6" fill="#0B5394">NF + PTT</text>
+
+  <rect x="416" y="46" width="154" height="54" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="493" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">Primopredajnik (USB)</text>
+  <text x="493" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">bez procesora govora, ALC ≈ 0</text>
+  <line x1="570" y1="73" x2="618" y2="73" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="622" y="46" width="130" height="54" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="687" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">Antena / eter</text>
+  <text x="687" y="83" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#0F172A">uski signal (50 Hz)</text>
+
+  <!-- 3 kartice -->
+  <rect x="6" y="132" width="246" height="127" rx="8" fill="#F8FAFC" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="22" y="154" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">FT8 (KV i VHF DX)</text>
+  <text x="22" y="174" font-family="JetBrains Mono, monospace" font-size="9" fill="#D97706">B ≈ 50 Hz · ciklus 15 s</text>
+  <text x="22" y="196" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Radi i kad ljudsko uho</text>
+  <text x="22" y="210" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">ništa ne čuje (ispod šuma).</text>
+  <text x="22" y="232" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#15803D">Zahtijeva točan sat (UTC ±1 s)!</text>
+
+  <rect x="267" y="132" width="246" height="127" rx="8" fill="#F8FAFC" stroke="#15803D" stroke-width="1.5"/>
+  <text x="283" y="154" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">APRS (pozicija i poruke)</text>
+  <text x="283" y="174" font-family="JetBrains Mono, monospace" font-size="9" fill="#D97706">144,800 MHz FM (EU)</text>
+  <text x="283" y="196" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Šalje GPS položaj, meteo</text>
+  <text x="283" y="210" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">podatke i kratke tekst poruke</text>
+  <text x="283" y="232" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">Preko digipeatera i iGatea</text>
+
+  <rect x="528" y="132" width="246" height="127" rx="8" fill="#F8FAFC" stroke="#D97706" stroke-width="1.5"/>
+  <text x="544" y="154" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">DMR (digitalni govor)</text>
+  <text x="544" y="174" font-family="JetBrains Mono, monospace" font-size="9" fill="#0B5394">B = 12,5 kHz · 2 slota</text>
+  <text x="544" y="196" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Dva neovisna razgovora</text>
+  <text x="544" y="210" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">istodobno na jednom kanalu</text>
+  <text x="544" y="232" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#15803D">Talkgroup + DMR ID broj</text>
+</svg>

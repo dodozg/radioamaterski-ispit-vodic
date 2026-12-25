@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 260" width="100%">
+  <!-- Lijevo: Selektivnost -->
+  <rect x="6" y="6" width="398" height="248" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. SELEKTIVNOST: USKI VS. ŠIROKI MF FILTAR</text>
+  <line x1="36" y1="202" x2="380" y2="202" stroke="#64748B" stroke-width="1.8"/>
+  <!-- Željeni signal -->
+  <line x1="176" y1="202" x2="176" y2="86" stroke="#15803D" stroke-width="6"/>
+  <text x="176" y="76" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#15803D">Željena</text>
+  <!-- Susjedna jaka postaja -->
+  <line x1="252" y1="202" x2="252" y2="54" stroke="#B91C1C" stroke-width="6"/>
+  <text x="288" y="62" font-family="Inter, Arial, sans-serif" font-size="8.4" font-weight="bold" fill="#B91C1C">Jaka susjedna!</text>
+  <!-- Široki filtar -->
+  <path d="M 74,200 Q 112,110 176,104 Q 240,110 278,200" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="76" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#D97706">Široki filtar</text>
+  <text x="76" y="126" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.6" fill="#64748B">(propušta smetnju!)</text>
+  <!-- Uski filtar -->
+  <path d="M 136,200 Q 152,108 176,104 Q 200,108 216,200" fill="#EFF6FF" fill-opacity="0.5" stroke="#0B5394" stroke-width="3"/>
+  <text x="176" y="220" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#0B5394">f₀ (CW: 500 Hz · SSB: 2,4 kHz)</text>
+  <text x="196" y="239" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Dobra selektivnost izdvaja slabu postaju uz jakog susjeda.</text>
+
+  <!-- Desno: 3 svojstva -->
+  <rect x="418" y="6" width="356" height="248" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="434" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. TRI KLJUČNE ZNAČAJKE PRIJAMNIKA</text>
+
+  <rect x="434" y="44" width="324" height="58" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="448" y="64" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0B5394">Osjetljivost</text>
+  <text x="448" y="80" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Sposobnost prijama <tspan font-weight="bold">vrlo slabih</tspan> signala iznad šuma.</text>
+  <text x="448" y="93" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#64748B">Mjeri se u µV (npr. 0,2 µV za 10 dB S/N)</text>
+
+  <rect x="434" y="112" width="324" height="58" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="448" y="132" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#15803D">Selektivnost</text>
+  <text x="448" y="148" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Sposobnost odvajanja željene postaje od <tspan font-weight="bold">susjednih</tspan>.</text>
+  <text x="448" y="161" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">Ovisi ponajviše o kvaliteti MF filtra (kristal / DSP)</text>
+
+  <rect x="434" y="180" width="324" height="58" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="448" y="200" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#D97706">Dinamički raspon</text>
+  <text x="448" y="216" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Raspon od najslabijeg signala do preopterećenja.</text>
+  <text x="448" y="229" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">Štiti od intermodulacije kad je u blizini jaka postaja</text>
+</svg>

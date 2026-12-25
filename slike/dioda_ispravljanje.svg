@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="100%">
+  <defs>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+    <marker id="arr-no" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B91C1C"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- LIJEVI PANEL: DIODA KAO VENTIL -->
+  <rect x="6" y="6" width="352" height="278" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. DIODA KAO JEDNOSMJERNI VENTIL</text>
+
+  <!-- Propusni smjer -->
+  <rect x="20" y="42" width="324" height="78" rx="6" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <text x="32" y="60" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#15803D">PROPUSNI SMJER (+ na anodu, − na katodu)</text>
+  <line x1="42" y1="90" x2="108" y2="90" stroke="#15803D" stroke-width="2.5"/>
+  <text x="48" y="80" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#15803D">A (+)</text>
+  <polygon points="108,74 108,106 140,90" fill="#15803D" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="140" y1="74" x2="140" y2="106" stroke="#0F172A" stroke-width="3.5"/>
+  <text x="148" y="80" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0F172A">K (−)</text>
+  <line x1="140" y1="90" x2="212" y2="90" stroke="#15803D" stroke-width="2.5" marker-end="url(#arr-ok)"/>
+  <text x="222" y="87" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">Struja TEČE</text>
+  <text x="222" y="101" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">U_D ≈ 0,7 V (Si)</text>
+  <text x="222" y="113" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">U_D ≈ 0,3 V (Ge)</text>
+
+  <!-- Zaporni smjer -->
+  <rect x="20" y="130" width="324" height="72" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="32" y="148" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#B91C1C">ZAPORNI SMJER (− na anodu, + na katodu)</text>
+  <line x1="42" y1="178" x2="108" y2="178" stroke="#64748B" stroke-width="2.5"/>
+  <text x="48" y="168" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#64748B">A (−)</text>
+  <polygon points="108,162 108,194 140,178" fill="#CBD5E1" stroke="#0F172A" stroke-width="1.5"/>
+  <line x1="140" y1="162" x2="140" y2="194" stroke="#B91C1C" stroke-width="4"/>
+  <text x="148" y="168" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#B91C1C">K (+)</text>
+  <line x1="196" y1="178" x2="152" y2="178" stroke="#B91C1C" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="169" y="182" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C">✕</text>
+  <text x="222" y="175" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B91C1C">BLOKIRA struju</text>
+  <text x="222" y="189" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">(kao zatvoren ventil)</text>
+
+  <!-- Posebne diode -->
+  <rect x="20" y="212" width="324" height="58" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="32" y="229" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#0B5394">POSEBNE DIODE NA ISPITU</text>
+  <!-- Zener -->
+  <polygon points="36,242 36,258 52,250" fill="#D97706" stroke="#0F172A" stroke-width="1.2"/>
+  <path d="M 48,239 L 52,242 L 52,258 L 56,261" fill="none" stroke="#0F172A" stroke-width="2"/>
+  <text x="64" y="247" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">Zener</text>
+  <text x="64" y="259" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">stabilizira napon</text>
+  <!-- LED -->
+  <polygon points="184,242 184,258 200,250" fill="#15803D" stroke="#0F172A" stroke-width="1.2"/>
+  <line x1="200" y1="241" x2="200" y2="259" stroke="#0F172A" stroke-width="2"/>
+  <line x1="195" y1="239" x2="203" y2="232" stroke="#15803D" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <line x1="202" y1="242" x2="210" y2="235" stroke="#15803D" stroke-width="1.5" marker-end="url(#arr-ok)"/>
+  <text x="218" y="247" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">LED</text>
+  <text x="218" y="259" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">svijetli (indikator)</text>
+
+  <!-- DESNI PANEL: ISPRAVLJANJE AC -> DC -->
+  <rect x="370" y="6" width="404" height="278" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="386" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. ISPRAVLJANJE: KAKO AC POSTAJE DC</text>
+
+  <!-- Ulaz AC -->
+  <text x="386" y="52" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">Ulaz: izmjenični napon (AC, 50 Hz)</text>
+  <line x1="386" y1="78" x2="546" y2="78" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 386,78 Q 406,52 426,78 T 466,78 T 506,78 T 546,78" fill="none" stroke="#0B5394" stroke-width="2.5"/>
+
+  <!-- Poluvalni ispravljač -->
+  <text x="386" y="114" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0F172A">A) Poluvalni (1 dioda) — f_val = 50 Hz</text>
+  <line x1="386" y1="138" x2="546" y2="138" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 386,138 Q 406,112 426,138 M 466,138 Q 486,112 506,138" fill="none" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="426" y1="138" x2="466" y2="138" stroke="#B91C1C" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="506" y1="138" x2="546" y2="138" stroke="#B91C1C" stroke-width="2" stroke-dasharray="3,2"/>
+  <!-- Mini simbol 1 diode -->
+  <rect x="562" y="118" width="194" height="36" rx="5" fill="#FFFBEB" stroke="#FCD34D"/>
+  <line x1="576" y1="136" x2="600" y2="136" stroke="#0F172A" stroke-width="1.8"/>
+  <polygon points="600,127 600,145 616,136" fill="#D97706" stroke="#0F172A" stroke-width="1.2"/>
+  <line x1="616" y1="127" x2="616" y2="145" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="616" y1="136" x2="640" y2="136" stroke="#0F172A" stroke-width="1.8"/>
+  <text x="648" y="133" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#D97706">Propusti pola</text>
+  <text x="648" y="145" font-family="Inter, Arial, sans-serif" font-size="8.5" fill="#64748B">negativna otpada</text>
+
+  <!-- Punovalni Graetz -->
+  <text x="386" y="178" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">B) Graetz (4 diode) — f_val = 100 Hz</text>
+  <line x1="386" y1="204" x2="546" y2="204" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 386,204 Q 406,178 426,204 Q 446,178 466,204 Q 486,178 506,204 Q 526,178 546,204" fill="none" stroke="#15803D" stroke-width="2.5"/>
+  <!-- Mini most -->
+  <rect x="562" y="178" width="194" height="44" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <polygon points="602,184 624,200 602,216 580,200" fill="white" stroke="#15803D" stroke-width="1.8"/>
+  <text x="602" y="203" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" font-weight="bold" fill="#15803D">4D</text>
+  <text x="634" y="196" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Obje poluperiode</text>
+  <text x="634" y="209" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">f_val = 2 · f_AC</text>
+
+  <!-- Zaglađivanje kondenzatorom -->
+  <text x="386" y="239" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">C) + kondenzator (zaglađivanje)</text>
+  <line x1="386" y1="264" x2="546" y2="264" stroke="#CBD5E1" stroke-width="1.2"/>
+  <path d="M 386,264 Q 406,238 426,264 Q 446,238 466,264 Q 486,238 506,264 Q 526,238 546,264" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <path d="M 386,264 Q 398,244 406,243 L 434,251 Q 440,244 446,243 L 474,251 Q 480,244 486,243 L 514,251 Q 520,244 526,243 L 546,249" fill="none" stroke="#0B5394" stroke-width="2.5"/>
+  <rect x="562" y="232" width="194" height="40" rx="5" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="659" y="249" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#0B5394">U_vrš ≈ 1,41 · U_ef</text>
+  <text x="659" y="264" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Napon na C bez opterećenja</text>
+</svg>

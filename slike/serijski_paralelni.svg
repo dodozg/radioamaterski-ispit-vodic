@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 270" width="100%">
+  <defs>
+    <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="376" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. SERIJSKI SPOJ (jedan put za struju)</text>
+  <path d="M 52 162 L 52 80 L 106 80" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="186" y1="80" x2="226" y2="80" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 306 80 L 340 80 L 340 162 L 52 162" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="64" y1="68" x2="98" y2="68" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-s)"/>
+  <text x="80" y="59" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0B5394">I ista</text>
+  <rect x="106" y="66" width="80" height="28" rx="3" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+  <text x="146" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">100 Ω</text>
+  <text x="146" y="57" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#D97706">R₁</text>
+  <text x="146" y="112" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748B">U₁ = 4 V</text>
+  <rect x="226" y="66" width="80" height="28" rx="3" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2"/>
+  <text x="266" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">200 Ω</text>
+  <text x="266" y="57" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#D97706">R₂</text>
+  <text x="266" y="112" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748B">U₂ = 8 V</text>
+  <rect x="150" y="148" width="92" height="28" rx="4" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="196" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0B5394">U = 12 V</text>
+  <rect x="22" y="194" width="344" height="56" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="194" y="215" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#D97706">R_uk = R₁ + R₂ = 100 + 200 = 300 Ω</text>
+  <text x="194" y="237" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#0F172A">Napon se dijeli (4 V + 8 V = 12 V). Otpor <tspan font-weight="bold">raste</tspan>.</text>
+  <rect x="398" y="6" width="376" height="258" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="414" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. PARALELNI SPOJ (struja se grana)</text>
+  <path d="M 442 162 L 442 106 L 496 106" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="496" y1="74" x2="496" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="496" y1="74" x2="544" y2="74" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="496" y1="136" x2="544" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="628" y1="74" x2="676" y2="74" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="628" y1="136" x2="676" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="676" y1="74" x2="676" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 676 106 L 732 106 L 732 162 L 442 162" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <circle cx="496" cy="106" r="3.5" fill="#0F172A"/>
+  <circle cx="676" cy="106" r="3.5" fill="#0F172A"/>
+  <line x1="452" y1="94" x2="484" y2="94" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-s)"/>
+  <text x="468" y="85" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">I_uk</text>
+  <text x="520" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0B5394">I₁</text>
+  <text x="520" y="129" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0B5394">I₂</text>
+  <rect x="544" y="60" width="84" height="28" rx="3" fill="#FFFFFF" stroke="#15803D" stroke-width="2.2"/>
+  <text x="586" y="78" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">100 Ω</text>
+  <text x="586" y="52" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#15803D">R₁ (12 V)</text>
+  <rect x="544" y="122" width="84" height="28" rx="3" fill="#FFFFFF" stroke="#15803D" stroke-width="2.2"/>
+  <text x="586" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">100 Ω</text>
+  <text x="586" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#15803D">R₂ (12 V)</text>
+  <rect x="540" y="148" width="92" height="28" rx="4" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="586" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0B5394">U = 12 V</text>
+  <rect x="414" y="194" width="344" height="56" rx="6" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+  <text x="586" y="215" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#15803D">1/R_uk = 1/R₁ + 1/R₂  →  R_uk = 50 Ω</text>
+  <text x="586" y="237" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#0F172A">Napon je isti na obje grane. Otpor <tspan font-weight="bold">pada</tspan> (lakši prolaz).</text>
+</svg>

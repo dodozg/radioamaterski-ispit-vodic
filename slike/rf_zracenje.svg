@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <rect x="6" y="6" width="768" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">SIGURNOST OD RF ZRAČENJA — ŠTO ODREĐUJE SIGURNU UDALJENOST?</text>
+
+  <!-- Antena i zone -->
+  <line x1="118" y1="208" x2="118" y2="76" stroke="#0F172A" stroke-width="4"/>
+  <circle cx="118" cy="140" r="46" fill="#FEE2E2" fill-opacity="0.7" stroke="#B91C1C" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="118" cy="140" r="84" fill="#FEF3C7" fill-opacity="0.35" stroke="#D97706" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <circle cx="118" cy="140" r="4" fill="#B91C1C"/>
+  <text x="118" y="236" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0F172A">Antena</text>
+  <text x="220" y="138" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Sigurna zona</text>
+  <text x="220" y="152" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">(snaga pada s r²!)</text>
+
+  <!-- 4 faktora -->
+  <rect x="336" y="48" width="420" height="40" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="350" y="66" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#B91C1C">1. Izračena snaga (ERP / EIRP)</text>
+  <text x="350" y="80" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Veća snaga i veći dobitak antene → veća sigurna udaljenost.</text>
+
+  <rect x="336" y="96" width="420" height="40" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="350" y="114" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">2. Radni ciklus (duty cycle)</text>
+  <text x="350" y="128" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">FM / FT8 (100 %) griju tkivo puno više od SSB govora (20–30 %).</text>
+
+  <rect x="336" y="144" width="420" height="40" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="350" y="162" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">3. Frekvencija</text>
+  <text x="350" y="176" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Najstrože granice su oko <tspan font-weight="bold">30–300 MHz</tspan> (rezonancija ljudskog tijela).</text>
+
+  <rect x="336" y="192" width="420" height="40" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="350" y="210" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">4. Udaljenost (zakon kvadrata udaljenosti)</text>
+  <text x="350" y="224" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Udvostručiš li udaljenost, gustoća snage pada <tspan font-weight="bold">četiri puta</tspan>!</text>
+</svg>

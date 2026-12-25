@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <rect x="6" y="6" width="768" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">KAKO JE PODIJELJEN JEDAN POJAS (PRIMJER: 40 m, 7,000 – 7,200 MHz, REGIJA 1)</text>
+
+  <!-- Traka bandplana -->
+  <rect x="28" y="62" width="144" height="58" rx="4" fill="#0B5394"/>
+  <text x="100" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="white">CW</text>
+  <text x="100" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.4" fill="#DBEAFE">7,000 – 7,040</text>
+
+  <rect x="176" y="62" width="84" height="58" rx="4" fill="#D97706"/>
+  <text x="218" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="white">DIGITAL</text>
+  <text x="218" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" fill="#FEF3C7">7,040–7,060</text>
+
+  <rect x="264" y="62" width="110" height="58" rx="4" fill="#0369A1"/>
+  <text x="319" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="white">FT8 / SVI</text>
+  <text x="319" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.8" fill="#E0F2FE">7,060–7,080</text>
+
+  <rect x="378" y="62" width="374" height="58" rx="4" fill="#15803D"/>
+  <text x="565" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="white">FONIJA (LSB) + SVI NAČINI RADA</text>
+  <text x="565" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#DCFCE7">7,080 – 7,200 MHz (npr. FT8: 7,074 MHz USB)</text>
+
+  <!-- Oznake rubova -->
+  <text x="28" y="138" font-family="JetBrains Mono, monospace" font-size="8.4" fill="#64748B">7,000 MHz</text>
+  <text x="752" y="138" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.4" fill="#64748B">7,200 MHz</text>
+
+  <!-- P vs A tablica snaga -->
+  <rect x="28" y="156" width="352" height="72" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="42" y="176" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">RAZRED P (maks. 100 W PEP)</text>
+  <text x="42" y="194" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">KV: 80 m · 40 m · 20 m · 15 m · 10 m</text>
+  <text x="42" y="211" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">VHF/UHF: 2 m (144 MHz) · 70 cm (430 MHz)</text>
+
+  <rect x="400" y="156" width="352" height="72" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="414" y="176" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">RAZRED A (maks. 1500 W PEP*)</text>
+  <text x="414" y="194" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">Svi pojasevi: 160 m – 10 m, WARC, 6 m,</text>
+  <text x="414" y="211" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">2 m, 70 cm i mikrovalni (*uz iznimke!)</text>
+</svg>

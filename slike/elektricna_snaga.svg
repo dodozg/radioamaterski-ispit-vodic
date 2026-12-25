@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 260" width="100%">
+  <defs>
+    <marker id="arr-blue2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="318" height="248" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">1. TROKUT SNAGE</text>
+  <polygon points="165,44 96,154 234,154" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="126" y1="106" x2="204" y2="106" stroke="#D97706" stroke-width="2"/>
+  <line x1="165" y1="106" x2="165" y2="154" stroke="#D97706" stroke-width="2"/>
+  <text x="165" y="92" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="bold" fill="#D97706">P</text>
+  <text x="135" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="bold" fill="#0F172A">U</text>
+  <text x="195" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="bold" fill="#0B5394">I</text>
+  <text x="165" y="138" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="bold" fill="#64748B">·</text>
+  <text x="64" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#D97706">P = U · I</text>
+  <text x="165" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#0F172A">U = P / I</text>
+  <text x="266" y="182" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#0B5394">I = P / U</text>
+  <rect x="22" y="200" width="286" height="40" rx="5" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="165" y="216" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Kad znaš otpor R (kombinacija s Ohmovim zakonom):</text>
+  <text x="165" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#D97706">P = I² · R     ili     P = U² / R</text>
+  <rect x="338" y="6" width="436" height="248" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="354" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">2. PRIMJER NA TERENU: NAPAJANJE RADIOPOSTAJE</text>
+  <rect x="364" y="72" width="104" height="84" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.2"/>
+  <rect x="380" y="64" width="16" height="8" rx="2" fill="#B91C1C"/>
+  <rect x="436" y="64" width="16" height="8" rx="2" fill="#0F172A"/>
+  <text x="416" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0F172A">Akumulator</text>
+  <text x="416" y="116" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#0B5394">U = 12 V</text>
+  <text x="416" y="136" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#64748B">kapacitet 20 Ah</text>
+  <line x1="468" y1="95" x2="606" y2="95" stroke="#B91C1C" stroke-width="2.5"/>
+  <line x1="468" y1="133" x2="606" y2="133" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="502" y1="80" x2="572" y2="80" stroke="#0B5394" stroke-width="2.2" marker-end="url(#arr-blue2)"/>
+  <text x="537" y="71" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#0B5394">I = 5 A</text>
+  <rect x="610" y="72" width="142" height="84" rx="6" fill="#FFFFFF" stroke="#0B5394" stroke-width="2.2"/>
+  <rect x="624" y="84" width="66" height="26" rx="3" fill="#0F172A"/>
+  <text x="657" y="101" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#86EFAC">7.100 MHz</text>
+  <circle cx="718" cy="97" r="11" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="681" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Radiopostaja (TX)</text>
+  <text x="681" y="146" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#D97706">P = 60 W</text>
+  <rect x="364" y="182" width="388" height="58" rx="6" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.2"/>
+  <text x="558" y="203" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#15803D">Struja:  I = P / U = 60 W / 12 V = 5 A</text>
+  <text x="558" y="226" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="bold" fill="#0F172A">Trajanje rada:  t = 20 Ah / 5 A = 4 sata</text>
+</svg>

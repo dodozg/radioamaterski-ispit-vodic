@@ -1,0 +1,5 @@
+_izvori_txt/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db

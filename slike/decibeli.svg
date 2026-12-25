@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 275" width="100%">
+  <rect x="6" y="6" width="424" height="263" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">1. STUBE SNAGE: DECIBELI NAPAMET (BEZ KALKULATORA)</text>
+
+  <!-- Stube -->
+  <rect x="26" y="214" width="66" height="36" rx="4" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="59" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">0 dB</text>
+  <text x="59" y="245" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">1× (10 W)</text>
+
+  <rect x="104" y="180" width="66" height="70" rx="4" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="137" y="199" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#D97706">+3 dB</text>
+  <text x="137" y="214" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">2× snaga</text>
+  <text x="137" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">(20 W)</text>
+
+  <rect x="182" y="146" width="66" height="104" rx="4" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="215" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">+6 dB</text>
+  <text x="215" y="181" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">4× snaga</text>
+  <text x="215" y="199" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">(40 W)</text>
+
+  <rect x="260" y="102" width="66" height="148" rx="4" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+  <text x="293" y="122" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#15803D">+10 dB</text>
+  <text x="293" y="137" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">10× snaga</text>
+  <text x="293" y="155" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">(100 W)</text>
+
+  <rect x="338" y="48" width="72" height="202" rx="4" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+  <text x="374" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#B91C1C">+20 dB</text>
+  <text x="374" y="83" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F172A">100× snaga</text>
+  <text x="374" y="101" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">(1000 W)</text>
+
+  <text x="22" y="54" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Negativan dB znači <tspan font-weight="bold" fill="#B91C1C">gušenje</tspan>: −3 dB = ½ snage, −10 dB = 1/10</text>
+
+  <!-- Desni panel: Formule -->
+  <rect x="444" y="6" width="330" height="263" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="460" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">2. FORMULE ZA SNAGU I NAPON</text>
+
+  <rect x="460" y="44" width="298" height="62" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="609" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#0B5394">G [dB] = 10 · log₁₀(P₂ / P₁)</text>
+  <text x="609" y="86" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0F172A">Omjer <tspan font-weight="bold">snaga</tspan>: faktor 10 ispred logaritma</text>
+  <text x="609" y="99" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#64748B">+3 dB → 2× P   ·   +10 dB → 10× P</text>
+
+  <rect x="460" y="118" width="298" height="62" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="609" y="140" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#D97706">G [dB] = 20 · log₁₀(U₂ / U₁)</text>
+  <text x="609" y="160" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0F172A">Omjer <tspan font-weight="bold">napona</tspan> ili struje: faktor 20</text>
+  <text x="609" y="173" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#64748B">+6 dB → 2× U   ·   +20 dB → 10× U</text>
+
+  <rect x="460" y="192" width="298" height="62" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="609" y="213" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#15803D">PRAVILO ZBRAJANJA (TRIK ZA ISPIT)</text>
+  <text x="609" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" fill="#0F172A">Pojačanje + gušenje: dB se ZBRAJAJU</text>
+  <text x="609" y="245" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#15803D">+13 dB = +10 dB + 3 dB → 10× · 2× = 20×</text>
+</svg>

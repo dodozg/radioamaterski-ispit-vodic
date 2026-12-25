@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 268" width="100%">
+  <rect x="6" y="6" width="768" height="256" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">ŠIRENJE KRATKIH VALOVA: SLOJEVI IONOSFERE I ZONA ŠUTNJE (SKIP ZONE)</text>
+
+  <!-- Ionosfera slojevi -->
+  <rect x="20" y="42" width="740" height="30" rx="4" fill="#DBEAFE" stroke="#93C5FD"/>
+  <text x="34" y="61" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">F sloj (200–400 km) — danju F1+F2, noću jedan F sloj · glavni za DX veze na KV!</text>
+
+  <rect x="20" y="76" width="740" height="24" rx="4" fill="#E0F2FE" stroke="#7DD3FC"/>
+  <text x="34" y="92" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#0369A1">E sloj (100–120 km) — Sporadični E (Es) ljeti otvara 10 m, 6 m i 2 m</text>
+
+  <rect x="20" y="104" width="740" height="22" rx="4" fill="#FEF3C7" stroke="#FCD34D"/>
+  <text x="34" y="119" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#D97706">D sloj (60–90 km) — samo DANJU! Upija (guši) 160 m i 80 m; noću nestaje.</text>
+
+  <!-- Zemlja -->
+  <path d="M 20,218 Q 390,192 760,218 L 760,248 L 20,248 Z" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+
+  <!-- Postaja A -->
+  <circle cx="96" cy="206" r="8" fill="#0B5394"/>
+  <text x="96" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#0B5394">TX (A)</text>
+
+  <!-- Površinski val -->
+  <path d="M 104,205 Q 146,196 188,200" fill="none" stroke="#15803D" stroke-width="3"/>
+  <text x="148" y="191" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#15803D">površinski val</text>
+
+  <!-- Zona šutnje -->
+  <rect x="196" y="182" width="164" height="22" rx="4" fill="#FEF2F2" stroke="#B91C1C" stroke-dasharray="3,2"/>
+  <text x="278" y="197" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="bold" fill="#B91C1C">ZONA ŠUTNJE (skip zone)</text>
+
+  <!-- Prostorni val (1 skok) -->
+  <path d="M 96,198 L 252,58 L 412,202" fill="none" stroke="#0B5394" stroke-width="2.6"/>
+  <circle cx="412" cy="202" r="7" fill="#15803D"/>
+  <text x="412" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#15803D">RX (B)</text>
+
+  <!-- Drugi skok (DX) -->
+  <path d="M 412,202 L 552,58 L 690,206" fill="none" stroke="#D97706" stroke-width="2.6" stroke-dasharray="5,3"/>
+  <circle cx="690" cy="206" r="7" fill="#D97706"/>
+  <text x="690" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#D97706">DX (2. skok)</text>
+
+  <text x="390" y="243" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">Danju su bolji viši pojasevi (<tspan font-weight="bold">20, 15, 10 m</tspan>), a noću niži (<tspan font-weight="bold">80, 40 m</tspan>) kad nestane D sloj.</text>
+</svg>

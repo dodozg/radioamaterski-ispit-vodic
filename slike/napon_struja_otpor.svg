@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 275" width="100%">
+  <defs>
+    <marker id="arr-p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="768" height="142" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">1. INTUITIVNA SLIKA: STRUJNI KRUG KAO VODOVODNA CIJEV</text>
+  <rect x="34" y="42" width="78" height="86" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <rect x="36" y="64" width="74" height="62" rx="2" fill="#DBEAFE"/>
+  <text x="73" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0B5394">NAPON (U)</text>
+  <text x="73" y="104" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#0F172A">tlak koji gura</text>
+  <text x="73" y="120" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">Volt [V]</text>
+  <path d="M 112 80 L 315 80 L 335 90 L 425 90 L 445 80 L 620 80" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <path d="M 112 114 L 315 114 L 335 104 L 425 104 L 445 114 L 620 114" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="112,81 315,81 335,91 425,91 445,81 620,81 620,113 445,113 425,103 335,103 315,113 112,113" fill="#EFF6FF"/>
+  <line x1="150" y1="97" x2="225" y2="97" stroke="#0B5394" stroke-width="2.5" marker-end="url(#arr-p)"/>
+  <line x1="485" y1="97" x2="560" y2="97" stroke="#0B5394" stroke-width="2.5" marker-end="url(#arr-p)"/>
+  <text x="200" y="64" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0B5394">STRUJA (I)</text>
+  <text x="200" y="133" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748B">protok elektrona · <tspan font-family="JetBrains Mono, monospace" font-weight="bold" fill="#0B5394">Amper [A]</tspan></text>
+  <rect x="330" y="84" width="100" height="26" rx="4" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="380" y="64" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D97706">OTPOR (R)</text>
+  <text x="380" y="133" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#64748B">suženje koči · <tspan font-family="JetBrains Mono, monospace" font-weight="bold" fill="#D97706">Om [Ω]</tspan></text>
+  <rect x="638" y="42" width="120" height="86" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="698" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#0F172A">Veza u krugu:</text>
+  <text x="698" y="82" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#0B5394">Veći U → veća I</text>
+  <text x="698" y="100" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" fill="#D97706">Veći R → manja I</text>
+  <text x="698" y="118" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Bez U nema I</text>
+  <rect x="6" y="160" width="768" height="109" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="181" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">2. PREFIKSI MJERNIH JEDINICA (SVAKI KORAK JE × 1000 ILI ÷ 1000)</text>
+  <rect x="22" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="64" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#0B5394">p (piko)</text>
+  <text x="64" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁻¹²</text>
+  <text x="64" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 100 pF</text>
+  <rect x="114" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="156" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#0B5394">n (nano)</text>
+  <text x="156" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁻⁹</text>
+  <text x="156" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 10 nF</text>
+  <rect x="206" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="248" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#0B5394">µ (mikro)</text>
+  <text x="248" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁻⁶</text>
+  <text x="248" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 5 µH</text>
+  <rect x="298" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="340" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#0B5394">m (mili)</text>
+  <text x="340" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁻³</text>
+  <text x="340" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 50 mA</text>
+  <rect x="390" y="194" width="88" height="62" rx="5" fill="#0F172A" stroke="#0F172A"/>
+  <text x="434" y="213" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#FFFFFF">OSNOVNA</text>
+  <text x="434" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#FCD34D">10⁰ = 1</text>
+  <text x="434" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#CBD5E1">V, A, Ω, W, Hz</text>
+  <rect x="486" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="528" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#D97706">k (kilo)</text>
+  <text x="528" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10³</text>
+  <text x="528" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 4,7 kΩ</text>
+  <rect x="578" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="620" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#D97706">M (mega)</text>
+  <text x="620" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁶</text>
+  <text x="620" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 7,1 MHz</text>
+  <rect x="670" y="194" width="84" height="62" rx="5" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="712" y="213" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#D97706">G (giga)</text>
+  <text x="712" y="230" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" fill="#0F172A">10⁹</text>
+  <text x="712" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#64748B">npr. 2,4 GHz</text>
+</svg>

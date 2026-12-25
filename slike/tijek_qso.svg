@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 232" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="768" height="220" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">TIJEK JEDNE RADIOVEZE (QSO) — 5 JEDNOSTAVNIH KORAKA</text>
+
+  <rect x="20" y="48" width="132" height="122" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="86" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">1. SLUŠAJ!</text>
+  <text x="86" y="94" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Pitaj: „Je li</text>
+  <text x="86" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">frekvencija</text>
+  <text x="86" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">slobodna?”</text>
+  <text x="86" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#0B5394">QRL?</text>
+  <line x1="152" y1="109" x2="168" y2="109" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="172" y="48" width="132" height="122" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="238" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">2. POZIV CQ</text>
+  <text x="238" y="94" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">„CQ, CQ, ovdje</text>
+  <text x="238" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">9A3ABC, slovkaj,</text>
+  <text x="238" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">na prijamu!”</text>
+  <text x="238" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#D97706">Opći poziv</text>
+  <line x1="304" y1="109" x2="320" y2="109" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="324" y="48" width="132" height="122" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="390" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">3. ODGOVOR</text>
+  <text x="390" y="94" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">„9A3ABC, ovdje</text>
+  <text x="390" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">DL2XYZ, dobar</text>
+  <text x="390" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">dan, prijam!”</text>
+  <text x="390" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#15803D">Spajanje</text>
+  <line x1="456" y1="109" x2="472" y2="109" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="476" y="48" width="132" height="122" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="542" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">4. RAZMJENA</text>
+  <text x="542" y="94" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Izvješće (RS/RST),</text>
+  <text x="542" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">ime, lokacija (QTH)</text>
+  <text x="542" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">i oprema/snaga.</text>
+  <text x="542" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#0B5394">59 · Zagreb</text>
+  <line x1="608" y1="109" x2="624" y2="109" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <rect x="628" y="48" width="132" height="122" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="694" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">5. ZAVRŠETAK</text>
+  <text x="694" y="94" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">„Hvala na vezi,</text>
+  <text x="694" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">puno pozdrava,</text>
+  <text x="694" y="122" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">73!” + upis u log.</text>
+  <text x="694" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#15803D">73 · SK</text>
+
+  <rect x="20" y="182" width="740" height="32" rx="5" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="390" y="202" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#D97706">Zlatno pravilo identifikacije: izgovori svoju pozivnu oznaku na početku, na kraju i barem svakih 10 minuta!</text>
+</svg>

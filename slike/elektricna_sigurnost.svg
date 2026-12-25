@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <rect x="6" y="6" width="380" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">1. UČINAK IZMJENIČNE STRUJE NA LJUDSKO TIJELO</text>
+
+  <rect x="22" y="46" width="348" height="38" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="34" y="64" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#15803D">1–5 mA</text>
+  <text x="118" y="64" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Blago peckanje (prag osjećaja)</text>
+  <text x="118" y="77" font-family="Inter, Arial, sans-serif" font-size="7.8" fill="#64748B">opasnost od refleksnog pada</text>
+
+  <rect x="22" y="92" width="348" height="38" rx="5" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="34" y="110" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#D97706">10–30 mA</text>
+  <text x="118" y="110" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Grč mišića (ne možeš pustiti žicu!)</text>
+  <text x="118" y="123" font-family="Inter, Arial, sans-serif" font-size="7.8" fill="#64748B">RCD/FID sklopka isključuje na 30 mA</text>
+
+  <rect x="22" y="138" width="348" height="44" rx="5" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="34" y="158" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#B91C1C">&gt; 50 mA</text>
+  <text x="118" y="158" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#B91C1C">SMRTNA OPASNOST (fibrilacija srca!)</text>
+  <text x="118" y="172" font-family="Inter, Arial, sans-serif" font-size="7.8" fill="#0F172A">Čak i 12 V nije bezopasno kod velikih struja (iskra/požar)</text>
+
+  <text x="196" y="210" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#0F172A">Udar određuje <tspan fill="#B91C1C">STRUJA kroz srce</tspan>, a ne samo napon!</text>
+  <text x="196" y="226" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">(Mokra koža drastično smanjuje otpor tijela.)</text>
+
+  <!-- Desno: Pravila sigurnog rada -->
+  <rect x="400" y="6" width="374" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="416" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">2. ZLATNA PRAVILA ZA VISOKI NAPON</text>
+
+  <rect x="416" y="46" width="342" height="42" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="428" y="65" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">1. Isključi iz utičnice</text>
+  <text x="428" y="80" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Prekidač nije dovoljan — fizički izvuci mrežni utikač.</text>
+
+  <rect x="416" y="96" width="342" height="42" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="428" y="115" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">2. Isprazni elektrolitske kondenzatore</text>
+  <text x="428" y="130" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Cijevna pojačala drže stotine volti i satima nakon gašenja!</text>
+
+  <rect x="416" y="146" width="342" height="42" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="428" y="165" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">3. Pravilo „jedne ruke”</text>
+  <text x="428" y="180" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Drži drugu ruku iza leđa da struja ne prođe kroz prsa.</text>
+
+  <rect x="416" y="196" width="342" height="34" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="587" y="217" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B91C1C">4. Nikad ne premošćuj osigurač jačim ili žicom!</text>
+</svg>

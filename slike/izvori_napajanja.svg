@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 278" width="100%">
+  <defs>
+    <marker id="arr-p4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-g4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+  <rect x="6" y="6" width="768" height="120" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#64748B">1. KAKO NASTAJE ČISTI ISTOSMJERNI NAPON ZA RADIOPOSTAJU (230 V AC → 13,8 V DC)</text>
+  <text x="38" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#B91C1C">230 V</text>
+  <text x="38" y="81" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">AC 50 Hz</text>
+  <line x1="64" y1="72" x2="88" y2="72" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-p4)"/>
+  <rect x="92" y="45" width="96" height="54" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="2"/>
+  <text x="140" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">Osigurač</text>
+  <text x="140" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#0F172A">prekida kvar</text>
+  <line x1="188" y1="72" x2="212" y2="72" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-p4)"/>
+  <rect x="216" y="45" width="114" height="54" rx="6" fill="#FFFFFF" stroke="#0B5394" stroke-width="2"/>
+  <text x="273" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Transformator</text>
+  <text x="273" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">spušta napon</text>
+  <line x1="330" y1="72" x2="354" y2="72" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-p4)"/>
+  <rect x="358" y="45" width="106" height="54" rx="6" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+  <text x="411" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Ispravljač</text>
+  <text x="411" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">AC → pulsni DC</text>
+  <line x1="464" y1="72" x2="488" y2="72" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-p4)"/>
+  <rect x="492" y="45" width="96" height="54" rx="6" fill="#FFFFFF" stroke="#0B5394" stroke-width="2"/>
+  <text x="540" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">Filtar (C)</text>
+  <text x="540" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">gladi valovitost</text>
+  <line x1="588" y1="72" x2="612" y2="72" stroke="#15803D" stroke-width="2" marker-end="url(#arr-g4)"/>
+  <rect x="616" y="45" width="114" height="54" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="2"/>
+  <text x="673" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">Stabilizator</text>
+  <text x="673" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#0F172A">13,8 V DC</text>
+  <line x1="730" y1="72" x2="758" y2="72" stroke="#15803D" stroke-width="2.2" marker-end="url(#arr-g4)"/>
+  <text x="390" y="116" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Stabilizator održava napon stalnim čak i kad odašiljač pri govoru naglo povuče veliku struju (npr. 20 A).</text>
+  <rect x="6" y="138" width="378" height="134" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="160" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. BATERIJE U SERIJI (napon se zbraja)</text>
+  <rect x="46" y="176" width="84" height="44" rx="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="88" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">12 V</text>
+  <text x="88" y="211" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#64748B">10 Ah</text>
+  <text x="54" y="191" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">−</text>
+  <text x="116" y="191" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">+</text>
+  <line x1="130" y1="198" x2="178" y2="198" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="178" y="176" width="84" height="44" rx="5" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="220" y="195" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">12 V</text>
+  <text x="220" y="211" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#64748B">10 Ah</text>
+  <text x="186" y="191" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">−</text>
+  <text x="248" y="191" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">+</text>
+  <line x1="22" y1="198" x2="46" y2="198" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="262" y1="198" x2="286" y2="198" stroke="#B91C1C" stroke-width="2.5"/>
+  <text x="292" y="202" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#D97706">24 V</text>
+  <rect x="22" y="232" width="346" height="28" rx="5" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="195" y="250" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#0F172A">Napon: <tspan font-weight="bold" fill="#D97706">24 V</tspan> (zbraja se) · Kapacitet: <tspan font-weight="bold">10 Ah</tspan> (isti)</text>
+  <rect x="396" y="138" width="378" height="134" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="412" y="160" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">3. BATERIJE U PARALELI (kapacitet se zbraja)</text>
+  <line x1="440" y1="176" x2="670" y2="176" stroke="#B91C1C" stroke-width="2.2"/>
+  <line x1="440" y1="220" x2="670" y2="220" stroke="#0F172A" stroke-width="2.2"/>
+  <rect x="466" y="182" width="76" height="32" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="504" y="202" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#0F172A">12 V · 10 Ah</text>
+  <line x1="504" y1="176" x2="504" y2="182" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="504" y1="214" x2="504" y2="220" stroke="#0F172A" stroke-width="2"/>
+  <rect x="572" y="182" width="76" height="32" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <text x="610" y="202" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#0F172A">12 V · 10 Ah</text>
+  <line x1="610" y1="176" x2="610" y2="182" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="610" y1="214" x2="610" y2="220" stroke="#0F172A" stroke-width="2"/>
+  <text x="678" y="180" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B91C1C">+</text>
+  <text x="678" y="224" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">−</text>
+  <text x="696" y="202" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#15803D">12 V</text>
+  <rect x="412" y="232" width="346" height="28" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="585" y="250" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" fill="#0F172A">Napon: <tspan font-weight="bold">12 V</tspan> (isti) · Kapacitet: <tspan font-weight="bold" fill="#15803D">20 Ah</tspan> (zbraja se)</text>
+</svg>

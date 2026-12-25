@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 238" width="100%">
+  <rect x="6" y="6" width="768" height="226" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">GRAĐA HRVATSKE POZIVNE OZNAKE (PRIMJER: 9A3ABC/P)</text>
+
+  <!-- 9A -->
+  <rect x="86" y="52" width="128" height="68" rx="8" fill="#0B5394"/>
+  <text x="150" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="bold" fill="white">9A</text>
+  <text x="150" y="140" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">PREFIKS (DRŽAVA)</text>
+  <text x="150" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">Republika Hrvatska</text>
+
+  <!-- 3 -->
+  <rect x="226" y="52" width="96" height="68" rx="8" fill="#D97706"/>
+  <text x="274" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="bold" fill="white">3</text>
+  <text x="274" y="140" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">ZNAMENKA</text>
+  <text x="274" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">0–9 (klupske: 0, 1)</text>
+
+  <!-- ABC -->
+  <rect x="334" y="52" width="194" height="68" rx="8" fill="#15803D"/>
+  <text x="431" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="bold" fill="white">ABC</text>
+  <text x="431" y="140" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">SUFIKS (POSTAJA)</text>
+  <text x="431" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">1–3 slova (jedinstveno)</text>
+
+  <!-- /P -->
+  <rect x="540" y="52" width="154" height="68" rx="8" fill="#B91C1C"/>
+  <text x="617" y="98" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="34" font-weight="bold" fill="white">/P</text>
+  <text x="617" y="140" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B91C1C">DODATAK (PRIJENOSNA)</text>
+  <text x="617" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">neobavezan opis rada</text>
+
+  <!-- 4 čipa dodataka -->
+  <rect x="28" y="176" width="174" height="42" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="115" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#B91C1C">/P (Portable)</text>
+  <text x="115" y="209" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">prijenosna postaja (SOTA)</text>
+
+  <rect x="212" y="176" width="174" height="42" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="299" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">/M (Mobile)</text>
+  <text x="299" y="209" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">u vozilu (automobil)</text>
+
+  <rect x="396" y="176" width="174" height="42" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="483" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#D97706">/MM (Maritime)</text>
+  <text x="483" y="209" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">na brodu (more)</text>
+
+  <rect x="580" y="176" width="174" height="42" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="667" y="194" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#15803D">/AM (Aeronautical)</text>
+  <text x="667" y="209" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">u zrakoplovu (zrak)</text>
+</svg>

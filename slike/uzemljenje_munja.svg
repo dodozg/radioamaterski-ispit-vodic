@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <rect x="6" y="6" width="768" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">DVA UZEMLJENJA I ZAŠTITA OD MUNJE U RADIOPOSTAJI</text>
+
+  <!-- Zaštitno uzemljenje -->
+  <rect x="24" y="46" width="234" height="142" rx="8" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="141" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0B5394">1. ZAŠTITNO (50 Hz)</text>
+  <text x="38" y="92" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Žuto-zelena žica (PE)</text>
+  <text x="38" y="110" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Štiti od strujnog udara pri</text>
+  <text x="45" y="123" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">kvaru kućišta uređaja</text>
+  <text x="38" y="144" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Aktivira FID/RCD sklopku</text>
+  <text x="141" y="172" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#15803D">Sigurnost života!</text>
+
+  <!-- RF uzemljenje -->
+  <rect x="273" y="46" width="234" height="142" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="390" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#D97706">2. RF UZEMLJENJE (VF)</text>
+  <text x="287" y="92" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Široka bakrena traka (pletenica)</text>
+  <text x="287" y="110" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Što kraći i ravniji put do mase</text>
+  <text x="287" y="128" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Uklanja „pečenje” na mikrofonu</text>
+  <text x="294" y="141" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">i smanjuje RF smetnje</text>
+  <text x="390" y="172" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#D97706">Čist signal u postaji!</text>
+
+  <!-- Gromobranska zaštita -->
+  <rect x="522" y="46" width="234" height="142" rx="8" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="639" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#B91C1C">3. ZAŠTITA OD MUNJE</text>
+  <text x="536" y="92" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Plinski odvodnici prenapona</text>
+  <text x="543" y="105" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">na ulazu kabela u kuću</text>
+  <text x="536" y="126" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Stup spojen na vanjsku sondu</text>
+  <text x="536" y="144" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• Pred oluju: odspoji antene!</text>
+  <text x="639" y="172" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#B91C1C">Izjednačavanje potencijala!</text>
+
+  <rect x="24" y="200" width="732" height="32" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="390" y="220" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Zajednička točka uzemljenja (single-point ground) sprječava opasnu razliku napona između uređaja i stupa!</text>
+</svg>

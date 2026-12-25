@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 258" width="100%">
+  <!-- Koaksijalni kabel -->
+  <rect x="6" y="6" width="376" height="246" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. KOAKSIJALNI KABEL (NESIMETRIČNI, 50 Ω)</text>
+  <!-- Presjek kabela -->
+  <circle cx="102" cy="108" r="52" fill="#0F172A"/>
+  <circle cx="102" cy="108" r="42" fill="#94A3B8"/>
+  <circle cx="102" cy="108" r="34" fill="#EFF6FF"/>
+  <circle cx="102" cy="108" r="10" fill="#D97706"/>
+  <!-- Legenda -->
+  <text x="176" y="76" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A"><tspan font-weight="bold" fill="#D97706">1. Središnji vodič</tspan> (signal)</text>
+  <text x="176" y="96" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A"><tspan font-weight="bold" fill="#0B5394">2. Dielektrik</tspan> (izolator)</text>
+  <text x="176" y="116" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A"><tspan font-weight="bold" fill="#64748B">3. Oplet / plašt</tspan> (oklop/masa)</text>
+  <text x="176" y="136" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A"><tspan font-weight="bold">4. Vanjska izolacija</tspan> (UV)</text>
+
+  <rect x="20" y="172" width="348" height="66" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="32" y="191" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#B91C1C">GUŠENJE RASTE S FREKVENCIJOM I DULJINOM!</text>
+  <text x="32" y="208" font-family="Inter, Arial, sans-serif" font-size="8.5" fill="#0F172A">Tanki <tspan font-family="JetBrains Mono, monospace">RG-58</tspan> je dobar na KV, ali na 70 cm gubi puno snage.</text>
+  <text x="32" y="224" font-family="Inter, Arial, sans-serif" font-size="8.5" fill="#0F172A">Za VHF/UHF koristi deblje kabele (<tspan font-family="JetBrains Mono, monospace">Aircell 7, LMR-400</tspan>).</text>
+
+  <!-- Balun -->
+  <rect x="396" y="6" width="378" height="246" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="412" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. BALUN: BALANCED ↔ UNBALANCED</text>
+
+  <rect x="416" y="54" width="110" height="64" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="471" y="79" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">Koaks. kabel</text>
+  <text x="471" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">nesimetričan</text>
+  <text x="471" y="109" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748B">50 Ω</text>
+
+  <line x1="526" y1="86" x2="554" y2="86" stroke="#0F172A" stroke-width="2.5"/>
+
+  <rect x="554" y="54" width="84" height="64" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="596" y="81" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#D97706">BALUN</text>
+  <text x="596" y="99" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.4" fill="#0F172A">1:1 · 4:1</text>
+
+  <line x1="638" y1="74" x2="664" y2="74" stroke="#15803D" stroke-width="2.5"/>
+  <line x1="638" y1="98" x2="664" y2="98" stroke="#15803D" stroke-width="2.5"/>
+
+  <rect x="664" y="54" width="94" height="64" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="711" y="79" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">Dipol / žica</text>
+  <text x="711" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">simetrična</text>
+  <text x="711" y="109" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748B">50–300 Ω</text>
+
+  <rect x="416" y="138" width="342" height="100" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="428" y="159" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">ČEMU SLUŽE NAJČEŠĆI BALUNI?</text>
+  <text x="428" y="178" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• <tspan font-weight="bold">Balun 1:1 (strujni):</tspan> sprječava povrat RF struje po plaštu kabela</text>
+  <text x="436" y="191" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(manje smetnji u stanu i stabilniji SWR).</text>
+  <text x="428" y="210" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• <tspan font-weight="bold">Balun 4:1:</tspan> prilagođava simetrični vod/dipol od 200 Ω na 50 Ω.</text>
+  <text x="428" y="226" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">• <tspan font-weight="bold">UnUn 9:1 / 49:1:</tspan> za krajnje napajane žične antene (EFHW).</text>
+</svg>

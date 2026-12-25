@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 285" width="100%">
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <!-- LIJEVI PANEL: SERIJSKI I PARALELNI TITRAJNI KRUG -->
+  <rect x="6" y="6" width="382" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. DVA SPOJA TITRAJNOG KRUGA (L I C)</text>
+
+  <!-- Serijski -->
+  <rect x="20" y="42" width="354" height="74" rx="6" fill="white" stroke="#BBF7D0"/>
+  <text x="32" y="59" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#15803D">SERIJSKI TITRAJNI KRUG</text>
+  <line x1="34" y1="88" x2="62" y2="88" stroke="#0F172A" stroke-width="2"/>
+  <!-- Zavojnica L -->
+  <path d="M 62,88 Q 70,72 78,88 Q 86,72 94,88 Q 102,72 110,88" fill="none" stroke="#0B5394" stroke-width="2.5"/>
+  <text x="86" y="106" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#0B5394">L</text>
+  <line x1="110" y1="88" x2="132" y2="88" stroke="#0F172A" stroke-width="2"/>
+  <!-- Kondenzator C -->
+  <line x1="132" y1="74" x2="132" y2="102" stroke="#D97706" stroke-width="3"/>
+  <line x1="142" y1="74" x2="142" y2="102" stroke="#D97706" stroke-width="3"/>
+  <text x="137" y="112" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#D97706">C</text>
+  <line x1="142" y1="88" x2="170" y2="88" stroke="#0F172A" stroke-width="2"/>
+  <!-- Opis -->
+  <text x="184" y="80" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">Na f₀: Z je NAJMANJI (≈ R)</text>
+  <text x="184" y="95" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Struja je NAJVEĆA — propušta f₀</text>
+  <text x="184" y="108" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(kao otvorena vrata za f₀)</text>
+
+  <!-- Paralelni -->
+  <rect x="20" y="126" width="354" height="84" rx="6" fill="white" stroke="#BFDBFE"/>
+  <text x="32" y="143" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#0B5394">PARALELNI TITRAJNI KRUG</text>
+  <line x1="34" y1="176" x2="62" y2="176" stroke="#0F172A" stroke-width="2"/>
+  <line x1="62" y1="158" x2="62" y2="194" stroke="#0F172A" stroke-width="2"/>
+  <line x1="62" y1="158" x2="80" y2="158" stroke="#0F172A" stroke-width="2"/>
+  <path d="M 80,158 Q 88,144 96,158 Q 104,144 112,158 Q 120,144 128,158" fill="none" stroke="#0B5394" stroke-width="2.5"/>
+  <text x="104" y="172" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#0B5394">L</text>
+  <line x1="128" y1="158" x2="146" y2="158" stroke="#0F172A" stroke-width="2"/>
+  <line x1="62" y1="194" x2="99" y2="194" stroke="#0F172A" stroke-width="2"/>
+  <line x1="99" y1="184" x2="99" y2="204" stroke="#D97706" stroke-width="3"/>
+  <line x1="109" y1="184" x2="109" y2="204" stroke="#D97706" stroke-width="3"/>
+  <text x="122" y="203" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#D97706">C</text>
+  <line x1="109" y1="194" x2="146" y2="194" stroke="#0F172A" stroke-width="2"/>
+  <line x1="146" y1="158" x2="146" y2="194" stroke="#0F172A" stroke-width="2"/>
+  <line x1="146" y1="176" x2="170" y2="176" stroke="#0F172A" stroke-width="2"/>
+  <!-- Opis -->
+  <text x="184" y="168" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">Na f₀: Z je NAJVEĆI</text>
+  <text x="184" y="183" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Napon na krugu je NAJVEĆI</text>
+  <text x="184" y="196" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(ulazni krug prijamnika, oscilatori)</text>
+
+  <!-- Thomsonova formula -->
+  <rect x="20" y="220" width="354" height="48" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="197" y="241" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#D97706">f₀ = 1 / (2 · π · √(L · C))</text>
+  <text x="197" y="259" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Veći L ili C → NIŽA f₀    ·    Manji L ili C → VIŠA f₀</text>
+
+  <!-- DESNI PANEL: KRIVULJA REZONANCIJE -->
+  <rect x="400" y="6" width="374" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="416" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. KRIVULJA REZONANCIJE I ŠIRINA POJASA (B)</text>
+
+  <!-- Osi -->
+  <line x1="440" y1="224" x2="440" y2="54" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <line x1="432" y1="216" x2="752" y2="216" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <text x="434" y="65" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0F172A">Odziv</text>
+  <text x="738" y="236" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0F172A">f [Hz]</text>
+
+  <!-- Široka krivulja (nizak Q) -->
+  <path d="M 454,214 Q 520,206 552,158 Q 588,108 624,158 Q 656,206 728,214" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="676" y="152" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#64748B">Nizak Q</text>
+  <text x="676" y="164" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(široki pojas)</text>
+
+  <!-- Uska krivulja (visok Q) -->
+  <path d="M 468,215 Q 548,212 566,138 Q 588,52 610,138 Q 628,212 708,215" fill="none" stroke="#0B5394" stroke-width="3"/>
+  <text x="626" y="84" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">Visok Q</text>
+  <text x="626" y="96" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#64748B">(uska selektivnost)</text>
+
+  <!-- Vrh f0 -->
+  <circle cx="588" cy="95" r="4.5" fill="#D97706"/>
+  <line x1="588" y1="99" x2="588" y2="216" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="588" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#D97706">f₀</text>
+
+  <!-- -3 dB razina i širina pojasa B -->
+  <line x1="557" y1="138" x2="619" y2="138" stroke="#15803D" stroke-width="2"/>
+  <circle cx="557" cy="138" r="3" fill="#15803D"/>
+  <circle cx="619" cy="138" r="3" fill="#15803D"/>
+  <text x="550" y="135" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="bold" fill="#15803D">0,707 (−3 dB)</text>
+  <line x1="557" y1="142" x2="557" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
+  <line x1="619" y1="142" x2="619" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="588" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#15803D">B</text>
+
+  <!-- Formula faktora dobrote Q -->
+  <rect x="416" y="244" width="342" height="26" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="587" y="261" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="bold" fill="#15803D">Q = f₀ / B   (faktor dobrote: veći Q → uži filtar)</text>
+</svg>

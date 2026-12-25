@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 285" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <!-- LIJEVI PANEL: SIMBOLI TRANZISTORA -->
+  <rect x="6" y="6" width="352" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. BIPOLARNI TRANZISTOR (NPN I PNP)</text>
+
+  <!-- NPN krug -->
+  <rect x="20" y="42" width="156" height="148" rx="6" fill="white" stroke="#BFDBFE"/>
+  <text x="98" y="60" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">NPN</text>
+  <circle cx="98" cy="112" r="28" fill="#EFF6FF" stroke="#0B5394" stroke-width="2"/>
+  <line x1="86" y1="94" x2="86" y2="130" stroke="#0F172A" stroke-width="3.2"/>
+  <!-- Baza -->
+  <line x1="50" y1="112" x2="86" y2="112" stroke="#D97706" stroke-width="2.5"/>
+  <text x="44" y="106" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#D97706">B</text>
+  <!-- Kolektor -->
+  <line x1="86" y1="102" x2="112" y2="88" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="112" y1="88" x2="112" y2="66" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="120" y="75" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">C</text>
+  <!-- Emiter sa strelicom van -->
+  <line x1="86" y1="122" x2="112" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="112,136 101,135 106,127" fill="#B91C1C"/>
+  <line x1="112" y1="136" x2="112" y2="158" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="120" y="156" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">E</text>
+  <text x="98" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B91C1C">Strelica pokazuje VAN</text>
+
+  <!-- PNP krug -->
+  <rect x="188" y="42" width="156" height="148" rx="6" fill="white" stroke="#CBD5E1"/>
+  <text x="266" y="60" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0F172A">PNP</text>
+  <circle cx="266" cy="112" r="28" fill="#F1F5F9" stroke="#0F172A" stroke-width="2"/>
+  <line x1="254" y1="94" x2="254" y2="130" stroke="#0F172A" stroke-width="3.2"/>
+  <!-- Baza -->
+  <line x1="218" y1="112" x2="254" y2="112" stroke="#D97706" stroke-width="2.5"/>
+  <text x="212" y="106" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#D97706">B</text>
+  <!-- Emiter gore sa strelicom unutra -->
+  <line x1="254" y1="102" x2="280" y2="88" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="256,101 267,100 262,92" fill="#0B5394"/>
+  <line x1="280" y1="88" x2="280" y2="66" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="288" y="75" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">E</text>
+  <!-- Kolektor dolje -->
+  <line x1="254" y1="122" x2="280" y2="136" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="280" y1="136" x2="280" y2="158" stroke="#0F172A" stroke-width="2.2"/>
+  <text x="288" y="156" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0F172A">C</text>
+  <text x="266" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">Strelica pokazuje UNUTRA</text>
+
+  <!-- FET usporedba -->
+  <rect x="20" y="202" width="324" height="65" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="32" y="220" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#D97706">NOŽICE I USPOREDBA S FET-OM</text>
+  <text x="32" y="238" font-family="Inter, Arial, sans-serif" font-size="9" fill="#0F172A"><tspan font-weight="bold">BJT (bipolarni):</tspan> Baza (B), Kolektor (C), Emiter (E) — upravlja <tspan font-weight="bold">struja</tspan></text>
+  <text x="32" y="255" font-family="Inter, Arial, sans-serif" font-size="9" fill="#0F172A"><tspan font-weight="bold">FET (poljem upr.):</tspan> Gate (G), Drain (D), Source (S) — upravlja <tspan font-weight="bold">napon</tspan></text>
+
+  <!-- DESNI PANEL: KAO POJAČALO I SKLOPKA -->
+  <rect x="370" y="6" width="404" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="386" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. KAKO MALA STRUJA UPRAVLJA VELIKOM</text>
+
+  <!-- Slabi ulazni signal -->
+  <rect x="386" y="54" width="110" height="68" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="441" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#D97706">SLABI ULAZ (I_B)</text>
+  <path d="M 402,94 Q 412,86 422,94 T 442,94 T 462,94 T 480,94" fill="none" stroke="#D97706" stroke-width="2"/>
+  <text x="441" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#0F172A">I_B = 1 mA</text>
+
+  <!-- Strelica prema bazi -->
+  <line x1="496" y1="88" x2="540" y2="88" stroke="#D97706" stroke-width="2.5"/>
+  <text x="518" y="81" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#D97706">u bazu</text>
+
+  <!-- Središnji tranzistor -->
+  <circle cx="576" cy="88" r="30" fill="#EFF6FF" stroke="#0B5394" stroke-width="2.5"/>
+  <line x1="564" y1="70" x2="564" y2="106" stroke="#0F172A" stroke-width="3.2"/>
+  <line x1="546" y1="88" x2="564" y2="88" stroke="#D97706" stroke-width="2.5"/>
+  <line x1="564" y1="78" x2="590" y2="66" stroke="#0F172A" stroke-width="2.2"/>
+  <line x1="564" y1="98" x2="590" y2="110" stroke="#0F172A" stroke-width="2.2"/>
+  <polygon points="590,110 579,109 584,101" fill="#B91C1C"/>
+  <!-- Napajanje gore -->
+  <line x1="590" y1="66" x2="590" y2="42" stroke="#B91C1C" stroke-width="2"/>
+  <text x="598" y="51" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#B91C1C">+12 V</text>
+  <!-- Masa dolje -->
+  <line x1="590" y1="110" x2="590" y2="128" stroke="#0F172A" stroke-width="2"/>
+  <line x1="580" y1="128" x2="600" y2="128" stroke="#0F172A" stroke-width="2"/>
+  <line x1="584" y1="133" x2="596" y2="133" stroke="#0F172A" stroke-width="1.5"/>
+
+  <!-- Strelica prema izlazu -->
+  <line x1="606" y1="88" x2="646" y2="88" stroke="#15803D" stroke-width="2.5" marker-end="url(#arr-ok)"/>
+  <text x="626" y="81" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#15803D">izlaz</text>
+
+  <!-- Pojačani izlaz -->
+  <rect x="650" y="50" width="110" height="76" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="705" y="67" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#15803D">JAKI IZLAZ (I_C)</text>
+  <path d="M 664,92 Q 674,64 684,92 T 704,92 T 724,92 T 744,92" fill="none" stroke="#15803D" stroke-width="2.5"/>
+  <text x="705" y="118" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#0F172A">I_C = 100 mA</text>
+
+  <!-- Formula pojačanja -->
+  <rect x="386" y="146" width="374" height="46" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="573" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold" fill="#0B5394">I_C = β · I_B    (h_FE = β = pojačanje)</text>
+  <text x="573" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#0F172A">Primjer: ako je β = 100 i u bazu pustiš 1 mA, kroz kolektor teče 100 mA</text>
+
+  <!-- Dvije glavne uloge -->
+  <rect x="386" y="202" width="181" height="65" rx="6" fill="white" stroke="#BBF7D0"/>
+  <text x="398" y="220" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#15803D">ULOGA 1: POJAČALO</text>
+  <text x="398" y="237" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Aktivno područje: izlaz vjerno</text>
+  <text x="398" y="250" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">slijedi oblik ulaznog signala</text>
+  <text x="398" y="261" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(NF, VF i izlazna pojačala)</text>
+
+  <rect x="579" y="202" width="181" height="65" rx="6" fill="white" stroke="#BFDBFE"/>
+  <text x="591" y="220" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#0B5394">ULOGA 2: SKLOPKA</text>
+  <text x="591" y="237" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Zasićenje (UKLJUČENO) ili</text>
+  <text x="591" y="250" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">zapiranje (ISKLJUČENO)</text>
+  <text x="591" y="261" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(PTT relej, digitalni sklopovi)</text>
+</svg>

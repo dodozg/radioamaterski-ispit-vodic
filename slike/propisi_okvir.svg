@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <rect x="6" y="6" width="768" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">MEĐUNARODNI I HRVATSKI PRAVNI OKVIR RADIOAMATERIZMA</text>
+
+  <!-- 4 razine -->
+  <rect x="24" y="48" width="174" height="132" rx="8" fill="#EFF6FF" stroke="#0B5394" stroke-width="2"/>
+  <text x="111" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0B5394">ITU</text>
+  <text x="111" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">Svjetska razina (UN)</text>
+  <text x="111" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Dijeli svijet na 3 regije.</text>
+  <text x="111" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">Hrvatska = Regija 1</text>
+  <text x="111" y="148" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" fill="#64748B">(Europa, Afrika, dio Azije)</text>
+  <text x="111" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#D97706">Prefiks: 9A</text>
+
+  <rect x="210" y="48" width="174" height="132" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="297" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#D97706">CEPT / IARU</text>
+  <text x="297" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">Europska razina</text>
+  <text x="297" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">CEPT preporuka T/R 61-01</text>
+  <text x="297" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" font-weight="bold" fill="#D97706">A razred = puna CEPT</text>
+  <text x="297" y="148" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">IARU R1 donosi preporuke</text>
+  <text x="297" y="162" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">plana pojaseva (bandplan).</text>
+
+  <rect x="396" y="48" width="174" height="132" rx="8" fill="#F0FDF4" stroke="#15803D" stroke-width="2"/>
+  <text x="483" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#15803D">HAKOM</text>
+  <text x="483" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">Nacionalni regulator (RH)</text>
+  <text x="483" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Izdaje dozvole za rad,</text>
+  <text x="483" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">dodjeljuje pozivne oznake</text>
+  <text x="483" y="146" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">i nadzire radiofrekvencijski</text>
+  <text x="483" y="162" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">spektar u RH.</text>
+
+  <rect x="582" y="48" width="174" height="132" rx="8" fill="#F1F5F9" stroke="#0F172A" stroke-width="2"/>
+  <text x="669" y="72" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="bold" fill="#0F172A">HRS</text>
+  <text x="669" y="88" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">Hrvatski radioamaterski savez</text>
+  <text x="669" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Krovna udruga klubova,</text>
+  <text x="669" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">organizira natjecanja,</text>
+  <text x="669" y="146" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">QSL biro i sudjeluje u</text>
+  <text x="669" y="162" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">osposobljavanju operatora.</text>
+
+  <rect x="24" y="196" width="732" height="36" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="390" y="218" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#0B5394">Temeljni hrvatski propis: Pravilnik o amaterskim radijskim komunikacijama (NN 150/22)</text>
+</svg>

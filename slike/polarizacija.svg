@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" width="100%">
+  <!-- Elektromagnetski val -->
+  <rect x="6" y="6" width="388" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. ELEKTROMAGNETSKI VAL (E ⊥ H)</text>
+  <!-- Os širenja -->
+  <line x1="36" y1="138" x2="366" y2="138" stroke="#0F172A" stroke-width="2"/>
+  <polygon points="366,138 356,133 356,143" fill="#0F172A"/>
+  <text x="348" y="156" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#0F172A">smjer vala</text>
+  <!-- E polje (okomito - plavo) -->
+  <path d="M 48,138 Q 88,58 128,138 T 208,138 T 288,138 T 348,138" fill="none" stroke="#0B5394" stroke-width="3"/>
+  <line x1="88" y1="138" x2="88" y2="98" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="88" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#0B5394">E (električno)</text>
+  <!-- H polje (vodoravno u perspektivi - narančasto) -->
+  <path d="M 48,138 Q 98,176 128,138 Q 158,100 208,138 Q 258,176 288,138" fill="none" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5,3"/>
+  <text x="150" y="192" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" font-weight="bold" fill="#D97706">H (magnetsko)</text>
+  <text x="200" y="218" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A"><tspan font-weight="bold">Polarizacija</tspan> se određuje prema smjeru <tspan font-weight="bold" fill="#0B5394">E-polja</tspan></text>
+  <text x="200" y="232" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">(dakle prema položaju vodiča antene!)</text>
+
+  <!-- Usporedba polarizacija -->
+  <rect x="408" y="6" width="366" height="238" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="424" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. VERTIKALNA VS. HORIZONTALNA</text>
+
+  <rect x="424" y="46" width="160" height="124" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <line x1="504" y1="62" x2="504" y2="122" stroke="#0B5394" stroke-width="4.5"/>
+  <text x="504" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">Vertikalna</text>
+  <text x="504" y="158" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">FM, repetitori, auto</text>
+
+  <rect x="598" y="46" width="160" height="124" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <line x1="634" y1="92" x2="722" y2="92" stroke="#15803D" stroke-width="4.5"/>
+  <text x="678" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">Horizontalna</text>
+  <text x="678" y="158" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#0F172A">KV dipol, VHF SSB/DX</text>
+
+  <rect x="424" y="182" width="334" height="48" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="591" y="201" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#B91C1C">KRIVA POLARIZACIJA = GUBITAK ≈ 20 dB!</text>
+  <text x="591" y="218" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Na VHF/UHF izravnom valu obje antene moraju biti jednako okrenute.</text>
+</svg>

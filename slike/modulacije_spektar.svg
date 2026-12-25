@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 285" width="100%">
+  <!-- CW -->
+  <rect x="6" y="6" width="184" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="98" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">CW (TELEGRAFIJA)</text>
+  <text x="98" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">Oznaka: A1A</text>
+  <line x1="24" y1="158" x2="172" y2="158" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="98" y1="158" x2="98" y2="70" stroke="#0B5394" stroke-width="4.5"/>
+  <text x="98" y="64" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">f₀</text>
+  <rect x="20" y="176" width="156" height="90" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="98" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">B ≈ 100–500 Hz</text>
+  <text x="98" y="216" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Najuži signal — samo</text>
+  <text x="98" y="229" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">uključen/isključen nosilac.</text>
+  <text x="98" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#15803D">Najveći domet po vatu!</text>
+
+  <!-- SSB -->
+  <rect x="200" y="6" width="184" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="292" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">SSB (JEDAN POJAS)</text>
+  <text x="292" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">Oznaka: J3E</text>
+  <line x1="218" y1="158" x2="366" y2="158" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="266" y1="158" x2="266" y2="112" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="250" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.5" fill="#94A3B8">bez nosioca</text>
+  <polygon points="274,158 278,94 334,104 342,158" fill="#BBF7D0" stroke="#15803D" stroke-width="2"/>
+  <text x="306" y="138" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">USB</text>
+  <rect x="214" y="176" width="156" height="90" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="292" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#15803D">B ≈ 2,4–2,7 kHz</text>
+  <text x="292" y="216" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Potisnut nosilac i drugi</text>
+  <text x="292" y="229" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">bočni pojas (LSB/USB).</text>
+  <text x="292" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#15803D">Standard za KV foniju</text>
+
+  <!-- AM -->
+  <rect x="394" y="6" width="184" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="486" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">AM (AMPLITUDNA)</text>
+  <text x="486" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">Oznaka: A3E</text>
+  <line x1="412" y1="158" x2="560" y2="158" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="486" y1="158" x2="486" y2="66" stroke="#D97706" stroke-width="4"/>
+  <polygon points="434,158 442,118 476,112 476,158" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <polygon points="496,158 496,112 530,118 538,158" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="456" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#D97706">LSB</text>
+  <text x="516" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.5" font-weight="bold" fill="#D97706">USB</text>
+  <rect x="408" y="176" width="156" height="90" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="486" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#D97706">B = 2 · f_gov ≈ 6 kHz</text>
+  <text x="486" y="216" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Velik nosilac + dva bočna</text>
+  <text x="486" y="229" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">pojasa (manja učinkovitost).</text>
+  <text x="486" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#B91C1C">Nosilac troši 2/3 snage</text>
+
+  <!-- FM -->
+  <rect x="588" y="6" width="186" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="681" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">FM (FREKVENCIJSKA)</text>
+  <text x="681" y="42" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#64748B">Oznaka: F3E</text>
+  <line x1="606" y1="158" x2="756" y2="158" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="681" y1="158" x2="681" y2="76" stroke="#B91C1C" stroke-width="3"/>
+  <line x1="665" y1="158" x2="665" y2="92" stroke="#B91C1C" stroke-width="2.5"/>
+  <line x1="697" y1="158" x2="697" y2="92" stroke="#B91C1C" stroke-width="2.5"/>
+  <line x1="649" y1="158" x2="649" y2="114" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="713" y1="158" x2="713" y2="114" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="633" y1="158" x2="633" y2="136" stroke="#B91C1C" stroke-width="1.8"/>
+  <line x1="729" y1="158" x2="729" y2="136" stroke="#B91C1C" stroke-width="1.8"/>
+  <rect x="602" y="176" width="158" height="90" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="681" y="196" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="bold" fill="#B91C1C">B ≈ 12,5–16 kHz (NFM)</text>
+  <text x="681" y="216" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Stalna amplituda, mijenja</text>
+  <text x="681" y="229" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">se frekvencija (devijacija).</text>
+  <text x="681" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#0B5394">VHF/UHF i repetitori</text>
+</svg>

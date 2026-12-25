@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 265" width="100%">
+  <!-- Os frekvencija -->
+  <rect x="6" y="6" width="768" height="253" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">KAKO NASTAJE ZRCALNA FREKVENCIJA (f_zrc) U SUPERHETERODINSKOM PRIJAMNIKU</text>
+
+  <line x1="40" y1="158" x2="740" y2="158" stroke="#64748B" stroke-width="2"/>
+  <text x="738" y="176" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0F172A">f [MHz]</text>
+
+  <!-- Željena postaja f_ul = 7,1 -->
+  <line x1="150" y1="158" x2="150" y2="74" stroke="#15803D" stroke-width="6"/>
+  <rect x="78" y="42" width="144" height="30" rx="5" fill="#F0FDF4" stroke="#15803D"/>
+  <text x="150" y="56" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#15803D">ŽELJENA (f_ul)</text>
+  <text x="150" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#0F172A">7,1 MHz</text>
+
+  <!-- Lokalni oscilator f_LO = 16,1 -->
+  <line x1="390" y1="158" x2="390" y2="68" stroke="#0B5394" stroke-width="6"/>
+  <rect x="318" y="38" width="144" height="30" rx="5" fill="#EFF6FF" stroke="#0B5394"/>
+  <text x="390" y="52" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">LOKALNI OSC. (f_LO)</text>
+  <text x="390" y="64" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#0F172A">16,1 MHz</text>
+
+  <!-- Zrcalna f_zrc = 25,1 -->
+  <line x1="630" y1="158" x2="630" y2="74" stroke="#B91C1C" stroke-width="6" stroke-dasharray="6,3"/>
+  <rect x="558" y="42" width="144" height="30" rx="5" fill="#FEF2F2" stroke="#B91C1C"/>
+  <text x="630" y="56" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B91C1C">ZRCALNA (f_zrc)</text>
+  <text x="630" y="68" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#0F172A">25,1 MHz</text>
+
+  <!-- Strelica razlike lijevo (f_MF = 9 MHz) -->
+  <line x1="158" y1="120" x2="382" y2="120" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="220" y="106" width="100" height="22" rx="4" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="270" y="121" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#D97706">f_MF = 9 MHz</text>
+
+  <!-- Strelica razlike desno (f_MF = 9 MHz) -->
+  <line x1="398" y1="120" x2="622" y2="120" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="460" y="106" width="100" height="22" rx="4" fill="#FFFBEB" stroke="#D97706"/>
+  <text x="510" y="121" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#D97706">f_MF = 9 MHz</text>
+
+  <!-- Objašnjenje zrcalne udaljenosti -->
+  <line x1="150" y1="186" x2="630" y2="186" stroke="#B91C1C" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="390" y="179" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.2" font-weight="bold" fill="#B91C1C">Udaljenost = 2 · f_MF = 18,0 MHz</text>
+
+  <!-- Dvije kutije formula -->
+  <rect x="24" y="200" width="356" height="46" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="202" y="219" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#0B5394">f_zrc = f_ul + 2 · f_MF  (ako je f_LO &gt; f_ul)</text>
+  <text x="202" y="236" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Obje daju istu MF (9 MHz) → MF filtar ih ne razlikuje!</text>
+
+  <rect x="398" y="200" width="358" height="46" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="577" y="219" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">KAKO SE POTISKUJE ZRCALNA SMETNJA?</text>
+  <text x="577" y="236" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Uskim <tspan font-weight="bold">ulaznim filtrom</tspan> prije mješača i <tspan font-weight="bold">visokom MF</tspan>.</text>
+</svg>

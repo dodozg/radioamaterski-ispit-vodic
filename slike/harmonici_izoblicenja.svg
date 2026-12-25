@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 265" width="100%">
+  <!-- Lijevo: Harmonici na spektru -->
+  <rect x="6" y="6" width="380" height="253" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. HARMONICI (CIJELI VIŠEKRATNICI f₀)</text>
+  <line x1="34" y1="210" x2="366" y2="210" stroke="#64748B" stroke-width="1.8"/>
+  <line x1="34" y1="210" x2="34" y2="52" stroke="#64748B" stroke-width="1.8"/>
+  <!-- f0 -->
+  <line x1="88" y1="210" x2="88" y2="70" stroke="#15803D" stroke-width="7"/>
+  <text x="88" y="62" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#15803D">f₀ = 7 MHz</text>
+  <text x="88" y="226" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.6" fill="#15803D">glavni</text>
+  <!-- 2f0 -->
+  <line x1="168" y1="210" x2="168" y2="122" stroke="#B91C1C" stroke-width="6"/>
+  <text x="168" y="114" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#B91C1C">2f₀ = 14</text>
+  <text x="168" y="226" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#B91C1C">2. harm.</text>
+  <!-- 3f0 -->
+  <line x1="248" y1="210" x2="248" y2="152" stroke="#B91C1C" stroke-width="5"/>
+  <text x="248" y="144" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#B91C1C">3f₀ = 21</text>
+  <text x="248" y="226" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#B91C1C">3. harm.</text>
+  <!-- 4f0 -->
+  <line x1="328" y1="210" x2="328" y2="178" stroke="#B91C1C" stroke-width="4"/>
+  <text x="328" y="170" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#B91C1C">4f₀ = 28</text>
+  <text x="328" y="226" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#B91C1C">4. harm.</text>
+  <!-- LPF prag -->
+  <path d="M 34,88 L 116,88 Q 134,88 148,176 L 360,204" fill="none" stroke="#0B5394" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="284" y="96" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#0B5394">LPF filtar na izlazu</text>
+  <text x="284" y="108" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">reže 2f₀, 3f₀, 4f₀…</text>
+
+  <text x="196" y="246" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Nelinearno pojačalo stvara harmonike (<tspan font-weight="bold">2f₀, 3f₀…</tspan>) koji ometaju druge pojaseve.</text>
+
+  <!-- Desno: Splatter / premodulacija -->
+  <rect x="400" y="6" width="374" height="253" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="416" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">2. PRETJERANA POBUDA („SPLATTER”)</text>
+
+  <!-- Čist signal -->
+  <rect x="416" y="46" width="342" height="84" rx="6" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <text x="430" y="64" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#15803D">Čist SSB signal (ispravna razina mikrofona / ALC)</text>
+  <line x1="430" y1="114" x2="740" y2="114" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M 436,114 Q 446,90 456,114 T 476,114 T 496,114 T 516,114 T 536,114" fill="none" stroke="#15803D" stroke-width="2.2"/>
+  <text x="646" y="96" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#15803D">B = 2,7 kHz</text>
+  <text x="646" y="109" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">ne smeta susjednom kanalu</text>
+
+  <!-- Premoduliran signal -->
+  <rect x="416" y="142" width="342" height="98" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="430" y="160" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#B91C1C">Prevelika pobuda → „rezanje” vrhova (clipping)</text>
+  <line x1="430" y1="214" x2="740" y2="214" stroke="#94A3B8" stroke-width="1.2"/>
+  <!-- Odrezani vrhovi -->
+  <path d="M 436,214 L 441,192 L 451,192 L 456,214 L 461,232 L 471,232 L 476,214 L 481,192 L 491,192 L 496,214 L 501,232 L 511,232 L 516,214" fill="none" stroke="#B91C1C" stroke-width="2.2"/>
+  <text x="646" y="192" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#B91C1C">B → 6–10 kHz!</text>
+  <text x="646" y="206" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">pršti po susjednim frekvencijama</text>
+  <text x="646" y="220" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(smanji MIC gain / prati ALC)</text>
+</svg>

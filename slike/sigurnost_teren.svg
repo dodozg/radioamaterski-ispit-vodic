@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 232" width="100%">
+  <rect x="6" y="6" width="246" height="220" rx="8" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.8"/>
+  <text x="129" y="30" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">1. DALEKOVODI (OPASNOST!)</text>
+  <text x="22" y="62" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Antena nikad ne smije pasti</text>
+  <text x="29" y="76" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">preko električnog voda.</text>
+  <text x="22" y="102" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Drži razmak najmanje</text>
+  <text x="29" y="116" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#B91C1C">2× duljina stupa/antene!</text>
+  <text x="22" y="144" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Nikad ne bacaj žicu preko</text>
+  <text x="29" y="158" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">golog zračnog voda.</text>
+  <text x="129" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#B91C1C">Smrtna opasnost od struje!</text>
+
+  <rect x="267" y="6" width="246" height="220" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <text x="390" y="30" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. RAD NA STUPU / KROVU</text>
+  <text x="283" y="62" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Uvijek koristi <tspan font-weight="bold">sigurnosni pojas</tspan></text>
+  <text x="290" y="76" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">i zaštitnu kacigu.</text>
+  <text x="283" y="102" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Nikad se ne penji sam — uvijek</text>
+  <text x="290" y="116" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">osiguraj pomagača na tlu.</text>
+  <text x="283" y="144" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Alate osiguraj vezicom da ne</text>
+  <text x="290" y="158" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">padnu na ljude ispod.</text>
+  <text x="390" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#D97706">Ne radi po jakom vjetru i kiši!</text>
+
+  <rect x="528" y="6" width="246" height="220" rx="8" fill="#F0FDF4" stroke="#15803D" stroke-width="1.8"/>
+  <text x="651" y="30" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">3. TERENSKI RAD (SOTA / POTA)</text>
+  <text x="544" y="62" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Približi li se grmljavina, odmah</text>
+  <text x="551" y="76" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">spusti štap/antenu i skloni se.</text>
+  <text x="544" y="102" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Koristi LiFePO₄ baterije s</text>
+  <text x="551" y="116" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">odgovarajućim osiguračem.</text>
+  <text x="544" y="144" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">• Javi nekome lokaciju i plan</text>
+  <text x="551" y="158" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">povratka s terena.</text>
+  <text x="651" y="200" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#15803D">Sigurnost prije svake veze!</text>
+</svg>

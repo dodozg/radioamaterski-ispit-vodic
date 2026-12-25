@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 265" width="100%">
+  <!-- GP antena -->
+  <rect x="6" y="6" width="376" height="253" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. GROUND PLANE (λ/4 VERTIKALNA)</text>
+  <!-- Dijagram zračenja odozgo -->
+  <circle cx="112" cy="116" r="56" fill="#EFF6FF" stroke="#0B5394" stroke-width="2.5"/>
+  <circle cx="112" cy="116" r="5" fill="#0B5394"/>
+  <text x="112" y="190" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#0B5394">Zrači jednako u sve smjerove</text>
+  <text x="112" y="203" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8" fill="#64748B">(kružni dijagram odozgo)</text>
+  <!-- Simbol GP -->
+  <line x1="278" y1="54" x2="278" y2="142" stroke="#0B5394" stroke-width="4"/>
+  <line x1="278" y1="142" x2="226" y2="168" stroke="#15803D" stroke-width="3"/>
+  <line x1="278" y1="142" x2="330" y2="168" stroke="#15803D" stroke-width="3"/>
+  <text x="292" y="96" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#0B5394">λ/4</text>
+  <text x="278" y="182" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#15803D">3–4 radijala (≈ 45°)</text>
+  <text x="278" y="198" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.8" font-weight="bold" fill="#D97706">Z ≈ 50 Ω</text>
+  <rect x="20" y="216" width="348" height="32" rx="5" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="194" y="236" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Formula: <tspan font-family="JetBrains Mono, monospace" font-weight="bold" fill="#0B5394">L ≈ 71,2 / f [MHz]</tspan> · Idealna za lokalni FM i repetitore</text>
+
+  <!-- Yagi antena -->
+  <rect x="396" y="6" width="378" height="253" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="412" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#15803D">2. YAGI-UDA (USMJERENA ANTENA)</text>
+  <!-- Boom i elementi -->
+  <line x1="436" y1="106" x2="606" y2="106" stroke="#64748B" stroke-width="3.5"/>
+  <!-- Reflektor -->
+  <line x1="454" y1="60" x2="454" y2="152" stroke="#B91C1C" stroke-width="4"/>
+  <text x="454" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#B91C1C">Refl.</text>
+  <text x="454" y="179" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.2" fill="#64748B">(najdulji)</text>
+  <!-- Zračilo -->
+  <line x1="510" y1="66" x2="510" y2="146" stroke="#0B5394" stroke-width="4.5"/>
+  <text x="510" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#0B5394">Zračilo</text>
+  <text x="510" y="179" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.2" fill="#64748B">(napajano)</text>
+  <!-- Direktor -->
+  <line x1="566" y1="74" x2="566" y2="138" stroke="#15803D" stroke-width="4"/>
+  <text x="566" y="168" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#15803D">Direktor</text>
+  <text x="566" y="179" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.2" fill="#64748B">(najkraći)</text>
+  <!-- Strelica smjera -->
+  <line x1="606" y1="106" x2="646" y2="106" stroke="#15803D" stroke-width="3"/>
+  <polygon points="646,106 636,100 636,112" fill="#15803D"/>
+  <!-- Dijagram zračenja -->
+  <ellipse cx="708" cy="106" rx="48" ry="26" fill="#BBF7D0" stroke="#15803D" stroke-width="2.2"/>
+  <ellipse cx="648" cy="106" rx="12" ry="9" fill="#FECACA" stroke="#B91C1C" stroke-width="1.2"/>
+  <text x="708" y="152" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" font-weight="bold" fill="#15803D">Glavna latica →</text>
+  <text x="708" y="166" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#D97706">F/B odnos (dB)</text>
+  <text x="708" y="180" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.4" fill="#64748B">naprijed / natrag</text>
+
+  <rect x="412" y="216" width="346" height="32" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="585" y="236" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#0F172A">Dobitak: <tspan font-family="JetBrains Mono, monospace" font-weight="bold" fill="#15803D">dBi ≈ dBd + 2,15</tspan> · Povećava i predaju i prijam!</text>
+</svg>
