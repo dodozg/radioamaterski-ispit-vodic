@@ -38,10 +38,10 @@
   [*Dodatak B*], [*Kartice za radiopostaju:* 16 referentnih A6 kartica spremnih za ispis i izrezivanje (formule, abeceda, Q-kodovi, kanali, sigurnost)], [*56 – 59*],
 )
 
-#v(10pt)
+#v(6pt)
 
 #okvir-zapamti[
-  *Struktura službenog radioamaterskog ispita u RH:* ispit se sastoji od tri cjeline — *(a) Tehnički sadržaj*, *(b) Hrvatska i međunarodna operativna pravila i postupci* te *(c) Hrvatski i međunarodni propisi*. Ovaj priručnik ravnomjerno pokriva sve tri cjeline!
+  *Službeni ispit u RH (HRS / HAKOM 2026.):* tri cjeline — *(a) Tehnički sadržaj*, *(b) Propisi* i *(c) Operativna pravila*. *P razred:* 60 pitanja (20+20+20), 3×30 min, prolaz *≥ 60% iz svakog područja*, *besplatno (0 €)*. *A razred:* 80 pitanja (40+20+20), 45+30+30 min, prolaz *≥ 70% iz svakog područja*, naknada *30 €* (popravni *11 €*; −30% za HRVI i osobe s invaliditetom). Maloljetnici (< 18 g.) prilažu odobrenje roditelja; kod pada ponovno se rješavaju sva tri područja (najranije nakon 2 mj.).
 ]
 
 #pagebreak()
@@ -131,13 +131,13 @@
   [*Najveća snaga*], [Do *100 W* PEP (na većini pojaseva)], [Do *1500 W* PEP (uz iznimke po pojasevima)],
   [*Međunarodni program*], [Usklađen s *ERC Report 32*], [Usklađen s *CEPT T/R 61-02* (HAREC)],
   [*Rad u inozemstvu*], [CEPT Novice (*ECC/REC/(05)06*)], [*Puna CEPT dozvola* (*T/R 61-01*)],
-  [*Frekvencijski pojasevi*], [Glavni KV pojasevi (80, 40, 20, 15, 10 m) te VHF (2 m) i UHF (70 cm)], [*Svi* dodijeljeni pojasevi (uključujući 2200 m, 160 m, 30 m, WARC, 6 m, 4 m i mikrovalove)],
-  [*Samogradnja uređaja*], [Dopuštena iz provjerenih kit-kompleta i uz nadzor], [Potpuna sloboda samogradnje i prilagodbe uređaja],
-  [*Ponovni izlazak na ispit*], [Najranije nakon *2 mjeseca*], [Najranije nakon *2 mjeseca*],
+  [*Frekvencijski pojasevi*], [80, 40, *dio 20 m* (14,04–14,15 i 14,28–14,35 MHz), 15, 10 m, 2 m, 70 cm te 23 cm i viši mikrovalovi], [*Svi* dodijeljeni pojasevi (uklj. 2200 m, 630 m, 160 m, 60 m, 30 m, WARC, 6 m, 4 m i mikrovalove)],
+  [*Samogradnja uređaja*], [Dopuštena uz uvjerenje HRS-a o tehničkoj sukladnosti (NN 150/22)], [Dopuštena uz uvjerenje HRS-a o tehničkoj sukladnosti (i prilagodba uređaja)],
+  [*Ispit, prag i naknada*], [60 pit. (3×30 min) · *≥ 60%* po cjelini · *0 €* (ponovni nakon 2 mj.)], [80 pit. (45+30+30 min) · *≥ 70%* po cjelini · *30 €* (popravni 11 €, nakon 2 mj.)],
 )
 
-#v(10pt)
+#v(8pt)
 
 #okvir-zamka[
-  Maksimalna snaga od *100 W* (P) ili *1500 W* (A) *ne vrijedi* na svakom pojasu! Primjerice, za A razred vrijede posebna ograničenja na *2200 m (1 W EIRP)*, *4 m / 70 MHz (10 W)* i *6 m / 50 MHz (100 W)*, a na *30 m* fonija uopće nije dopuštena!
+  Maksimalna snaga od *100 W* (P) ili *1500 W* (A) *ne vrijedi* na svakom pojasu! Za A razred (NN 150/22) vrijede iznimke: *2200 m i 630 m (1 W EIRP)*, *60 m (15 W EIRP)*, *30 m (250 W, bez fonije)*, *6 m (500 W na 50–50,5 MHz; 100 W iznad)*, *4 m (10 W)* i *≥ 2,3 GHz (150 W)*.
 ]

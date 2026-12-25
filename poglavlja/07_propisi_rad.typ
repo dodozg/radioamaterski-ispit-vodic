@@ -19,24 +19,24 @@
 
 #v(8pt)
 
-#okvir-primjer(naslov: "Putovanje s radiopostajom u inozemstvo (CEPT)")[
-  Ako imaš *A razred* (CEPT dozvola, preporuka *T/R 61-01*) i putuješ na odmor u Njemačku ili Austriju:
-  #v(3pt)
-  1. Ne trebaš tražiti novu lokalnu dozvolu — ponesi svoju hrvatsku dozvolu i osobnu iskaznicu.
-  2. Ispred svoje pozivne oznake stavljaš *prefiks zemlje domaćina*, npr. *$mono("DL/9A3ABC")$* ili *$mono("OE/9A3ABC")$*.
-  3. Uvijek se pridržavaj *lokalnih pravila i ograničenja snage* države u kojoj se nalaziš!
+#okvir-primjer(naslov: "Putovanje s radiopostajom u inozemstvo (CEPT T/R 61-01 i HAREC)")[
+  Ako imaš *A razred* (*T/R 61-01*) i putuješ na kraći boravak (do *90 dana*) u CEPT ili pridruženu ne-CEPT državu (npr. SAD, Kanada, Australija):
+  #v(2pt)
+  1. Ne trebaš novu lokalnu dozvolu ni naknadu za spektar — ponesi HR dozvolu i osobnu iskaznicu.
+  2. Ispred pozivne oznake stavljaš *prefiks domaćina* (npr. *$mono("DL/9A3ABC")$*) i poštuješ lokalna pravila.
+  3. Za boravak *dulji od 3 mjeseca / preseljenje* služi *HAREC (T/R 61-02)* — izdavanje nacionalne dozvole bez ponovnog ispita.
 ]
 
-#v(8pt)
+#v(6pt)
 
 #grid(
   columns: (1fr, 1fr),
   gutter: 12pt,
   okvir-zapamti[
-    Hrvatska je u *ITU Regiji 1* (prefiks *9A*), a rad amaterske službe uređuju *Članak S25* Radijskih propisa ITU-a, *Rezolucija br. 640* (prirodne katastrofe) i hrvatski *Pravilnik o amaterskim radijskim komunikacijama (NN 150/22)*.
+    Hrvatska je u *ITU Regiji 1* (*9A*), a rad uređuju *Članak S25*, *Rezolucija 640* i *NN 150/22*. Bez dozvole rade samo *SWL* i *ARG*; promjene podataka/uređaja prijavljuju se HAKOM-u u roku *15 dana*; za *ERP ≥ 100 W* potrebna je potvrda o sigurnosti.
   ],
   okvir-zamka[
-    Radioamaterske veze služe isključivo za *osobno usavršavanje, tehnička ispitivanja i međusobnu komunikaciju bez naknade*. Strogo je zabranjen *komercijalni promet*, oglašavanje, puštanje glazbe i šifriranje poruka!
+    Radioamaterske veze služe isključivo za *osobno usavršavanje i komunikaciju bez naknade*. Zabranjen je *komercijalni promet*, oglašavanje, glazba i šifriranje! P razred na klupskoj postaji smije raditi kao A razred *samo uz nadzor* odgovornog A operatora.
   ]
 )
 
@@ -76,7 +76,7 @@
     U pravilu je *najniži dio* svakog pojasa rezerviran za najuže emisije (*CW*), slijede *digitalni načini*, a *gornji dio* pripada *foniji (SSB / FM)*.
   ],
   okvir-zamka[
-    Nikad ne odašilji *foniju* na *30 m* ($10","100$–$10","150 "MHz"$) niti na *2200 m* ($135","7$–$137","8 "kHz"$, maks. $1 "W"$ EIRP) — tamo je dopušten samo CW / uski digitalni rad! Posebne snage (A): *4 m (70 MHz)* maks. $10 "W"$, *6 m (50 MHz)* do $100 "W"$.
+    Bez fonije na *30 m* (maks. *250 W*, samo A1A/F1B), *2200 m* i *630 m* (maks. *1 W EIRP*). Posebne snage (A, NN 150/22): *60 m* (*15 W EIRP*), *6 m* (*500 W* na 50–50,5 MHz; *100 W* iznad), *4 m* (70–70,45 MHz, *10 W*), *≥ 2,3 GHz* (*150 W*).
   ]
 )
 
@@ -123,7 +123,7 @@
   columns: (1fr, 1fr),
   gutter: 12pt,
   okvir-zapamti[
-    Svoju pozivnu oznaku *moraš* izgovoriti na *početku* i na *kraju* svake veze, te najmanje svakih *10 minuta* tijekom duljeg razgovora.
+    Svoju pozivnu oznaku *moraš* izgovoriti na *početku* i na *kraju* svake veze, te najmanje svakih *10 minuta* tijekom duljeg razgovora. Za rad na plovilu (`/MM`) ili zrakoplovu (`/AM`) potrebno je *prethodno odobrenje zapovjednika*.
   ],
   okvir-zamka[
     Nikad ne upotrebljavaj *tuđu* pozivnu oznaku. Oznake s znamenkama *0* i *1* (npr. `9A1ABC`) u pravilu pripadaju *klubovima*, a pozivna oznaka *radioamatera slušatelja (SWL)* sastoji se od oznake *9A RS* i serijskog broja.
@@ -285,7 +285,7 @@
 #okvir-primjer(naslov: "Najčešći kratki izrazi i brojevi u radiovezi")[
   - *CQ:* opći poziv · *DE:* „ovdje” / „od” · *K:* poziv za odašiljanje · *BK:* prekid u tijeku.
   - *AR / VA:* završetak odašiljanja / završetak rada · *PSE:* molim · *MSG:* poruka · *UR:* vaš.
-  - *RPT:* repetitor · *YL / OM:* operaterka / operator · *73:* srdačni pozdravi (nikad u množini).
+  - *RPT:* ponovite (Repeat; repetitor je *RPTR*) · *YL / OM:* operaterka / operator · *73:* srdačni pozdravi.
   - *Dodatni Q-kodovi sa službenog ispita:* *QRG* (točna frekvencija), *QRK* (čitljivost), *QRS* (šalji sporije), *QTR* (točno vrijeme), *QRU* (imaš li što za mene).
 ]
 
@@ -317,17 +317,17 @@
 )
 
 #table(
-  columns: (14%, 11%, 15%, 14%, 11%, 11%, 11%, 13%),
-  inset: 6.5pt,
+  columns: (13%, 15%, 13%, 13%, 14%, 11%, 21%),
+  inset: 6pt,
   stroke: 0.5pt + c-border,
   fill: (_, y) => if y == 0 { c-p } else { white },
-  text(fill: white, weight: "bold")[Datum], text(fill: white, weight: "bold")[UTC],
+  text(fill: white, weight: "bold")[Datum], text(fill: white, weight: "bold")[UTC (poč–kraj)],
   text(fill: white, weight: "bold")[Postaja], text(fill: white, weight: "bold")[Frekv.],
-  text(fill: white, weight: "bold")[Način], text(fill: white, weight: "bold")[Posl.],
-  text(fill: white, weight: "bold")[Prim.], text(fill: white, weight: "bold")[Napomena],
-  [2026-12-25], [18:42], [`DL2XYZ`], [7,125 MHz], [LSB], [59], [59], [Hans, München],
-  [2026-12-25], [19:05], [`S51AA`], [145,600], [FM], [59], [58], [RPT Sljeme],
-  [2026-12-25], [19:15], [`I2KLM`], [14,074], [FT8], [-08], [-12], [DXCC Italija],
+  text(fill: white, weight: "bold")[Način / P], text(fill: white, weight: "bold")[RS(T)],
+  text(fill: white, weight: "bold")[Lokacija / Op.],
+  [2026-12-25], [18:42–18:48], [`DL2XYZ`], [7,125 MHz], [LSB / 50 W], [59 / 59], [München · 9A3ABC],
+  [2026-12-25], [19:05–19:09], [`S51AA`], [145,600], [FM / 10 W], [59 / 58], [Ljubljana · 9A3ABC],
+  [2026-12-25], [19:15–19:17], [`I2KLM`], [14,074], [FT8 / 25 W], [-08 / -12], [Milano · 9A3ABC],
 )
 
 #v(10pt)
@@ -359,7 +359,7 @@
   columns: (1fr, 1fr),
   gutter: 12pt,
   okvir-zapamti[
-    *Pravila dnevnika sa službenog ispita:* papirnati dnevnik mora biti *uvezana bilježnica* (ne slobodni listovi), podaci se *ne smiju* unositi *običnom olovkom* i *zabranjeno* je ostavljati *prazne retke* između upisa. QTH lokator (npr. `JN75XT` za Zagreb) precizno označava tvoju lokaciju.
+    *Pravila dnevnika (NN 150/22 čl. 20.):* obvezan za nepokretne postaje i plovila (uvezana bilježnica bez olovke/praznih redaka ili PC s mogućnošću ispisa) i *čuva se najmanje 12 mjeseci* od zadnjeg zapisa. QTH lokator (npr. `JN75XT` za Zagreb) precizno označava lokaciju.
   ],
   okvir-zamka[
     Kod *hitnog poziva (MAYDAY / SOS)* najvažnije je zapisati *točnu lokaciju, prirodu opasnosti i broj ugroženih osoba* te odmah obavijestiti nadležnu službu (*112*).

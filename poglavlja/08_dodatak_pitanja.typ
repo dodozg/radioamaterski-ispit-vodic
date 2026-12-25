@@ -166,7 +166,7 @@
 #pitanje(br: 65, r: "P", tekst: "Koja CEPT preporuka uređuje privremeni rad A razreda vani?", odg: "CEPT T/R 61-01", obj: "Za P razred: ECC/REC/(05)06.")
 #pitanje(br: 66, r: "P", tekst: "Najveća dopuštena vršna snaga (PEP) za P i A razred:", odg: "100 W (P) · 1500 W (A, uz iznimke)", obj: "Prema Pravilniku NN 150/22.")
 #pitanje(br: 67, r: "A", tekst: "Maksimalna snaga za A razred na 135,7–137,8 kHz (2200 m):", odg: "1 W EIRP (bez fonije!)", obj: "Samo A razred.")
-#pitanje(br: 68, r: "A", tekst: "Maksimalna snaga za A razred na 70 MHz (4 m) i 50 MHz (6 m):", odg: "10 W (70 MHz) · 100 W (50 MHz)", obj: "Česta pitanja iz A banke.")
+#pitanje(br: 68, r: "A", tekst: "Maksimalna snaga za A razred na 70 MHz (4 m) i 50 MHz (6 m):", odg: "10 W (4 m) · 500 W / 100 W (6 m)", obj: "NN 150/22: 500 W (50–50,5), 100 W (50,5–51,9); stara banka: 100 W.")
 #pitanje(br: 69, r: "A", tekst: "Smije li se na 30 m (10,100–10,150 MHz) raditi telefonijom?", odg: "Ne! (samo CW i uski digitalni)", obj: "Isto vrijedi i za 2200 m.")
 #pitanje(br: 70, r: "P", tekst: "Koliki je rok čekanja za ponovni izlazak na nepoloženi ispit?", odg: "Najmanje 2 mjeseca", obj: "Jednako za P i A razred.")
 #pitanje(br: 71, r: "P", tekst: "Od čega se sastoji pozivna oznaka radioamatera slušatelja?", odg: "Oznake „9A RS” i serijskog broja", obj: "SWL — samo prijam.")
@@ -203,7 +203,7 @@
 #pitanje(br: 85, r: "P", tekst: "Što znače QRK? i QRS?", odg: "Čitljivost signala? · Šaljite sporije", obj: "QRK ide od 1 do 5.")
 #pitanje(br: 86, r: "P", tekst: "Što znače QRZ? i QRU?", odg: "Tko me zove? · Imaš li što za mene?", obj: "QRT = prekidam rad.")
 #pitanje(br: 87, r: "P", tekst: "Što znače QSB i QSY?", odg: "Feding signala · Promijeni frekvenciju", obj: "QSL = potvrda prijama.")
-#pitanje(br: 88, r: "P", tekst: "Što označavaju kratice TX, RX i RPT?", odg: "Odašiljač · Prijamnik · Repetitor", obj: "Standardne kratice.")
+#pitanje(br: 88, r: "P", tekst: "Što označavaju kratice TX, RX i RPT?", odg: "Odašiljač · Prijamnik · Ponovite (Repeat)", obj: "Službena HRS banka (repetitor je RPTR).")
 #pitanje(br: 89, r: "P", tekst: "Kojom kraticom označavamo operaterku (ženu), a kojom operatora?", odg: "YL (operaterka) · OM (operator)", obj: "Pitanje iz službene banke.")
 #pitanje(br: 90, r: "P", tekst: "Što znače kratice AR, BK i PSE u telegrafiji?", odg: "Kraj odašiljanja · Prekid · Molim", obj: "VA/SK = završetak rada.")
 #pitanje(br: 91, r: "P", tekst: "Koliko znamenki ima izvješće u foniji (RS), a koliko u CW (RST)?", odg: "2 znamenke (59) · 3 znamenke (599)", obj: "T = kvaliteta tona u CW.")
@@ -211,7 +211,7 @@
 #pitanje(br: 93, r: "P", tekst: "Kojim državama pripadaju prefiksi S5, E7 i YU?", odg: "Slovenija · BiH · Srbija", obj: "4O = Crna Gora.")
 #pitanje(br: 94, r: "P", tekst: "Kojim državama pripadaju prefiksi OE, HA i DL?", odg: "Austrija · Mađarska · Njemačka", obj: "I = Italija, F = Francuska.")
 #pitanje(br: 95, r: "P", tekst: "Koji je dio 2-metarskog područja dodijeljen radioamaterima u RH?", odg: "144 – 146 MHz", obj: "70 cm je 430 – 440 MHz.")
-#pitanje(br: 96, r: "P", tekst: "Koji je dio 80 m i 40 m pojasa dodijeljen u RH?", odg: "3,5 – 3,8 MHz · 7,0 – 7,2 MHz", obj: "20 m: 14,0 – 14,35 MHz.")
+#pitanje(br: 96, r: "P", tekst: "Koji je dio 80 m i 40 m pojasa dodijeljen u RH?", odg: "3,5 – 3,8 MHz · 7,0 – 7,2 MHz", obj: "20 m: 14,0–14,35 MHz (P: 14,04–14,15 i 14,28–14,35).")
 #pitanje(br: 97, r: "P", tekst: "Koji je dio 15 m i 10 m pojasa dodijeljen u RH?", odg: "21,0 – 21,45 MHz · 28,0 – 29,7 MHz", obj: "Oba dostupna za P i A razred.")
 #pitanje(br: 98, r: "A", tekst: "Koji je dio 17 m i 23 cm pojasa dodijeljen A razredu u RH?", odg: "18,068–18,168 MHz · 1240–1300 MHz", obj: "17 m je WARC pojas.")
 #pitanje(br: 99, r: "P", tekst: "Što znači pozdrav 73 na kraju radioveze?", odg: "Srdačni pozdravi", obj: "Nikad se ne govori u množini.")
@@ -227,7 +227,7 @@
   naslov: "Simulacija službenog ispita (P razred i A razred)",
   razred: "P + A",
   uvod: [
-    Testiraj se bez gledanja u knjigu! Odgovori na svih 10 zadataka za svoj razred u *15 minuta*, a zatim provjeri rješenja na dnu stranice. Cilj za siguran prolaz je najmanje *8/10 točnih odgovora*.
+    Testiraj se bez gledanja u knjigu! Ovaj mini-test ima 10 zadataka (15 min, cilj *≥ 8/10*), dok službeni HRS ispit traje *90 min* za P razred (*60 pitanja, prag ≥ 60%* po cjelini, *0 €*) i *105 min* za A razred (*80 pitanja, prag ≥ 70%* po cjelini, *30 €*).
   ]
 )
 

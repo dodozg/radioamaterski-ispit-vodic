@@ -165,16 +165,15 @@
   columns: (1fr, 1fr),
   gutter: 8pt,
   kartica(boja: c-p, oznaka: "Kartica 09 · Propisi", naslov: "Razred P vs. Razred A (NN 150/22)")[
-    - *P razred:* do *100 W* PEP · *ERC Report 32*
-      - Pojasevi: 80, 40, 20, 15, 10 m, 2 m, 70 cm
-      - CEPT Novice: *ECC/REC/(05)06*
-    #v(3pt)
-    - *A razred:* do *1500 W* PEP\* · *CEPT T/R 61-02*
-      - Svi dodijeljeni pojasevi (uklj. 2200 m, 160 m, WARC, 6 m, 4 m, mikrovalove)
-      - Puna CEPT dozvola: *T/R 61-01*
-    #v(3pt)
-    - *ITU:* Regija 1 · Prefiks: *9A* · SWL: *9A RS* + broj
-    - *Regulator:* HAKOM · *Savez:* HRS · *Ponovni ispit:* 2 mj.
+    - *P razred:* do *100 W* PEP · *ERC Report 32* · *0 €*
+      - 80, 40, dio 20 m, 15, 10 m, 2 m, 70 cm, ≥ 23 cm
+      - Ispit: 60 pit. (3×30 min, ≥ 60%) · *ECC/REC/(05)06*
+    #v(2pt)
+    - *A razred:* do *1500 W* PEP\* · *T/R 61-02* · *30 €*
+      - Svi pojasevi (2200/630/60 m, WARC, 6/4 m, SHF)
+      - Ispit: 80 pit. (45+30+30 min, ≥ 70%) · *T/R 61-01*
+    #v(2pt)
+    - *ITU:* Regija 1 · *9A* · *SWL:* `9A RS` + br. · *Ponovni:* 2 mj.
   ],
   kartica(boja: c-ok, oznaka: "Kartica 10 · Frekvencije", naslov: "Službeni 2 m i 70 cm kanali")[
     *2 m (144 – 146 MHz, pomak −600 kHz):*
@@ -227,29 +226,27 @@
     - *DE* — od („ovdje”) · *K* — poziv za odašiljanje
     - *MSG* — poruka · *PSE* — molim, izvolite
     - *R* — primljeno (Roger) · *UR* — vaš
-    - *RX / TX* — prijamnik / odašiljač · *RPT* — repetitor
+    - *RX / TX* — prijamnik / odašiljač · *RPT* — ponovite (Repeat)
     - *VA / SK* — završetak rada
     - *YL / OM* — operaterka / operator
     - *73* — srdačni pozdravi
   ],
-  kartica(boja: c-warn, oznaka: "Kartica 14 · Posebni pojasevi", naslov: "Iznimke snaga i zabrane (A)")[
-    - *2200 m (135,7–137,8 kHz):* samo A, maks. *1 W EIRP*, *bez fonije*!
-    - *30 m (10,100–10,150 MHz):* samo CW i uski digitalni, *bez fonije*!
-    - *6 m (50–51,9 MHz):* A razred, do *100 W*
-    - *4 m (70 MHz):* A razred, maks. *10 W*
-    - *12 m (24,890–24,990 MHz):* WARC pojas (A razred)
-    #v(4pt)
+  kartica(boja: c-warn, oznaka: "Kartica 14 · Posebni pojasevi", naslov: "Iznimke snaga i zabrane (NN 150/22)")[
+    - *2200 m* i *630 m (472–479 kHz):* maks. *1 W EIRP*, bez fonije!
+    - *60 m (5351,5–5366,5 kHz):* maks. *15 W EIRP* (samo A)
+    - *30 m (10,1–10,15 MHz):* maks. *250 W*, samo A1A/F1B!
+    - *6 m:* *500 W* (50–50,5 MHz) / *100 W* (50,5–51,9 MHz)
+    - *4 m (70–70,45 MHz):* maks. *10 W* · *≥ 2,3 GHz:* *150 W* (A)
+    #v(3pt)
     *FT8 frekvencije (uvijek USB):*\
     80 m: `3,573` · 40 m: `7,074` · 20 m: `14,074` · 15 m: `21,074` · 10 m: `28,074 MHz`
   ],
   kartica(boja: c-ok, oznaka: "Kartica 15 · Dnevnik i UTC", naslov: "Pravila vođenja dnevnika (Log)")[
-    - Vrijeme se uvijek upisuje u *UTC*:
-      - Zimi (CET): `UTC = lokalno − 1 h`
-      - Ljeti (CEST): `UTC = lokalno − 2 h`
-    - *Papirnati dnevnik:* mora biti *uvezana bilježnica* (ne slobodni listovi).
-    - *Zabranjeno:* pisanje *običnom olovkom* i ostavljanje *praznih redaka*.
-    - *Identifikacija:* na početku, na kraju i svakih *10 minuta*.
-    - *QTH lokator (primjer Zagreb):* `JN75XT`
+    - Vrijeme u *UTC* (početak i kraj veze):
+      - Zimi (CET): `−1 h` · Ljeti (CEST): `−2 h`
+    - *Obvezni podaci:* datum, poč./kraj UTC, frekv., emisija i snaga, pozivna oznaka/lokacija, operator.
+    - *Papirnati:* uvezan, bez olovke i praznih redaka (ili PC s ispisom); *čuvati min. 12 mjeseci*!
+    - *Identifikacija:* početak, kraj i svakih *10 min* · *QTH:* `JN75XT`
   ],
   kartica(boja: c-a, oznaka: "Kartica 16 · Ispitni podsjetnik", naslov: "Česte zamke na P i A ispitu")[
     - *Vodiči / poluvodiči / izolatori:* bakar / silicij / keramika.
@@ -257,6 +254,6 @@
     - *Varikap dioda:* mijenja *kapacitet* naponom (u VCO/PLL).
     - *MUF:* najviša uporabljiva frekvencija za ionosfersku vezu.
     - *KV fonija:* ispod 10 MHz *LSB*; iznad 10 MHz i VHF *USB*.
-    - *Potvrda o sigurnosti:* za efektivnu izračenu snagu iznad propisanog praga (ERP).
+    - *Potvrda o sigurnosti:* za efektivnu izračenu snagu *ERP ≥ 100 W* (NN 150/22).
   ],
 )

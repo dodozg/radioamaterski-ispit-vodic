@@ -13,8 +13,8 @@ Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i
 
 ## Struktura projekta
 - `Radioamaterski-ispit-vizualni-vodic-9A.pdf` — glavni vizualni priručnik (59 stranica)
-- `Zbirka-sluzbenih-pitanja-P-i-A.pdf` — prateća zbirka svih 384 jedinstvenih službenih pitanja za samoprovjeru (ključ odgovora na kraju, 29 stranica)
-- `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` — riješeno izdanje zbirke za brzo učenje (svaki točan odgovor odmah istaknut zelenom bojom i ✓, 31 stranica)
+- `Zbirka-sluzbenih-pitanja-P-i-A.pdf` — prateća zbirka svih 502 jedinstvena službena pitanja za P i A razred (uključujući A-tehnički dio) za samoprovjeru (ključ odgovora na kraju, 40 stranica)
+- `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` — riješeno izdanje zbirke za brzo učenje (svih 502 pitanja s označenim točnim odgovorima ✓, 41 stranica)
 - `knjiga.typ` / `zbirka.typ` / `zbirka_rijeseno.typ` — glavne Typst datoteke
 - `template.typ` — dizajnerski sustav (paleta boja, oznake razreda, okviri)
 - `poglavlja/` — uvod, 7 poglavlja, Dodatak A (100 pitanja + simulacija) i Dodatak B (16 kartica)

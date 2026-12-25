@@ -26,11 +26,11 @@
   <!-- P vs A tablica snaga -->
   <rect x="28" y="156" width="352" height="72" rx="6" fill="#EFF6FF" stroke="#BFDBFE"/>
   <text x="42" y="176" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0B5394">RAZRED P (maks. 100 W PEP)</text>
-  <text x="42" y="194" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">KV: 80 m · 40 m · 20 m · 15 m · 10 m</text>
-  <text x="42" y="211" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">VHF/UHF: 2 m (144 MHz) · 70 cm (430 MHz)</text>
+  <text x="42" y="194" font-family="JetBrains Mono, monospace" font-size="8.0" fill="#0F172A">KV: 80, 40, dio 20 m (14,04–14,15 / 14,28–14,35), 15, 10 m</text>
+  <text x="42" y="211" font-family="JetBrains Mono, monospace" font-size="8.0" fill="#0F172A">VHF/UHF/SHF: 2 m · 70 cm · 23 cm i viši mikrovalovi</text>
 
   <rect x="400" y="156" width="352" height="72" rx="6" fill="#FFFBEB" stroke="#FCD34D"/>
   <text x="414" y="176" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#D97706">RAZRED A (maks. 1500 W PEP*)</text>
-  <text x="414" y="194" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">Svi pojasevi: 160 m – 10 m, WARC, 6 m,</text>
-  <text x="414" y="211" font-family="JetBrains Mono, monospace" font-size="8.5" fill="#0F172A">2 m, 70 cm i mikrovalni (*uz iznimke!)</text>
+  <text x="414" y="194" font-family="JetBrains Mono, monospace" font-size="8.0" fill="#0F172A">Svi pojasevi: 2200 m, 630 m, 160–10 m, WARC, 6 m, 4 m,</text>
+  <text x="414" y="211" font-family="JetBrains Mono, monospace" font-size="8.0" fill="#0F172A">2 m, 70 cm, 23 cm i ≥ 2,3 GHz (*uz iznimke NN 150/22!)</text>
 </svg>
