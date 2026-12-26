@@ -9,20 +9,27 @@
   - Paleta boja u SVG-ovima mora odgovarati `template.typ`: tamni antracit `#0F172A`, P-razred/signal `#0B5394`, A-razred/formule `#D97706`, primjeri/NF `#15803D`, zamke/upozorenja `#B91C1C`.
   - Sve sheme su čisti SVG (`slike/*.svg`), bez bitmap slika.
 
-## Trenutačni status izrade (DOVRŠENO I VIZUALNO PROVJERENO — 59 STRANICA)
-- [x] `fonts/` (`Inter-Regular.ttf` i `JetBrainsMono-Regular.ttf` — kompilacija bez ijednog upozorenja)
-- [x] `poglavlja/00_uvod.typ` (4 str.: Naslovnica, Kazalo sadržaja, Kako učiti, P vs. A razred)
+## Trenutačni status izrade (IZDANJE v2.1.0 — SPREMNO ZA TISAK I EKRAN)
+- [x] `fonts/` (`Inter-Regular.ttf` i `JetBrainsMono-Regular.ttf` — 0 upozorenja)
+- [x] `Radioamaterski-ispit-vizualni-vodic-9A.pdf` (**63 str.**, 1 tema = 1 stranica, neutralni bočni jezičci, prave A6 kartice 105×148 mm)
+- [x] `Radioamaterski-ispit-vizualni-vodic-9A-TISAK.pdf` (**64 str.**, zrcalne margine za dvostrani tisak i uvez + prazna str. 60 prije A6 kartica)
+- [x] `Zbirka-sluzbenih-pitanja-P-i-A.pdf` (**43 str.**, 502 jedinstvena službena pitanja, 65 crteža, ključ na kraju)
+- [x] `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` (**43 str.**, 502 riješena pitanja s označenim odgovorima ✓)
+- [x] `poglavlja/00_uvod.typ` (5 str.: Naslovnica, Kazalo, Kako učiti, Karta radioveze, P vs. A razred)
 - [x] `poglavlja/01_struja.typ` (6 str.: teme 1.1 – 1.6)
-- [x] `poglavlja/02_komponente.typ` (7 str.: teme 2.1 – 2.7 + varikap, ZE/ZB/ZC, fazni pomak 90°)
-- [x] `poglavlja/03_odasiljac.typ` (6 str.: teme 3.1 – 3.6 + PLL, η, indeks modulacije, RTTY/SSTV/Packet)
+- [x] `poglavlja/02_komponente.typ` (8 str.: teme 2.1 – 2.8, uklj. Elektronska cijev)
+- [x] `poglavlja/03_odasiljac.typ` (8 str.: teme 3.1 – 3.8, uklj. PLL/DDS i DSP)
 - [x] `poglavlja/04_prijamnik.typ` (5 str.: teme 4.1 – 4.5)
-- [x] `poglavlja/05_antene.typ` (8 str.: teme 5.1 – 5.8 + MUF, službeni 2 m kanali V40/V16/RV48/RV60)
+- [x] `poglavlja/05_antene.typ` (8 str.: teme 5.1 – 5.8)
 - [x] `poglavlja/06_mjerenja_sigurnost.typ` (6 str.: teme 6.1 – 6.6)
-- [x] `poglavlja/07_propisi_rad.typ` (7 str.: teme 7.1 – 7.7 + ITU S25, Rez. 640, SWL 9A RS, QTH JN75XT, pravila dnevnika, posebne snage, svi službeni Q-kodovi i kratice)
-- [x] `poglavlja/08_dodatak_pitanja.typ` (6 str.: 100 službenih ispitnih pitanja + Simulacija ispita za P i A razred)
-- [x] `poglavlja/09_dodatak_kartice.typ` (4 str.: 16 referentnih A6 kartica za ispis)
+- [x] `poglavlja/07_propisi_rad.typ` (7 str.: teme 7.1 – 7.7)
+- [x] `poglavlja/08_dodatak_pitanja.typ` (6 str.: 100 službenih pitanja + Simulacija ispita)
+- [x] `poglavlja/09_dodatak_kartice.typ` (4 str.: 16 pravih A6 kartica 105×148 mm)
 
-## Naredba za kompilaciju
+## Naredbe za kompilaciju
 ```powershell
 typst compile --font-path fonts knjiga.typ Radioamaterski-ispit-vizualni-vodic-9A.pdf
+typst compile --font-path fonts knjiga_tisak.typ Radioamaterski-ispit-vizualni-vodic-9A-TISAK.pdf
+typst compile --font-path fonts zbirka.typ Zbirka-sluzbenih-pitanja-P-i-A.pdf
+typst compile --font-path fonts zbirka_rijeseno.typ Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf
 ```

@@ -38,5 +38,17 @@
 #include "poglavlja/08_dodatak_pitanja.typ"
 #pagebreak()
 
+// Prazna stranica (str. 60) da izrezivanje A6 kartica (str. 61+) ne ošteti Simulaciju ispita (str. 59)
+#thumb-tab.update(none)
+#v(1fr)
+#align(center)[
+  #text(size: 9pt, fill: c-muted, style: "italic")[
+    Ova je stranica namjerno ostavljena praznom kako biste bez oštećenja simulacije ispita\
+    mogli izrezati referentne A6 kartice na sljedećim listovima.
+  ]
+]
+#v(1fr)
+#pagebreak()
+
 // Dodatak B: Kartice za radiopostaju (16 A6 kartica, 105 × 148 mm)
 #include "poglavlja/09_dodatak_kartice.typ"

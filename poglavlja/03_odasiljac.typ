@@ -263,7 +263,7 @@
 #okvir-primjer(naslov: "Izračun izlazne frekvencije PLL sintesajzera")[
   Referentni kristalni oscilator daje korak *$f_"ref" = 12","5 "kHz"$* ($0","0125 "MHz"$). Na koju vrijednost procesor postavlja programabilni djelitelj *$N$* da VCO daje točno *$145","500 "MHz"$*?
   #v(2pt)
-  $ N = f_"iz" / f_"ref" = (145","500 "MHz") / (0","0125 "MHz") = bold(11\,640) $
+  $ N = f_"iz" / f_"ref" = (145","500 "MHz") / (0","0125 "MHz") = bold(11" "640) $
   *(Kad okreneš gumb za jedan kanal više, $N$ se poveća za $1$ → frekvencija skoči za točno $+12","5 "kHz"$!)*
 ]
 

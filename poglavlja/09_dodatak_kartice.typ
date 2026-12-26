@@ -12,21 +12,22 @@
     stroke: (dash: "dashed", paint: c-border, thickness: 0.7pt),
     inset: 8mm,
   )[
-    #rect(width: 100%, fill: boja, radius: 3pt, inset: (x: 7pt, y: 4.5pt))[
-      #text(fill: white, weight: "bold", size: 7.8pt, tracking: 0.6pt)[#upper(oznaka)]
+    #rect(width: 100%, fill: boja, radius: 3pt, inset: (x: 8pt, y: 5pt))[
+      #text(fill: white, weight: "bold", size: 8.5pt, tracking: 0.6pt)[#upper(oznaka)]
       #h(1fr)
-      #text(fill: white, weight: "bold", size: 7.8pt)[9A · A6]
+      #text(fill: white, weight: "bold", size: 8.5pt)[9A · A6]
     ]
-    #v(6pt)
-    #text(size: 11.5pt, weight: "bold", fill: c-tekst)[#naslov]
-    #v(3.5pt)
-    #line(length: 100%, stroke: 0.9pt + boja)
-    #v(6pt)
-    #set text(size: 8.8pt)
+    #v(7pt)
+    #text(size: 13pt, weight: "bold", fill: c-tekst)[#naslov]
+    #v(4pt)
+    #line(length: 100%, stroke: 1pt + boja)
+    #v(7pt)
+    #set text(size: 9.8pt)
+    #set par(leading: 0.72em, spacing: 0.75em)
     #tijelo
     #if napomena != none [
       #place(bottom + left)[
-        #text(size: 6.8pt, fill: c-muted)[#napomena]
+        #text(size: 7.2pt, fill: c-muted)[#napomena]
       ]
     ]
   ]

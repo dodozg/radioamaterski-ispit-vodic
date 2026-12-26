@@ -16,16 +16,19 @@
 // Stanje za bočni jezičac poglavlja (vertical thumb tab)
 #let thumb-tab = state("thumb-tab", none)
 
+#let c-tab     = rgb("#334155") // Neutralna škriljeva za bočne jezičke poglavlja
+#let c-tab-alt = rgb("#1E293B") // Tamnija neutralna za uvod/dodatke
+
 #let odredi-tab(poglavlje) = {
-  if poglavlje.starts-with("Poglavlje 1") { (oznaka: "1 · STRUJA", idx: 1, boja: c-p) }
-  else if poglavlje.starts-with("Poglavlje 2") { (oznaka: "2 · KOMP.", idx: 2, boja: c-a) }
-  else if poglavlje.starts-with("Poglavlje 3") { (oznaka: "3 · TX", idx: 3, boja: c-p) }
-  else if poglavlje.starts-with("Poglavlje 4") { (oznaka: "4 · RX", idx: 4, boja: c-a) }
-  else if poglavlje.starts-with("Poglavlje 5") { (oznaka: "5 · ANTENE", idx: 5, boja: c-ok) }
-  else if poglavlje.starts-with("Poglavlje 6") { (oznaka: "6 · SIGURN.", idx: 6, boja: c-warn) }
-  else if poglavlje.starts-with("Poglavlje 7") { (oznaka: "7 · PROPISI", idx: 7, boja: c-p) }
-  else if poglavlje.starts-with("Dodatak A") { (oznaka: "DOD. A", idx: 8, boja: c-ok) }
-  else if poglavlje.starts-with("Uvod") or poglavlje.starts-with("Sadržaj") { (oznaka: "UVOD", idx: 0, boja: c-tekst) }
+  if poglavlje.starts-with("Poglavlje 1") { (oznaka: "1 · STRUJA", idx: 1, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 2") { (oznaka: "2 · KOMP.", idx: 2, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 3") { (oznaka: "3 · TX", idx: 3, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 4") { (oznaka: "4 · RX", idx: 4, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 5") { (oznaka: "5 · ANTENE", idx: 5, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 6") { (oznaka: "6 · SIGURN.", idx: 6, boja: c-tab) }
+  else if poglavlje.starts-with("Poglavlje 7") { (oznaka: "7 · PROPISI", idx: 7, boja: c-tab) }
+  else if poglavlje.starts-with("Dodatak A") { (oznaka: "DOD. A", idx: 8, boja: c-tab-alt) }
+  else if poglavlje.starts-with("Uvod") or poglavlje.starts-with("Sadržaj") { (oznaka: "UVOD", idx: 0, boja: c-tab-alt) }
   else { none }
 }
 
@@ -37,9 +40,9 @@
   set page(
     paper: "a4",
     margin: if tisak {
-      (top: 19mm, bottom: 19mm, inside: 22mm, outside: 16mm)
+      (top: 17mm, bottom: 17mm, inside: 20mm, outside: 13mm)
     } else {
-      (top: 19mm, bottom: 19mm, left: 19mm, right: 19mm)
+      (top: 17mm, bottom: 17mm, left: 15mm, right: 15mm)
     },
     foreground: context {
       let pg = counter(page).get().first()
