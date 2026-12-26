@@ -62,7 +62,7 @@
   naslov: "",
   podnaslov: "",
   autor: "Domagoj Zoričić",
-  izdanje: "Izdanje 2027. (v2.0) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855",
+  izdanje: "Izdanje 2027. (v2.1.1) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855",
   kartica3-nadnaslov: "ZA SAMOPROVJERU",
   kartica3-naslov: "Ključ na kraju",
   kartica3-opis: "Vježbaj bez virkanja u rješenja.",
@@ -144,7 +144,7 @@
   kartica3-opis: "Brzo učenje i ponavljanje.",
   naslov: [Zbirka službenih\ ispitnih pitanja\ (riješeno izdanje)],
   podnaslov: [502 jedinstvena pitanja za P i A razred s odmah označenim točnim odgovorima (zeleno ✓) za brzo učenje bez listanja — prateće izdanje uz „Radioamaterski ispit: vizualni vodič”.],
-  izdanje: "Izdanje 2027. (v2.0) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855"
+  izdanje: "Izdanje 2027. (v2.1.1) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855"
 )
 
 // --- UVOD I SADRŽAJ ZBIRKE ---
@@ -465,7 +465,7 @@
 #v(4pt)
 #qp(139, "P", [Koja je zadaća izlaznog stupnja odašiljača (predajnika)?], [Oslabiti signal na zahtijevanu razinu], [Pojačati izlazni signal na zahtijevanu razinu], [Omogućiti što veći utjecaj sljedećeg stupnja na oscilator], [Demodulirati amplitudno modulirani signal], tocan: "B")
 #v(4pt)
-#qp(140, "P", [Kolika je vrijednost impedance na antenskom priključku radioamaterskog odašiljača (predajnika)?], [240 Ohm], [300 Ohm], [75 Ohm], [50 Ohm], tocan: "D")
+#qp(140, "P", [Kolika je vrijednost impedancije na antenskom priključku radioamaterskog odašiljača (predajnika)?], [240 Ohm], [300 Ohm], [75 Ohm], [50 Ohm], tocan: "D")
 #v(4pt)
 #qp(141, "P", [Što dobijemo na izlazu balansnog modulatora?], [USB signal], [LSB signal], [DSB signal], [SSB signal], tocan: "C")
 #v(4pt)
@@ -624,15 +624,15 @@
 #v(4pt)
 #qp(4, "P", [Što znači kratica IARU?], [Hrvatski radioamaterski savez], [Međunarodni savez radioamatera], [Udruženje radio klubova], [Udruženje amatera Italije], tocan: "B")
 #v(4pt)
-#qp(5, "P", [Da li su amaterska područja (bandovi) uvijek isključivo amaterski?], [Da], [Ne], [Neznam], [Ako HRS posebno odobri], tocan: "B")
+#qp(5, "P", [Da li su amaterska područja (bandovi) uvijek isključivo amaterski?], [Da], [Ne], [Ne znam], [Ako HRS posebno odobri], tocan: "B")
 #v(4pt)
 #qp(6, "P", [Koji je međunarodni znak za opasnost u radu telefonijom?], [Nema ga], [MAYDAY(mejdej)], [Help], [Sami ga određujemo], tocan: "B")
 #v(4pt)
 #qp(7, "P", [Da li je radioamater obvezan sudjelovati u radioamaterskim natjecanjima?], [Da], [Ne], [Samo u nekim natjecanjima], [Samo ako to odredi HRS], tocan: "B")
 #v(4pt)
-#qp(8, "P", [U kojem regionu IARU se nalazi Hrvatska?], [Prvom], [Drugom], [Trećem], [Neznam], tocan: "A")
+#qp(8, "P", [U kojem regionu IARU se nalazi Hrvatska?], [Prvom], [Drugom], [Trećem], [Ne znam], tocan: "A")
 #v(4pt)
-#qp(9, "P", [Na kojim KV frekvencijskim područjima se koristi LSB modulacija?], [Na svim područjima], [Na 3,5 i 7 MHz], [Na 14,21 i 28 MHz], [Neznam], tocan: "B")
+#qp(9, "P", [Na kojim KV frekvencijskim područjima se koristi LSB modulacija?], [Na svim područjima], [Na 3,5 i 7 MHz], [Na 14,21 i 28 MHz], [Ne znam], tocan: "B")
 #v(4pt)
 #qp(10, "P", [Prije poziva CQ moramo provjeriti je li frekvencija slobodna:], [Samo na telegrafiji], [Da], [Ne], [Prvo pozivamo a zatim provjeravamo], tocan: "B")
 #v(4pt)
@@ -805,7 +805,7 @@
 #v(4pt)
 #qp(36, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na vozilu može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/M“ za telegrafiju odnosno riječ „MOBILE“ za telefoniju], [Oznaku „/V“ za telegrafiju odnosno riječ „VOZILO“ za telefoniju], [Oznaku „/MM za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AUTOMOBIL“ za telefoniju], tocan: "A")
 #v(4pt)
-#qp(37, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na plovilu ili na prekooceanskoj sportskoj brodici može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/P“ za telegrafiju odnosno riječ „PLOVILO“ za telefoniju], [Oznaku „/PB“ za telegrafiju odnosno riječ „PREKOOCENASKA BRODICA“ telefoniju], [Oznaku „/MM“ za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/PSB“ za telegrafiju odnosno riječ „PREKOOCENSKA SPORTSKA BRODICA“], tocan: "C")
+#qp(37, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na plovilu ili na prekooceanskoj sportskoj brodici može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/P“ za telegrafiju odnosno riječ „PLOVILO“ za telefoniju], [Oznaku „/PB“ za telegrafiju odnosno riječ „PREKOOCEANSKA BRODICA“ telefoniju], [Oznaku „/MM“ za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/PSB“ za telegrafiju odnosno riječ „PREKOOCENSKA SPORTSKA BRODICA“], tocan: "C")
 #v(4pt)
 #qp(38, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na zrakoplovu može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/Z“ za telegrafiju odnosno riječ „ZRAKOPLOV“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AVION“ za telefoniju], [Oznaku „/ZP“ za telegrafiju odnosno riječ „ZRAČNO PLOVILO“ za telefoniju], [Oznaku „/AM“ za telegrafiju odnosno riječ „AIR MOBILE“ za telefoniju], tocan: "D")
 #v(4pt)
@@ -1160,17 +1160,17 @@
 #v(4pt)
 #qp(90, "A", [Duljina strane quad radijatora i polarizacija su:], [λ/4 vertikalna], [λ/2 horizontalna], [λ/2 vertikalna], [λ/4 horizontalna], tocan: "D", slika: "slike_zbirka/A_teh_186b.png")
 #v(4pt)
-#qp(91, "A", [Koji od navedenih spojnih vodova je najpogodniji za napajanje savijenog dipola?], [Koaksijalni vod impedance 50 Ω], [Koaksijalni vod impedance 75 Ω], [Dvožični simetričan vod impedance 300 Ω], [Dvožični simetrični vod impedance 600 Ω], tocan: "C")
+#qp(91, "A", [Koji od navedenih spojnih vodova je najpogodniji za napajanje savijenog dipola?], [Koaksijalni vod impedancije 50 Ω], [Koaksijalni vod impedancije 75 Ω], [Dvožični simetričan vod impedancije 300 Ω], [Dvožični simetrični vod impedancije 600 Ω], tocan: "C")
 #v(4pt)
 #qp(92, "A", [Koja od navedenih antena je širokopojasna?], [Dipol], [Yagi], [Logaritamsko-periodična antena], [GP antena], tocan: "C")
 #v(4pt)
-#qp(93, "A", [Kakav utjecaj ima relativna dielektrična konstanta na brzinu širenja elektromagnetskog vala?], [Brzina širenja vala povećava se kad je diaelekktrička konstanta veća od 1], [Brzina širenja se ne mijenja], [Kada je dielektrična konstanta veća od 1, brzina širenja se smanjuje], [Osnovne karakteristike materijala ne utječu na brzinu širenja elektromagnetskog vala], tocan: "C")
+#qp(93, "A", [Kakav utjecaj ima relativna dielektrična konstanta na brzinu širenja elektromagnetskog vala?], [Brzina širenja vala povećava se kad je dielektrična konstanta veća od 1], [Brzina širenja se ne mijenja], [Kada je dielektrična konstanta veća od 1, brzina širenja se smanjuje], [Osnovne karakteristike materijala ne utječu na brzinu širenja elektromagnetskog vala], tocan: "C")
 #v(4pt)
 #qp(94, "A", [Koliki je brzina elektromagnetskog vala u vodu koji ima koeficijent skraćenja 0,5?], [300000 km/s], [200000 km/s], [150000 km/s], [15000 km/s], tocan: "C")
 #v(4pt)
-#qp(95, "A", [Vod na slici ima impedancu Z. S kolikim opterećenjem R dobijemo raspored napona uzduž voda, kao što prikazuje slika?], [R=Z], [R=0], [R=∞], [R\>Z], tocan: "A", slika: "slike_zbirka/A_teh_199.png")
+#qp(95, "A", [Vod na slici ima impedanciju Z. S kolikim opterećenjem R dobijemo raspored napona uzduž voda, kao što prikazuje slika?], [R=Z], [R=0], [R=∞], [R\>Z], tocan: "A", slika: "slike_zbirka/A_teh_199.png")
 #v(4pt)
-#qp(96, "A", [Zašto je interesantan vod dužine ¼ valne dužine?], [Vod je kratak i ima male gubitke], [Upotrebljava se kao transformator impedance], [Rezonantan je i zato bolje prenosi energiju], [To je najkraća duljina koju ima smisla upotrebljavati], tocan: "B")
+#qp(96, "A", [Zašto je interesantan vod dužine ¼ valne dužine?], [Vod je kratak i ima male gubitke], [Upotrebljava se kao transformator impedancije], [Rezonantan je i zato bolje prenosi energiju], [To je najkraća duljina koju ima smisla upotrebljavati], tocan: "B")
 #v(4pt)
 #qp(97, "A", [Transformator s pomoću kojeg se prijenosni vod od 75 Ω prilagođava na antensku impedanciju od 300 Ω treba imati omjer transformacije:], [1: 1], [1: 4], [1: 5], [1: 2], tocan: "B")
 #v(4pt)

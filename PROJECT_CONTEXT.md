@@ -9,11 +9,11 @@
   - Paleta boja u SVG-ovima mora odgovarati `template.typ`: tamni antracit `#0F172A`, P-razred/signal `#0B5394`, A-razred/formule `#D97706`, primjeri/NF `#15803D`, zamke/upozorenja `#B91C1C`.
   - Sve sheme su čisti SVG (`slike/*.svg`), bez bitmap slika.
 
-## Trenutačni status izrade (IZDANJE v2.1.0 — SPREMNO ZA TISAK I EKRAN)
+## Trenutačni status izrade (IZDANJE v2.1.1 — SPREMNO ZA TISAK I EKRAN)
 - [x] `fonts/` (`Inter-Regular.ttf` i `JetBrainsMono-Regular.ttf` — 0 upozorenja)
 - [x] `Radioamaterski-ispit-vizualni-vodic-9A.pdf` (**63 str.**, 1 tema = 1 stranica, neutralni bočni jezičci, prave A6 kartice 105×148 mm)
 - [x] `Radioamaterski-ispit-vizualni-vodic-9A-TISAK.pdf` (**64 str.**, zrcalne margine za dvostrani tisak i uvez + prazna str. 60 prije A6 kartica)
-- [x] `Zbirka-sluzbenih-pitanja-P-i-A.pdf` (**43 str.**, 502 jedinstvena službena pitanja, 65 crteža, ključ na kraju)
+- [x] `Zbirka-sluzbenih-pitanja-P-i-A.pdf` (**42 str.**, 502 jedinstvena službena pitanja, 65 crteža, ključ na kraju)
 - [x] `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` (**43 str.**, 502 riješena pitanja s označenim odgovorima ✓)
 - [x] `poglavlja/00_uvod.typ` (5 str.: Naslovnica, Kazalo, Kako učiti, Karta radioveze, P vs. A razred)
 - [x] `poglavlja/01_struja.typ` (6 str.: teme 1.1 – 1.6)

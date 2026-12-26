@@ -13,8 +13,9 @@
 #let c-bg      = rgb("#F8FAFC")
 #let c-border  = rgb("#CBD5E1")
 
-// Stanje za bočni jezičac poglavlja (vertical thumb tab)
+// Stanje za bočni jezičac poglavlja i oznaku tiskarskog izdanja
 #let thumb-tab = state("thumb-tab", none)
+#let je-tisak = state("je-tisak", false)
 
 #let c-tab     = rgb("#334155") // Neutralna škriljeva za bočne jezičke poglavlja
 #let c-tab-alt = rgb("#1E293B") // Tamnija neutralna za uvod/dodatke
@@ -33,6 +34,7 @@
 }
 
 #let postavi-dokument(doc, tisak: false) = {
+  je-tisak.update(tisak)
   set document(
     title: "Radioamaterski ispit: vizualni vodič",
     author: "Domagoj Zoričić",

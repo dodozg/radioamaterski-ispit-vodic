@@ -5,7 +5,7 @@
 
 Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i **A razred**) prema važećem **Pravilniku o amaterskim radijskim komunikacijama (NN 150/22)**, CEPT preporuci **T/R 61-02 (HAREC)**, **ERC Report 32** i službenim odlukama **HAKOM-a / HRS-a (2026.)**.
 
-## Značajke priručnika (v2.0.0)
+## Značajke priručnika (v2.1.1)
 - **63 A4 stranice** po pravilu **1 tema = točno 1 stranica** (bez prelijevanja), s bočnim jezičcima poglavlja (*thumb tabs*) za brzo listanje.
 - **Čiste vektorske SVG sheme** s formulama postavljenima izravno uz komponente i numeriranim putem signala (*„prstom po signalu”*), uključujući *Kartu jedne radioveze*, *Elektronsku cijev i Pi-član (A)*, *PLL i DDS sintezu (A)* te *Osnove DSP-a i Nyquistov teorem (A)*.
 - **Dodatak A:** 100 službeno usklađenih ispitnih pitanja s odgovorima i objašnjenjima + simulacija ispita za P i A razred.
@@ -13,9 +13,9 @@ Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (**P razred** i
 
 ## Struktura projekta
 - `Radioamaterski-ispit-vizualni-vodic-9A.pdf` — glavni vizualni priručnik za ekran i jednostrani ispis (63 stranice)
-- `Radioamaterski-ispit-vizualni-vodic-9A-TISAK.pdf` — izdanje za **obostrani tisak i uvez** sa zrcalnim marginama (`inside: 22 mm`, `outside: 16 mm`) i vanjskim bočnim jezičcima (63 stranice)
-- `Zbirka-sluzbenih-pitanja-P-i-A.pdf` — prateća zbirka svih 502 jedinstvena službena pitanja za P i A razred (sa svim shemama za P i A) za samoprovjeru (ključ odgovora na kraju)
-- `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` — riješeno izdanje zbirke za brzo učenje (svih 502 pitanja s označenim točnim odgovorima ✓)
+- `Radioamaterski-ispit-vizualni-vodic-9A-TISAK.pdf` — izdanje za **obostrani tisak i uvez** sa zrcalnim marginama (`inside: 20 mm`, `outside: 13 mm`), vanjskim bočnim jezičcima i praznom str. 60 prije A6 kartica (64 stranice)
+- `Zbirka-sluzbenih-pitanja-P-i-A.pdf` — prateća zbirka svih 502 jedinstvena službena pitanja za P i A razred (65 crteža) za samoprovjeru (ključ odgovora na kraju, 42 stranice)
+- `Zbirka-sluzbenih-pitanja-P-i-A-RIJESENO.pdf` — riješeno izdanje zbirke za brzo učenje (svih 502 pitanja s označenim točnim odgovorima ✓, 43 stranice)
 - `knjiga.typ` / `knjiga_tisak.typ` / `zbirka.typ` / `zbirka_rijeseno.typ` — glavne Typst datoteke
 - `template.typ` — dizajnerski sustav (paleta boja, oznake razreda, bočni jezičci, okviri)
 - `poglavlja/` — uvod, 7 poglavlja, Dodatak A (100 pitanja + simulacija) i Dodatak B (16 A6 kartica)

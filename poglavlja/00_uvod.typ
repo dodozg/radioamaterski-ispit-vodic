@@ -35,7 +35,7 @@
   [*Poglavlje 6*], [*Mjerenja, smetnje i sigurnost:* Instrumenti, TVI/BCI po redu, Električna sigurnost, Munja i uzemljenje, RF zračenje, Rad na terenu], [*41 – 46*],
   [*Poglavlje 7*], [*Propisi i prva veza:* ITU/CEPT/HAKOM/HRS, Bandplan i snage, 9A pozivne oznake, Fonetska abeceda, RST i Q-kodovi, Tijek QSO-a, Log/UTC/MAYDAY], [*47 – 53*],
   [*Dodatak A*], [*Službena provjera znanja:* 100 ispitnih pitanja s objašnjenjima + simulacija ispita (P i A razred) prema službenim ispitnim pitanjima], [*54 – 59*],
-  [*Dodatak B*], [*Kartice za radiopostaju:* 16 referentnih kartica u točnom A6 formatu (105 × 148 mm) — ispiši na 100 % bez smanjivanja i izreži], [*60 – 63*],
+  [*Dodatak B*], [*Kartice za radiopostaju:* 16 referentnih kartica u točnom A6 formatu (105 × 148 mm) — ispiši na 100 % bez smanjivanja i izreži], [#context if je-tisak.get() [*61 – 64*] else [*60 – 63*]],
 )
 
 #v(5pt)
@@ -47,7 +47,7 @@
 #v(6pt)
 #block(width: 100%, fill: c-bg, stroke: 0.5pt + c-border, radius: 4pt, inset: (x: 8pt, y: 5pt))[
   #set text(size: 7.5pt, fill: c-muted)
-  *Impresum:* Autor i urednik: *Domagoj Zoričić* (u suradnji s Google Antigravity / Gemini) · Izdanje *v2.0.0* (2026./2027.) · Priprema i prijelom: Typst + SVG · Izvori: Pravilnik NN 150/22, HRS, HAKOM · Licenca: *CC BY 4.0* · DOI: `10.5281/zenodo.25639855`.
+  *Impresum:* Autor i urednik: *Domagoj Zoričić* (u suradnji s Google Antigravity / Gemini) · Izdanje *v2.1.1* (2026./2027.) · Priprema i prijelom: Typst + SVG · Izvori: Pravilnik NN 150/22, HRS, HAKOM · Licenca: *CC BY 4.0* · DOI: `10.5281/zenodo.25639855`.
 ]
 
 #pagebreak()

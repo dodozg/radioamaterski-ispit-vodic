@@ -39,37 +39,48 @@
   rows: (148mm, 148mm),
   gutter: 0mm,
   kartica(boja: c-p, oznaka: "Kartica 01 · Formule", naslov: "Ohmov zakon, snaga i η", napomena: "Ispiši na 100 % bez smanjivanja — točan A6 format (105 × 148 mm) · reži po isprekidanoj liniji.")[
-    - *$U = I dot R$* (napon u voltima, V)
-    - *$I = U / R$* (struja u amperima, A)
-    - *$R = U / I$* (otpor u omima, $Omega$)
-    - *$P = U dot I = I^2 dot R = U^2 / R$* (snaga, W)
-    #v(4pt)
-    *Energija:* $E = P dot t$ (Wh, kWh)\
-    *Djelotvornost:* $eta = (P_"iz" / P_"ul") dot 100%$\
-    *AC:* $U_"max" = U_"ef" dot sqrt(2) approx 1","41 dot U_"ef"$
-    #v(4pt)
-    *Osnovne jedinice:* $1 "k"Omega = 1000 Omega$ · $1 "mA" = 0","001 "A"$
+    #set text(size: 10.2pt)
+    - $U = I dot R$ #h(6pt) $display(I = U / R)$ #h(6pt) $display(R = U / I)$
+    #v(6pt)
+    - $P = U dot I = I^2 dot R = display(U^2 / R)$
+    #v(6pt)
+    - *Energija:* $E = P dot t$ *(Wh, kWh)*
+    #v(5pt)
+    - *Djelotvornost:* $display(eta = P_"iz" / P_"ul" dot 100%)$
+    #v(5pt)
+    - *AC vršni:* $U_"max" = U_"ef" dot sqrt(2) approx 1","41 dot U_"ef"$
+    #v(7pt)
+    #text(size: 8.8pt, fill: c-muted)[Jedinice: $U$ [V], $I$ [A], $R$ [$Omega$], $P$ [W] · $1 "k"Omega = 1000 Omega$ · $1 "mA" = 0","001 "A"$]
   ],
   kartica(boja: c-a, oznaka: "Kartica 02 · Formule", naslov: "Spojevi R, C, L i rezonancija")[
     *Otpornici (R) i zavojnice (L):*\
+    #v(2pt)
     - Serijski: $R_"uk" = R_1 + R_2$
-    - Paralelno: $R_"uk" = (R_1 dot R_2) / (R_1 + R_2)$
-    #v(4pt)
+    - Paralelno: $display(R_"uk" = (R_1 dot R_2) / (R_1 + R_2))$
+    #v(6pt)
     *Kondenzatori (C) — obrnuto!*\
+    #v(2pt)
     - Paralelno: $C_"uk" = C_1 + C_2$
-    - Serijski: $1/C_"uk" = 1/C_1 + 1/C_2$
+    - Serijski: $display(1/C_"uk" = 1/C_1 + 1/C_2)$
+    #v(6pt)
+    *Reaktancija, rezonancija i faza (A):*\
+    #v(2pt)
+    - $X_L = 2 pi f L$ #h(8pt) $display(X_C = 1 / (2 pi f C))$
     #v(4pt)
-    *Reaktancija, faza i rezonancija (A):*\
-    - $X_L = 2 pi f L$ · $X_C = 1 / (2 pi f C)$
-    - $f_0 = 1 / (2 pi sqrt(L C))$ · $Q = f_0 / B$
+    - $display(f_0 = 1 / (2 pi sqrt(L C)))$ #h(8pt) $display(Q = f_0 / B)$
+    #v(4pt)
     - *Faza:* u L *napon* prednjači $90 degree$; u C *struja* prednjači $90 degree$.
   ],
   kartica(boja: c-ok, oznaka: "Kartica 03 · Antene", naslov: "Valna duljina, dipol i SWR")[
-    - *Valna duljina:* $lambda ["m"] = 300 / f ["MHz"]$
-    - *Poluvalni dipol:* $L ["m"] = (142","5) / f ["MHz"]$
-    - *Jedan krak:* $L/2 = (71","25) / f ["MHz"]$
-    - *Vertikala ($lambda/4$):* $L approx (71","2) / f ["MHz"]$
-    #v(5pt)
+    #set text(size: 10.2pt)
+    - *Valna duljina:* #h(4pt) $display(lambda = 300 / f)$
+    #v(6pt)
+    - *Poluvalni dipol:* #h(4pt) $display(L = (142","5) / f)$ #h(6pt) *(krak: $display((71","25) / f)$)*
+    #v(6pt)
+    - *Vertikala ($lambda/4$):* #h(4pt) $display(L approx (71","2) / f)$
+    #v(4pt)
+    #text(size: 8.6pt, fill: c-muted)[Jedinice u gornjim formulama: $f$ u *MHz*, a $lambda$ i $L$ u *metrima* (m).]
+    #v(7pt)
     *SWR (čisti otpor):* veći / manji\
     - 1:1 – 1,5:1 → odlično · 1,5:1 – 2:1 → dobro
     - > 3:1 → provjeri antenu/kabel!
