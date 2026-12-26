@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <rect x="6" y="6" width="768" height="378" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="24" y="30" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#0B5394">PUT SIGNALA KROZ CIJELU KNJIGU: OD GLASA OPERATORA A DO ZVUČNIKA OPERATORA B</text>
+
+  <!-- IONOSFERA (GORNJI LUK) -->
+  <path d="M 190,104 Q 390,34 590,104" fill="none" stroke="#93C5FD" stroke-width="18" stroke-linecap="round" opacity="0.45"/>
+  <path d="M 190,104 Q 390,34 590,104" fill="none" stroke="#0B5394" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="292" y="46" width="196" height="36" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="390" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0B5394">IONOSFERA (SLOJEVI D, E, F)</text>
+  <text x="390" y="75" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" fill="#64748B">Odbijanje KV valova · Poglavlje 5</text>
+
+  <!-- PUT VALA KROZ IONOSFERU (KV) -->
+  <path d="M 272,156 Q 332,96 390,86" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arr-o)"/>
+  <path d="M 390,86 Q 448,96 508,156" fill="none" stroke="#D97706" stroke-width="2.5" marker-end="url(#arr-o)"/>
+  <rect x="314" y="112" width="152" height="18" rx="4" fill="#FFFBEB" stroke="#FCD34D"/>
+  <text x="390" y="124" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="bold" fill="#D97706">KV val (3–30 MHz) · preskok</text>
+
+  <!-- IZRAVNI VAL (VHF/UHF) -->
+  <line x1="286" y1="168" x2="494" y2="168" stroke="#15803D" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arr-g)"/>
+  <rect x="318" y="152" width="144" height="30" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="390" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">IZRAVNI VAL / REPETITOR</text>
+  <text x="390" y="177" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#0F172A">VHF (2 m) · UHF (70 cm)</text>
+
+  <!-- LIJEVA STRANA: POSTAJA A (ODAŠILJAČ) -->
+  <rect x="20" y="114" width="256" height="184" rx="8" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <rect x="20" y="114" width="256" height="24" rx="8" fill="#0B5394"/>
+  <text x="148" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="white">POSTAJA A · ODAŠILJANJE (TX)</text>
+
+  <!-- 1. Mikrofon -->
+  <rect x="32" y="148" width="106" height="48" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+  <text x="85" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">1. GLAS / CW</text>
+  <text x="85" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Mikrofon (NF)</text>
+  <text x="85" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748B">300–3000 Hz</text>
+
+  <!-- Strelica 1->2 -->
+  <line x1="138" y1="172" x2="156" y2="172" stroke="#15803D" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- 2. Odašiljač -->
+  <rect x="158" y="148" width="106" height="48" rx="6" fill="white" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="211" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">2. ODAŠILJAČ</text>
+  <text x="211" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Modulator + PA</text>
+  <text x="211" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#D97706">Poglavlje 3</text>
+
+  <!-- Strelica 2->3 -->
+  <line x1="211" y1="196" x2="211" y2="216" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <!-- 3. LPF + SWR + Kabel -->
+  <rect x="32" y="218" width="106" height="66" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+  <text x="85" y="235" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">NAPAJANJE</text>
+  <text x="85" y="249" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">13,8 V DC / 230 V</text>
+  <text x="85" y="262" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Sigurnost · FID</text>
+  <text x="85" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#B91C1C">Poglavlja 1 &amp; 6</text>
+
+  <rect x="158" y="218" width="106" height="66" rx="6" fill="white" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="211" y="235" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">3. LPF + KOAKS</text>
+  <text x="211" y="249" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">50 Ω · SWR-metar</text>
+  <text x="211" y="262" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Balun → Antena</text>
+  <text x="211" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#0B5394">Poglavlja 2 &amp; 5</text>
+
+  <!-- Antena A simbol -->
+  <line x1="276" y1="248" x2="294" y2="248" stroke="#0B5394" stroke-width="2"/>
+  <line x1="294" y1="248" x2="294" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <line x1="280" y1="164" x2="294" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <line x1="308" y1="164" x2="294" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <text x="294" y="264" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#0B5394">TX ANT</text>
+
+  <!-- Antena B simbol -->
+  <line x1="486" y1="248" x2="504" y2="248" stroke="#0B5394" stroke-width="2"/>
+  <line x1="486" y1="248" x2="486" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <line x1="472" y1="164" x2="486" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <line x1="500" y1="164" x2="486" y2="178" stroke="#0B5394" stroke-width="2.5"/>
+  <text x="486" y="264" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#0B5394">RX ANT</text>
+
+  <!-- DESNA STRANA: POSTAJA B (PRIJAMNIK) -->
+  <rect x="504" y="114" width="256" height="184" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+  <rect x="504" y="114" width="256" height="24" rx="8" fill="#D97706"/>
+  <text x="632" y="130" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="white">POSTAJA B · PRIJAM (RX)</text>
+
+  <!-- 4. Ulaz + Mješač -->
+  <rect x="516" y="218" width="106" height="66" rx="6" fill="white" stroke="#D97706" stroke-width="1.5"/>
+  <text x="569" y="235" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">4. SUPERHET</text>
+  <text x="569" y="249" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Ulazni krug + LO</text>
+  <text x="569" y="262" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Mješač → MF filtar</text>
+  <text x="569" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#D97706">Poglavlje 4</text>
+
+  <!-- Strelica 4->5 -->
+  <line x1="569" y1="218" x2="569" y2="198" stroke="#D97706" stroke-width="2" marker-end="url(#arr-o)"/>
+
+  <!-- 5. Demodulator -->
+  <rect x="516" y="148" width="106" height="48" rx="6" fill="white" stroke="#D97706" stroke-width="1.5"/>
+  <text x="569" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">5. DETEKTOR</text>
+  <text x="569" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">SSB/CW/FM + AGC</text>
+  <text x="569" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748B">izdvaja govor</text>
+
+  <!-- Strelica 5->6 -->
+  <line x1="622" y1="172" x2="640" y2="172" stroke="#15803D" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- 6. Zvučnik -->
+  <rect x="642" y="148" width="106" height="48" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.5"/>
+  <text x="695" y="165" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">6. ZVUČNIK</text>
+  <text x="695" y="178" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Čujni govor (NF)</text>
+  <text x="695" y="190" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#15803D">„59, 73 de 9A!”</text>
+
+  <!-- Log i propisi -->
+  <rect x="642" y="218" width="106" height="66" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.5"/>
+  <text x="695" y="235" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">DNEVNIK (LOG)</text>
+  <text x="695" y="249" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">UTC · RST · Q-kod</text>
+  <text x="695" y="262" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">9A oznaka · QSL</text>
+  <text x="695" y="276" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#0B5394">Poglavlje 7</text>
+
+  <!-- DONJA TRAKA: 7 POGLAVLJA KAO JEDNA PRIČA -->
+  <rect x="20" y="314" width="740" height="58" rx="7" fill="white" stroke="#CBD5E1"/>
+  <text x="390" y="332" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0F172A">SVE ŠTO UČIŠ IMA TOČNO SVOJE MJESTO NA OVOJ KARTI:</text>
+  <text x="390" y="349" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0B5394" font-weight="bold">Pogl. 1 Struja  →  Pogl. 2 Komponente  →  Pogl. 3 Odašiljač  →  Pogl. 4 Prijamnik  →  Pogl. 5 Antene</text>
+  <text x="390" y="364" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#64748B">Pogl. 6 Sigurnost i EMC (štiti tebe i susjede)   ·   Pogl. 7 Propisi i pravila rada (red u eteru, NN 150/22)</text>
+</svg>

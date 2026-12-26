@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 290" width="100%">
+  <defs>
+    <marker id="arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0B5394"/>
+    </marker>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803D"/>
+    </marker>
+  </defs>
+
+  <!-- GORNJI PANEL: LANAC DIGITALNE OBRADE SIGNALA (DSP / SDR) -->
+  <rect x="6" y="6" width="768" height="122" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="22" y="27" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#0B5394">1. LANAC DIGITALNE OBRADE SIGNALA (DSP / SDR PRIJAMNIK)</text>
+
+  <!-- 1. Anti-aliasing LPF -->
+  <rect x="20" y="44" width="128" height="68" rx="6" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.6"/>
+  <text x="84" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#B91C1C">1. ANTI-ALIASING</text>
+  <text x="84" y="76" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Analogni LPF</text>
+  <text x="84" y="90" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="bold" fill="#B91C1C">reže sve &gt; f_s / 2</text>
+  <text x="84" y="103" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" fill="#64748B">(sprječava preklapanje)</text>
+  <line x1="148" y1="78" x2="170" y2="78" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <!-- 2. ADC -->
+  <rect x="172" y="44" width="136" height="68" rx="6" fill="#EFF6FF" stroke="#0B5394" stroke-width="1.8"/>
+  <text x="240" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">2. ADC PRETVORNIK</text>
+  <text x="240" y="76" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Uzorkovanje (f_s)</text>
+  <text x="240" y="90" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">+ Kvantizacija (biti)</text>
+  <text x="240" y="103" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#0B5394">analogni → brojevi</text>
+  <line x1="308" y1="78" x2="330" y2="78" stroke="#0B5394" stroke-width="2" marker-end="url(#arr-b)"/>
+
+  <!-- 3. DSP jezgra -->
+  <rect x="332" y="44" width="160" height="68" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="412" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#D97706">3. DSP / SDR JEZGRA</text>
+  <text x="412" y="76" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">Digitalni filtri (FIR, IIR)</text>
+  <text x="412" y="90" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">FFT (slap spektra)</text>
+  <text x="412" y="103" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#D97706">demodulacija + NR</text>
+  <line x1="492" y1="78" x2="514" y2="78" stroke="#15803D" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- 4. DAC -->
+  <rect x="516" y="44" width="118" height="68" rx="6" fill="#F0FDF4" stroke="#15803D" stroke-width="1.6"/>
+  <text x="575" y="62" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#15803D">4. DAC</text>
+  <text x="575" y="76" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">brojevi → napon</text>
+  <text x="575" y="90" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#0F172A">+ izlazni LPF</text>
+  <text x="575" y="103" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8" fill="#15803D">(rekonstrukcija)</text>
+  <line x1="634" y1="78" x2="656" y2="78" stroke="#15803D" stroke-width="2" marker-end="url(#arr-g)"/>
+
+  <!-- 5. Zvučnik -->
+  <rect x="658" y="44" width="102" height="68" rx="6" fill="#15803D"/>
+  <text x="709" y="68" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="white">5. ZVUČNIK</text>
+  <text x="709" y="84" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#DCFCE7">Čist, filtriran</text>
+  <text x="709" y="97" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#DCFCE7">NF govor / CW</text>
+
+  <!-- DONJI LIJEVI PANEL: NYQUISTOVO PRAVILO (ISPRAVNO) -->
+  <rect x="6" y="138" width="380" height="146" rx="8" fill="#F0FDF4" stroke="#86EFAC"/>
+  <text x="22" y="158" font-family="Inter, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#15803D">2. NYQUISTOV TEOREM: f_s ≥ 2 · f_max (ISPRAVNO)</text>
+  <!-- Os -->
+  <line x1="28" y1="214" x2="364" y2="214" stroke="#64748B" stroke-width="1.2"/>
+  <!-- Sinusoida -->
+  <path d="M 32,214 Q 68,162 104,214 T 176,214 T 248,214 T 320,214" fill="none" stroke="#0B5394" stroke-width="2.4"/>
+  <!-- Gusti uzorci -->
+  <line x1="50" y1="214" x2="50" y2="195" stroke="#15803D" stroke-width="1.8"/><circle cx="50" cy="195" r="3.5" fill="#15803D"/>
+  <line x1="68" y1="214" x2="68" y2="188" stroke="#15803D" stroke-width="1.8"/><circle cx="68" cy="188" r="3.5" fill="#15803D"/>
+  <line x1="86" y1="214" x2="86" y2="195" stroke="#15803D" stroke-width="1.8"/><circle cx="86" cy="195" r="3.5" fill="#15803D"/>
+  <line x1="122" y1="214" x2="122" y2="233" stroke="#15803D" stroke-width="1.8"/><circle cx="122" cy="233" r="3.5" fill="#15803D"/>
+  <line x1="140" y1="214" x2="140" y2="240" stroke="#15803D" stroke-width="1.8"/><circle cx="140" cy="240" r="3.5" fill="#15803D"/>
+  <line x1="158" y1="214" x2="158" y2="233" stroke="#15803D" stroke-width="1.8"/><circle cx="158" cy="233" r="3.5" fill="#15803D"/>
+  <line x1="194" y1="214" x2="194" y2="195" stroke="#15803D" stroke-width="1.8"/><circle cx="194" cy="195" r="3.5" fill="#15803D"/>
+  <line x1="212" y1="214" x2="212" y2="188" stroke="#15803D" stroke-width="1.8"/><circle cx="212" cy="188" r="3.5" fill="#15803D"/>
+  <line x1="230" y1="214" x2="230" y2="195" stroke="#15803D" stroke-width="1.8"/><circle cx="230" cy="195" r="3.5" fill="#15803D"/>
+  <line x1="266" y1="214" x2="266" y2="233" stroke="#15803D" stroke-width="1.8"/><circle cx="266" cy="233" r="3.5" fill="#15803D"/>
+  <line x1="284" y1="214" x2="284" y2="240" stroke="#15803D" stroke-width="1.8"/><circle cx="284" cy="240" r="3.5" fill="#15803D"/>
+  <line x1="302" y1="214" x2="302" y2="233" stroke="#15803D" stroke-width="1.8"/><circle cx="302" cy="233" r="3.5" fill="#15803D"/>
+  <text x="196" y="264" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Dovoljno uzoraka → izvorna sinusoida se vjerno obnavlja!</text>
+  <text x="196" y="277" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" fill="#0F172A">Npr. govor do 4 kHz → f_s ≥ 8 kHz (CD audio: 44,1 kHz)</text>
+
+  <!-- DONJI DESNI PANEL: ALIASING (PREKLAPANJE) -->
+  <rect x="394" y="138" width="380" height="146" rx="8" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="410" y="158" font-family="Inter, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#B91C1C">3. ALIASING: f_s &lt; 2 · f_max (LAŽNA FREKVENCIJA!)</text>
+  <!-- Os -->
+  <line x1="416" y1="214" x2="752" y2="214" stroke="#64748B" stroke-width="1.2"/>
+  <!-- Brza izvorna sinusoida -->
+  <path d="M 420,214 Q 438,168 456,214 T 492,214 T 528,214 T 564,214 T 600,214 T 636,214 T 672,214 T 708,214" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="4,2"/>
+  <!-- Lažna spora sinusoida kroz rijetke uzorke -->
+  <path d="M 438,191 Q 510,256 582,237 Q 654,172 726,191" fill="none" stroke="#B91C1C" stroke-width="2.6"/>
+  <!-- Rijetki uzorci -->
+  <circle cx="438" cy="191" r="4.2" fill="#B91C1C"/>
+  <circle cx="510" cy="237" r="4.2" fill="#B91C1C"/>
+  <circle cx="582" cy="237" r="4.2" fill="#B91C1C"/>
+  <circle cx="654" cy="191" r="4.2" fill="#B91C1C"/>
+  <circle cx="726" cy="191" r="4.2" fill="#B91C1C"/>
+  <text x="584" y="264" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#B91C1C">Premalo uzoraka → brzi signal „glumi” lažnu nižu frekvenciju!</text>
+  <text x="584" y="277" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Rješenje: Anti-aliasing LPF ispred ADC-a reže sve iznad f_s / 2.</text>
+</svg>

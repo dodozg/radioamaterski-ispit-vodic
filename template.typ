@@ -13,14 +13,56 @@
 #let c-bg      = rgb("#F8FAFC")
 #let c-border  = rgb("#CBD5E1")
 
-#let postavi-dokument(doc) = {
+// Stanje za bočni jezičac poglavlja (vertical thumb tab)
+#let thumb-tab = state("thumb-tab", none)
+
+#let odredi-tab(poglavlje) = {
+  if poglavlje.starts-with("Poglavlje 1") { (oznaka: "1 · STRUJA", idx: 1, boja: c-p) }
+  else if poglavlje.starts-with("Poglavlje 2") { (oznaka: "2 · KOMP.", idx: 2, boja: c-a) }
+  else if poglavlje.starts-with("Poglavlje 3") { (oznaka: "3 · TX", idx: 3, boja: c-p) }
+  else if poglavlje.starts-with("Poglavlje 4") { (oznaka: "4 · RX", idx: 4, boja: c-a) }
+  else if poglavlje.starts-with("Poglavlje 5") { (oznaka: "5 · ANTENE", idx: 5, boja: c-ok) }
+  else if poglavlje.starts-with("Poglavlje 6") { (oznaka: "6 · SIGURN.", idx: 6, boja: c-warn) }
+  else if poglavlje.starts-with("Poglavlje 7") { (oznaka: "7 · PROPISI", idx: 7, boja: c-p) }
+  else if poglavlje.starts-with("Dodatak A") { (oznaka: "DOD. A", idx: 8, boja: c-ok) }
+  else if poglavlje.starts-with("Uvod") or poglavlje.starts-with("Sadržaj") { (oznaka: "UVOD", idx: 0, boja: c-tekst) }
+  else { none }
+}
+
+#let postavi-dokument(doc, tisak: false) = {
   set document(
     title: "Radioamaterski ispit: vizualni vodič",
     author: "Domagoj Zoričić",
   )
   set page(
     paper: "a4",
-    margin: (top: 19mm, bottom: 19mm, left: 19mm, right: 19mm),
+    margin: if tisak {
+      (top: 19mm, bottom: 19mm, inside: 22mm, outside: 16mm)
+    } else {
+      (top: 19mm, bottom: 19mm, left: 19mm, right: 19mm)
+    },
+    foreground: context {
+      let pg = counter(page).get().first()
+      let t = thumb-tab.get()
+      if pg > 1 and t != none {
+        let je-lijevo = tisak and calc.even(pg)
+        place(
+          if je-lijevo { top + left } else { top + right },
+          dy: 22mm + t.idx * 26mm,
+          box(
+            width: 7.5mm,
+            height: 24mm,
+            fill: t.boja,
+            radius: if je-lijevo { (right: 4pt) } else { (left: 4pt) },
+            align(center + horizon)[
+              #rotate(if je-lijevo { 90deg } else { -90deg }, reflow: true)[
+                #text(fill: white, size: 6.4pt, weight: "bold", tracking: 0.5pt)[#t.oznaka]
+              ]
+            ]
+          )
+        )
+      }
+    },
     footer: context {
       if counter(page).get().first() > 1 [
         #line(length: 100%, stroke: 0.5pt + c-border)
@@ -129,6 +171,7 @@
 
 // Zaglavlje tematske stranice
 #let zaglavlje-teme(poglavlje: "", naslov: "", razred: "P + A", uvod: "") = {
+  thumb-tab.update(odredi-tab(poglavlje))
   grid(
     columns: (1fr, auto),
     gutter: 10pt,
@@ -154,12 +197,12 @@
     fill: white,
     stroke: 1pt + c-border,
     radius: 6pt,
-    inset: 11pt,
+    inset: 8pt,
     breakable: false,
   )[
     #if naslov != none [
       #text(size: 8.2pt, weight: "bold", fill: c-muted, tracking: 0.5pt)[#upper(naslov)]
-      #v(5pt)
+      #v(4pt)
     ]
     #align(center)[#sadrzaj]
   ]

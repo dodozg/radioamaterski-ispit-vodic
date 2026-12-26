@@ -1,58 +1,63 @@
-// poglavlja/09_dodatak_kartice.typ — Dodatak B: Referentne kartice za radiopostaju (16 kartica, 4 po A4 stranici)
+// poglavlja/09_dodatak_kartice.typ — Dodatak B: Referentne A6 kartice (točan format 105 × 148 mm, 4 po A4 stranici)
 #import "../template.typ": *
 
-#let kartica(boja: c-p, oznaka: "", naslov: "", tijelo) = {
-  block(
-    width: 100%,
-    height: 117mm,
+#thumb-tab.update(none)
+#set page(paper: "a4", margin: 0mm, footer: none, foreground: none)
+
+#let kartica(boja: c-p, oznaka: "", naslov: "", napomena: none, tijelo) = {
+  box(
+    width: 105mm,
+    height: 148mm,
     fill: white,
-    stroke: (dash: "dashed", paint: c-border, thickness: 0.9pt),
-    radius: 5pt,
-    inset: 9.5pt,
-    breakable: false,
+    stroke: (dash: "dashed", paint: c-border, thickness: 0.7pt),
+    inset: 8mm,
   )[
-    #rect(width: 100%, fill: boja, radius: 3pt, inset: (x: 7pt, y: 4pt))[
-      #text(fill: white, weight: "bold", size: 7.5pt, tracking: 0.6pt)[#upper(oznaka)]
+    #rect(width: 100%, fill: boja, radius: 3pt, inset: (x: 7pt, y: 4.5pt))[
+      #text(fill: white, weight: "bold", size: 7.8pt, tracking: 0.6pt)[#upper(oznaka)]
       #h(1fr)
-      #text(fill: white, weight: "bold", size: 7.5pt)[9A]
+      #text(fill: white, weight: "bold", size: 7.8pt)[9A · A6]
     ]
-    #v(5pt)
-    #text(size: 11pt, weight: "bold", fill: c-tekst)[#naslov]
-    #v(3pt)
-    #line(length: 100%, stroke: 0.8pt + boja)
-    #v(5pt)
-    #set text(size: 8.4pt)
+    #v(6pt)
+    #text(size: 11.5pt, weight: "bold", fill: c-tekst)[#naslov]
+    #v(3.5pt)
+    #line(length: 100%, stroke: 0.9pt + boja)
+    #v(6pt)
+    #set text(size: 8.8pt)
     #tijelo
+    #if napomena != none [
+      #place(bottom + left)[
+        #text(size: 6.8pt, fill: c-muted)[#napomena]
+      ]
+    ]
   ]
 }
 
 // --- STRANICA 1: KARTICE 1–4 ---
-#text(size: 8pt, weight: "bold", fill: c-muted, tracking: 0.6pt)[DODATAK B · KARTICE ZA RADIOPOSTAJU (1/4 — ISPIŠI I IZREŽI PO ISPREKIDANOJ LINIJI)]
-#v(6pt)
 #grid(
-  columns: (1fr, 1fr),
-  gutter: 8pt,
-  kartica(boja: c-p, oznaka: "Kartica 01 · Formule", naslov: "Ohmov zakon, snaga i η")[
+  columns: (105mm, 105mm),
+  rows: (148mm, 148mm),
+  gutter: 0mm,
+  kartica(boja: c-p, oznaka: "Kartica 01 · Formule", naslov: "Ohmov zakon, snaga i η", napomena: "Ispiši na 100 % bez smanjivanja — točan A6 format (105 × 148 mm) · reži po isprekidanoj liniji.")[
     - *$U = I dot R$* (napon u voltima, V)
     - *$I = U / R$* (struja u amperima, A)
     - *$R = U / I$* (otpor u omima, $Omega$)
     - *$P = U dot I = I^2 dot R = U^2 / R$* (snaga, W)
-    #v(3pt)
+    #v(4pt)
     *Energija:* $E = P dot t$ (Wh, kWh)\
     *Djelotvornost:* $eta = (P_"iz" / P_"ul") dot 100%$\
     *AC:* $U_"max" = U_"ef" dot sqrt(2) approx 1","41 dot U_"ef"$
-    #v(3pt)
+    #v(4pt)
     *Osnovne jedinice:* $1 "k"Omega = 1000 Omega$ · $1 "mA" = 0","001 "A"$
   ],
   kartica(boja: c-a, oznaka: "Kartica 02 · Formule", naslov: "Spojevi R, C, L i rezonancija")[
     *Otpornici (R) i zavojnice (L):*\
     - Serijski: $R_"uk" = R_1 + R_2$
     - Paralelno: $R_"uk" = (R_1 dot R_2) / (R_1 + R_2)$
-    #v(3pt)
+    #v(4pt)
     *Kondenzatori (C) — obrnuto!*\
     - Paralelno: $C_"uk" = C_1 + C_2$
     - Serijski: $1/C_"uk" = 1/C_1 + 1/C_2$
-    #v(3pt)
+    #v(4pt)
     *Reaktancija, faza i rezonancija (A):*\
     - $X_L = 2 pi f L$ · $X_C = 1 / (2 pi f C)$
     - $f_0 = 1 / (2 pi sqrt(L C))$ · $Q = f_0 / B$
@@ -63,17 +68,17 @@
     - *Poluvalni dipol:* $L ["m"] = (142","5) / f ["MHz"]$
     - *Jedan krak:* $L/2 = (71","25) / f ["MHz"]$
     - *Vertikala ($lambda/4$):* $L approx (71","2) / f ["MHz"]$
-    #v(4pt)
+    #v(5pt)
     *SWR (čisti otpor):* veći / manji\
     - 1:1 – 1,5:1 → odlično · 1,5:1 – 2:1 → dobro
     - > 3:1 → provjeri antenu/kabel!
-    #v(4pt)
+    #v(5pt)
     *Dobitak:* $"dBi" approx "dBd" + 2","15$
   ],
   kartica(boja: c-a, oznaka: "Kartica 04 · Decibeli", naslov: "Decibeli napamet (P i U)")[
     #table(
       columns: (1fr, 1fr, 1fr),
-      inset: 4.5pt,
+      inset: 5pt,
       stroke: 0.4pt + c-border,
       [*dB*], [*Snaga (P)*], [*Napon (U)*],
       [0 dB], [1×], [1×],
@@ -84,7 +89,7 @@
       [−3 dB], [½], [0,707],
       [−10 dB], [1/10], [0,316],
     )
-    #v(4pt)
+    #v(5pt)
     *S-metar:* 1 S-stupanj = *6 dB* (4× snaga).\
     *0 dBm* = 1 mW · *+30 dBm* = 1 W.
   ],
@@ -93,15 +98,14 @@
 #pagebreak()
 
 // --- STRANICA 2: KARTICE 5–8 ---
-#text(size: 8pt, weight: "bold", fill: c-muted, tracking: 0.6pt)[DODATAK B · KARTICE ZA RADIOPOSTAJU (2/4)]
-#v(6pt)
 #grid(
-  columns: (1fr, 1fr),
-  gutter: 8pt,
+  columns: (105mm, 105mm),
+  rows: (148mm, 148mm),
+  gutter: 0mm,
   kartica(boja: c-p, oznaka: "Kartica 05 · Operativa", naslov: "Fonetska abeceda (A–M)")[
     #table(
       columns: (18%, 32%, 18%, 32%),
-      inset: 4.5pt, stroke: 0.4pt + c-border,
+      inset: 5pt, stroke: 0.4pt + c-border,
       [*A*], [Alfa], [*H*], [Hotel],
       [*B*], [Bravo], [*I*], [India],
       [*C*], [Charlie], [*J*], [Juliett],
@@ -110,13 +114,13 @@
       [*F*], [Foxtrot], [*M*], [Mike],
       [*G*], [Golf], [—], [—],
     )
-    #v(5pt)
+    #v(6pt)
     *Primjer:* `9A` = Devet Alfa
   ],
   kartica(boja: c-p, oznaka: "Kartica 06 · Operativa", naslov: "Fonetska abeceda (N–Z)")[
     #table(
       columns: (18%, 32%, 18%, 32%),
-      inset: 4.5pt, stroke: 0.4pt + c-border,
+      inset: 5pt, stroke: 0.4pt + c-border,
       [*N*], [November], [*U*], [Uniform],
       [*O*], [Oscar], [*V*], [Victor],
       [*P*], [Papa], [*W*], [Whiskey],
@@ -125,7 +129,7 @@
       [*S*], [Sierra], [*Z*], [Zulu],
       [*T*], [Tango], [—], [—],
     )
-    #v(5pt)
+    #v(6pt)
     *Kosa crta `/P`:* stroke / portable Papa
   ],
   kartica(boja: c-ok, oznaka: "Kartica 07 · Operativa", naslov: "Službeni Q-kodovi (1/2)")[
@@ -149,7 +153,7 @@
     - *QSY* — promijeni frekvenciju
     - *QTH* — lokacija (npr. `JN75XT`)
     - *QTR* — točno vrijeme (UTC)
-    #v(5pt)
+    #v(6pt)
     *RST izvješće:*\
     *R (1–5):* čitljivost · *S (1–9):* jačina · *T (1–9, CW):* ton\
     *Fonija:* `59` · *CW:* `599`
@@ -159,20 +163,19 @@
 #pagebreak()
 
 // --- STRANICA 3: KARTICE 9–12 ---
-#text(size: 8pt, weight: "bold", fill: c-muted, tracking: 0.6pt)[DODATAK B · KARTICE ZA RADIOPOSTAJU (3/4)]
-#v(6pt)
 #grid(
-  columns: (1fr, 1fr),
-  gutter: 8pt,
+  columns: (105mm, 105mm),
+  rows: (148mm, 148mm),
+  gutter: 0mm,
   kartica(boja: c-p, oznaka: "Kartica 09 · Propisi", naslov: "Razred P vs. Razred A (NN 150/22)")[
     - *P razred:* do *100 W* PEP · *ERC Report 32* · *0 €*
       - 80, 40, dio 20 m, 15, 10 m, 2 m, 70 cm, ≥ 23 cm
       - Ispit: 60 pit. (3×30 min, ≥ 60%) · *ECC/REC/(05)06*
-    #v(2pt)
+    #v(4pt)
     - *A razred:* do *1500 W* PEP\* · *T/R 61-02* · *30 €*
       - Svi pojasevi (2200/630/60 m, WARC, 6/4 m, SHF)
       - Ispit: 80 pit. (45+30+30 min, ≥ 70%) · *T/R 61-01*
-    #v(2pt)
+    #v(4pt)
     - *ITU:* Regija 1 · *9A* · *SWL:* `9A RS` + br. · *Ponovni:* 2 mj.
   ],
   kartica(boja: c-ok, oznaka: "Kartica 10 · Frekvencije", naslov: "Službeni 2 m i 70 cm kanali")[
@@ -183,18 +186,18 @@
     - Simpleks *V40 (S20)*: `145,500 MHz` (glavni poziv!)
     - Repetitor *RV48 (R0)*: izlaz `145,600` / ulaz `145,000`
     - Repetitor *RV60 (R6)*: izlaz `145,750` / ulaz `145,150`
-    #v(3pt)
+    #v(4pt)
     *70 cm (430 – 440 MHz, pomak −7,6 MHz):*
     - Simpleks FM poziv: `433,500 MHz`
   ],
   kartica(boja: c-a, oznaka: "Kartica 11 · Prijamnik / Odašiljač", naslov: "Ključni sklopovi i emisije")[
     *Superhet prijamnik:*\
     1. Antena → 2. Ulazni krug → 3. Mješač + LO → 4. MF filtar → 5. Demodulator → 6. NF pojač. → 7. Zvučnik
-    #v(3pt)
+    #v(4pt)
     - *MF:* $f_"MF" = |f_"LO" - f_"ul"|$
     - *Zrcalna (ako $f_"LO" > f_"ul"$):* $f_"zrc" = f_"ul" + 2 f_"MF"$
     - *FM indeks:* $m = (Delta f) / f_"mod"$
-    #v(3pt)
+    #v(4pt)
     *ITU emisije:* `A1A` = CW · `J3E` = SSB · `A3E` = AM · `F3E` = FM · *RTTY:* `45,45 Bd` · *SSTV:* nepokretna slika
   ],
   kartica(boja: c-warn, oznaka: "Kartica 12 · Sigurnost i EMC", naslov: "TVI smetnje i prva pomoć")[
@@ -202,11 +205,11 @@
     1. Vlastita postaja (umjetna antena 50 $Omega$)
     2. SWR, balun 1:1, feriti, *LPF* na izlazu TX
     3. *HPF* na ulazu TV-a i provjera kabela
-    #v(3pt)
+    #v(4pt)
     *Strujni udar:*
-    - > 50 mA smrtna opasnost · FID/RCD: 30 mA
+    - > 50 mA smrtna opasnost · FID/RCD: 30 mA (ne štiti kod istodobnog dodira faze i nule!)
     - Najprije prekini napon, zatim zovi *112*!
-    #v(3pt)
+    #v(4pt)
     *Hitni pozivi (ITU Rez. 640):* *MAYDAY* (fonija) · *SOS* (CW)
   ],
 )
@@ -214,11 +217,10 @@
 #pagebreak()
 
 // --- STRANICA 4: KARTICE 13–16 ---
-#text(size: 8pt, weight: "bold", fill: c-muted, tracking: 0.6pt)[DODATAK B · KARTICE ZA RADIOPOSTAJU (4/4)]
-#v(6pt)
 #grid(
-  columns: (1fr, 1fr),
-  gutter: 8pt,
+  columns: (105mm, 105mm),
+  rows: (148mm, 148mm),
+  gutter: 0mm,
   kartica(boja: c-p, oznaka: "Kartica 13 · Kratice", naslov: "Službene operativne kratice")[
     - *AR* — završetak odašiljanja (CW)
     - *BK* — prekid odašiljanja u tijeku (break)
@@ -237,7 +239,7 @@
     - *30 m (10,1–10,15 MHz):* maks. *250 W*, samo A1A/F1B!
     - *6 m:* *500 W* (50–50,5 MHz) / *100 W* (50,5–51,9 MHz)
     - *4 m (70–70,45 MHz):* maks. *10 W* · *≥ 2,3 GHz:* *150 W* (A)
-    #v(3pt)
+    #v(4pt)
     *FT8 frekvencije (uvijek USB):*\
     80 m: `3,573` · 40 m: `7,074` · 20 m: `14,074` · 15 m: `21,074` · 10 m: `28,074 MHz`
   ],

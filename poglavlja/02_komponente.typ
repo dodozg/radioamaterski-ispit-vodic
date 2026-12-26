@@ -283,3 +283,42 @@
     Nikad ne miješaj *LPF* i *HPF* kod otklanjanja TVI smetnji: na *izlaz kratkovalnog odašiljača* ide *niskopropusni (LPF)* filtar (da zaustavi visoke harmonike), a na *ulaz TV prijamnika* ide *visokopropusni (HPF)* filtar (da zaustavi niske KV signale).
   ]
 )
+
+#pagebreak()
+
+// =========================================================================
+// TEMA 2.8: ELEKTRONSKA CIJEV I LINEARNO POJAČALO (A RAZRED)
+// =========================================================================
+#zaglavlje-teme(
+  poglavlje: "Poglavlje 2 · Komponente koje oblikuju signal",
+  naslov: "Elektronska cijev i linearno pojačalo",
+  razred: "A",
+  uvod: [
+    Iako su tranzistori zamijenili cijevi u gotovo svim prijamnicima, *elektronske cijevi (triode i tetrode)* i danas su srce snažnih kratkovalnih linearnih pojačala (do $1500 "W"$). Izdržljive su na kratkotrajne prenapone i loš SWR, ali rade s *visokim anodnim naponom* i velikom izlaznom impedancijom.
+  ]
+)
+
+#vizualni-okvir(naslov: "Građa triode/tetrode te izlazni stupanj s Pi-članom za prilagodbu na 50 Ω")[
+  #image("../slike/elektronska_cijev.svg", width: 100%)
+]
+
+#v(8pt)
+
+#okvir-primjer(naslov: "Kako radi elektronska cijev i zašto treba Pi-član na izlazu?")[
+  1. *Upravljanje strujom elektrona:* užarena *katoda (K)* emitira elektrone prema pozitivnoj *anodi (A)*. Malom promjenom negativnog napona na *upravljačkoj rešetki ($G_1$)* upravljaš snažnom anodnom strujom — to je pojačanje!
+  2. *Uloga zaštitne rešetke ($G_2$) u tetrodi:* smanjuje parazitni kapacitet između anode i upravljačke rešetke pa sprječava neželjeno samoosciliranje na visokim frekvencijama.
+  3. *Prilagodba impedancije (Pi-član):* cijev ima visoku izlaznu impedanciju ($2000$–$3000 Omega$), a antena ima *$50 Omega$*. Pi-član ($C_1$–$L$–$C_2$) istodobno *prilagođava impedanciju* i djeluje kao *niskopropusni filtar (LPF)* protiv harmonika!
+]
+
+#v(8pt)
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 12pt,
+  okvir-zapamti[
+    Za čisti *SSB* signal linearno pojačalo mora raditi u *klasi AB* (ili B), dok je *klasa C* (veća djelotvornost, ali izobličuje amplitudu) dopuštena samo za *CW* i *FM*.
+  ],
+  okvir-zamka[
+    Anodni napon u cijevnom pojačalu iznosi *$1500$–$3000 "V"$ DC*! Prije otvaranja kućišta uvijek izvuci mrežni utikač, pričekaj i *provjeri jesu li visokonaponski kondenzatori ispražnjeni*.
+  ]
+)

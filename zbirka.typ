@@ -47,11 +47,91 @@
   ]
 }
 
+// Namjenska naslovnica za Zbirku pitanja (bez kartica glavnog priručnika)
+#let naslovnica-zbirka(
+  naslov: "",
+  podnaslov: "",
+  autor: "Domagoj Zoričić",
+  izdanje: "Izdanje 2027. (v2.0) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855",
+  kartica3-nadnaslov: "ZA SAMOPROVJERU",
+  kartica3-naslov: "Ključ na kraju",
+  kartica3-opis: "Vježbaj bez virkanja u rješenja.",
+) = {
+  set page(margin: 0mm, footer: none)
+  box(width: 100%, height: 100%, fill: c-tekst)[
+    #place(top + left, rect(width: 100%, height: 14mm, fill: c-p))
+    #place(top + left, dx: 20mm, dy: 28mm)[
+      #box(
+        fill: c-a,
+        inset: (x: 10pt, y: 5pt),
+        radius: 3pt,
+        text(fill: white, weight: "bold", size: 9pt, tracking: 1.2pt)[P I A RAZRED · HRVATSKA (9A) · SLUŽBENA ISPITNA PITANJA]
+      )
+    ]
+
+    #place(top + left, dx: 20mm, dy: 56mm, block(width: 170mm)[
+      #text(fill: white, size: 36pt, weight: "bold", tracking: -0.5pt)[#naslov]
+      #v(10pt)
+      #line(length: 62mm, stroke: 3pt + c-a)
+      #v(14pt)
+      #text(fill: rgb("#CBD5E1"), size: 13pt)[#podnaslov]
+      #v(14pt)
+      #text(fill: rgb("#94A3B8"), size: 9pt, tracking: 0.8pt)[AUTOR I UREDNIK]\
+      #v(2pt)
+      #text(fill: white, size: 13pt, weight: "bold")[#autor]
+    ])
+
+    #place(top + left, dx: 20mm, dy: 170mm, block(width: 170mm)[
+      #grid(
+        columns: (1fr, 1fr, 1fr, 1fr),
+        gutter: 8pt,
+        rect(width: 100%, height: 3pt, fill: c-p, radius: 2pt),
+        rect(width: 100%, height: 3pt, fill: c-a, radius: 2pt),
+        rect(width: 100%, height: 3pt, fill: c-ok, radius: 2pt),
+        rect(width: 100%, height: 3pt, fill: c-warn, radius: 2pt),
+      )
+    ])
+
+    #place(bottom + left, dx: 20mm, dy: -62mm, block(width: 170mm)[
+      #grid(
+        columns: (1fr, 1fr, 1fr),
+        gutter: 12pt,
+        rect(width: 100%, fill: rgb("#1E293B"), stroke: (top: 3pt + c-p), radius: 4pt, inset: 12pt)[
+          #text(fill: rgb("#93C5FD"), size: 8.2pt, weight: "bold")[SLUŽBENA BANKA]\
+          #v(4pt)
+          #text(fill: white, size: 10.5pt, weight: "bold")[502 službena pitanja]\
+          #v(2pt)
+          #text(fill: rgb("#94A3B8"), size: 8.3pt)[Sva pitanja za P i A razred.]
+        ],
+        rect(width: 100%, fill: rgb("#1E293B"), stroke: (top: 3pt + c-a), radius: 4pt, inset: 12pt)[
+          #text(fill: rgb("#FCD34D"), size: 8.2pt, weight: "bold")[UKLJUČENE SHEME]\
+          #v(4pt)
+          #text(fill: white, size: 10.5pt, weight: "bold")[65 crteža i dijagrama]\
+          #v(2pt)
+          #text(fill: rgb("#94A3B8"), size: 8.3pt)[Svi crteži za P i A razred.]
+        ],
+        rect(width: 100%, fill: rgb("#1E293B"), stroke: (top: 3pt + c-ok), radius: 4pt, inset: 12pt)[
+          #text(fill: rgb("#86EFAC"), size: 8.2pt, weight: "bold")[#kartica3-nadnaslov]\
+          #v(4pt)
+          #text(fill: white, size: 10.5pt, weight: "bold")[#kartica3-naslov]\
+          #v(2pt)
+          #text(fill: rgb("#94A3B8"), size: 8.3pt)[#kartica3-opis]
+        ]
+      )
+    ])
+
+    #place(bottom + left, dx: 20mm, dy: -22mm)[
+      #text(fill: rgb("#94A3B8"), size: 9pt)[#izdanje]
+    ]
+  ]
+  pagebreak()
+}
+
 // --- NASLOVNICA ZBIRKE ---
-#naslovnica(
+#naslovnica-zbirka(
   naslov: [Zbirka službenih\ ispitnih pitanja],
   podnaslov: [502 jedinstvena pitanja za P i A razred s ponuđenim odgovorima (A–D) i službenim ključem rješenja na kraju — prateće izdanje uz „Radioamaterski ispit: vizualni vodič”.],
-  izdanje: "Izdanje 2027. · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855"
+  izdanje: "Izdanje 2027. (v2.0) · Prateća zbirka (NN 150/22 & HRS) · CC BY 4.0 · DOI: 10.5281/zenodo.25639855"
 )
 
 // --- UVOD I SADRŽAJ ZBIRKE ---
@@ -130,7 +210,7 @@
 #v(4pt)
 #qp(18, "P", [Što se događa kad se dvije ili više jednakih baterija spoje u seriju?], [Ukupan napon jednak je sumi napona svih baterija], [Ukupan kapacitet jednak je sumi kapaciteta svih baterija], [Povećava se kapacitet i napon], [Serijsko spajanje baterija je opasno, pa se to ne preporuča raditi])
 #v(4pt)
-#qp(19, "P", [Koji napon pokazuje voltmetar na slici?], [3 V], [1,5 V], [0 V], [4,5 V])
+#qp(19, "P", [Koji napon pokazuje voltmetar na slici?], [3 V], [1,5 V], [0 V], [4,5 V], slika: "slike_zbirka/P_teh_Q19.png")
 #v(4pt)
 #qp(20, "P", [Akumulator ima kapacitet 20 Ah. Koliko sati ga možemo upotrebljavat pri potrošnji struje od 500 mA?], [40 sati], [20 sati], [400 sati], [30 minuta])
 #v(4pt)
@@ -176,7 +256,7 @@
 #v(4pt)
 #qp(41, "P", [Ako želimo iz signala izdvojiti određene frekventne komponente, moramo signal:], [Filtrirati], [Pojačati], [Oslabiti], [Pojačati a zatim oslabiti])
 #v(4pt)
-#qp(42, "P", [Signale pojačavamo:], [S umnoživačima], [S pojačivačima], [S atentatorima], [S filtrima])
+#qp(42, "P", [Signale pojačavamo:], [S umnoživačima], [S pojačivačima], [S atenuatorima], [S filtrima])
 #v(4pt)
 #qp(43, "P", [Ako od signala neke frekvencije želimo dobiti trostruko višu frekvenciju, što trebamo učiniti:], [Signal proslijedimo kroz umnoživački stupanj a potom s filtrom izdvojimo signal željene frekvencije], [Signal filtriramo], [Signal trostruke frekvencije ne možemo dobiti bez dodatnog oscilatora], [Signal oslabimo])
 #v(4pt)
@@ -236,19 +316,19 @@
 #v(4pt)
 #qp(71, "P", [Koje amatersko područje predstavlja oznaka „80 m“?], [5,5 MHz], [4,5 MHz], [3,5 MHz], [1,8 MHz])
 #v(4pt)
-#qp(72, "P", [Na slici je simbol za:], [Stalni otpor], [Promjenjivi otpor], [Osigurač], [Potenciometar])
+#qp(72, "P", [Na slici je simbol za:], [Stalni otpor], [Promjenjivi otpor], [Osigurač], [Potenciometar], slika: "slike_zbirka/P_teh_Q72.png")
 #v(4pt)
-#qp(73, "P", [Na slici je simbol za:], [Stalni otpor], [Promjenljivi otpor], [Osigurač], [Potenciometar])
+#qp(73, "P", [Na slici je simbol za:], [Stalni otpor], [Promjenljivi otpor], [Osigurač], [Potenciometar], slika: "slike_zbirka/P_teh_Q73.png")
 #v(4pt)
 #qp(74, "P", [Ako paralelno spojimo dva otpornika od 50 Ω, koliki je ukupna vrijednost otpora?], [5 Ω], [100 Ω], [10 Ω], [25 Ω])
 #v(4pt)
 #qp(75, "P", [Serijski spojimo tri otpornika: R1=5 Ω, R2 = 10 Ω, R3=20 Ω. Koliki je ukupni otpor?], [35 Ω], [15 Ω], [5 Ω], [45 Ω])
 #v(4pt)
-#qp(76, "P", [Koja od slijedećih tvrdnji kod paralelno spojenih otpornika nije točna?], [Napon na svim otpornicima je isti], [Ukupni otpor je manji od najmanjeg u kombinaciji], [Struja u pojedinim otpornicima obrnuto je proporcionalna njihovim otporima], [Ukupan otpor jednak je zbroju pojedinih otpora])
+#qp(76, "P", [Koja od sljedećih tvrdnji kod paralelno spojenih otpornika nije točna?], [Napon na svim otpornicima je isti], [Ukupni otpor je manji od najmanjeg u kombinaciji], [Struja u pojedinim otpornicima obrnuto je proporcionalna njihovim otporima], [Ukupan otpor jednak je zbroju pojedinih otpora])
 #v(4pt)
-#qp(77, "P", [Koliki je ukupan otpor tri otpornika spojena prema prikazanoj shemi?], [250 Ω], [700 Ω], [500 Ω], [1000 Ω])
+#qp(77, "P", [Koliki je ukupan otpor tri otpornika spojena prema prikazanoj shemi?], [250 Ω], [700 Ω], [500 Ω], [1000 Ω], slika: "slike_zbirka/P_teh_Q77.png")
 #v(4pt)
-#qp(78, "P", [Koliki je ukupan otpor tri otpornika spojena prema prikazanoj shemi?], [10 Ω], [20 Ω], [15 Ω], [30 Ω])
+#qp(78, "P", [Koliki je ukupan otpor tri otpornika spojena prema prikazanoj shemi?], [10 Ω], [20 Ω], [15 Ω], [30 Ω], slika: "slike_zbirka/P_teh_Q78.png")
 #v(4pt)
 #qp(79, "P", [Koju veličinu u elektrotehnici označavamo s L?], [Dužinu], [Induktivitet], [Snagu], [Kapacitet])
 #v(4pt)
@@ -256,51 +336,51 @@
 #v(4pt)
 #qp(81, "P", [Da li zavojnica predstavlja velik otpor za električnu struju?], [Zavojnica ne predstavlja otpor], [Da, ali samo za struje visoke frekvencije], [Da, ali samo za istosmjernu struju], [Ne])
 #v(4pt)
-#qp(82, "P", [Koji je simbol na slici?], [Zračna zavojnica], [Promjenljiva zračna zavojnica], [Zavojnica s jezgrom], [Zračna zavojnica s jezgrom])
+#qp(82, "P", [Koji je simbol na slici?], [Zračna zavojnica], [Promjenljiva zračna zavojnica], [Zavojnica s jezgrom], [Zračna zavojnica s jezgrom], slika: "slike_zbirka/P_teh_Q82.png")
 #v(4pt)
-#qp(83, "P", [Koji je simbol na slici?], [Zračna zavojnica], [Promjenljiva zračna zavojnica], [Zavojnica s jezgrom], [Zračna zavojnica s jezgrom])
+#qp(83, "P", [Koji je simbol na slici?], [Zračna zavojnica], [Promjenljiva zračna zavojnica], [Zavojnica s jezgrom], [Zračna zavojnica s jezgrom], slika: "slike_zbirka/P_teh_Q83.png")
 #v(4pt)
 #qp(84, "P", [Koliki je ukupan induktivitet tri serijski povezane zavojnice s induktivitetima: L1 = 1 H, L2 = 2 H, L3 = 3 H?], [0,55 H], [1,50 H], [3,00 H], [6,00 H])
 #v(4pt)
 #qp(85, "P", [Koliki je ukupni induktivitet paralelno vezane dvije zavojnice od 2 H?], [4,00 H], [1,00 H], [0,50 H], [0,25 H])
 #v(4pt)
-#qp(86, "P", [Što predstavlja simbol?], [Zavojnicu s jezgrom], [Transformator], [Dvije zračne zavojnice, jedna pored druge], [Dvije zavojnice u metalnom kućištu, koje sprečava međusobni utjecaj jedne na drugu])
+#qp(86, "P", [Što predstavlja simbol?], [Zavojnicu s jezgrom], [Transformator], [Dvije zračne zavojnice, jedna pored druge], [Dvije zavojnice u metalnom kućištu, koje sprečava međusobni utjecaj jedne na drugu], slika: "slike_zbirka/P_teh_Q86.png")
 #v(4pt)
-#qp(87, "P", [Kako zovemo primjer spajanja namota transformatora prikazan na slici?], [Paralelni spoj], [Serijski spoj], [Kaskadni spoj], [Izmjenični spoj])
+#qp(87, "P", [Kako zovemo primjer spajanja namota transformatora prikazan na slici?], [Paralelni spoj], [Serijski spoj], [Kaskadni spoj], [Izmjenični spoj], slika: "slike_zbirka/P_teh_Q87.png")
 #v(4pt)
-#qp(88, "P", [Kako se zove jedinica za mjerenje kapaciteta?], [Farad (F)], [Henri (H], [Tesla (T)], [Kulon (C)])
+#qp(88, "P", [Kako se zove jedinica za mjerenje kapaciteta?], [Farad (F)], [Henri (H)], [Tesla (T)], [Kulon (C)])
 #v(4pt)
 #qp(89, "P", [Da li kondenzator provodi električnu struju?], [Da, samo izmjeničnu struju], [Da, samo istosmjernu struju], [Ne], [Ne, jer između ploča nema električnog vodiča])
 #v(4pt)
-#qp(90, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator])
+#qp(90, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator], slika: "slike_zbirka/P_teh_Q90.png")
 #v(4pt)
-#qp(91, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator])
+#qp(91, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator], slika: "slike_zbirka/P_teh_Q91.png")
 #v(4pt)
-#qp(92, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator])
+#qp(92, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator], slika: "slike_zbirka/P_teh_Q92.png")
 #v(4pt)
-#qp(93, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator])
+#qp(93, "P", [Koji je simbol na slici?], [Stalni kondenzator], [Elektrolitski kondenzator], [Promjenljivi kondenzator], [Trimer kondenzator], slika: "slike_zbirka/P_teh_Q93.png")
 #v(4pt)
 #qp(94, "P", [Koliki je ukupni kapacitet dva serijski spojena kondenzatora po 200 nF?], [400 nF], [200 nF], [100 nF], [50 nF])
 #v(4pt)
 #qp(95, "P", [Koliki je ukupni kapacitet dva paralelno spojena kondenzatora po 200 nF?], [400 nF], [200 nF], [100 nF], [50 nF])
 #v(4pt)
-#qp(96, "P", [Koliki je ukupni kapacitet tri serijski spojena kondenzatora ako je C1 = C2 = C3 = 66 pF?], [198 pF], [33 pF], [22 pF], [11 pF])
+#qp(96, "P", [Koliki je ukupni kapacitet tri serijski spojena kondenzatora ako je C1 = C2 = C3 = 66 pF?], [198 pF], [33 pF], [22 pF], [11 pF], slika: "slike_zbirka/P_teh_Q96.png")
 #v(4pt)
-#qp(97, "P", [Koliki je ukupan kapacitet tri spojena kondenzatora prikazan na slici?], [3 μF], [1 μF], [4 μF], [2 μF])
+#qp(97, "P", [Koliki je ukupan kapacitet tri spojena kondenzatora prikazan na slici?], [3 μF], [1 μF], [4 μF], [2 μF], slika: "slike_zbirka/P_teh_Q97.png")
 #v(4pt)
 #qp(98, "P", [Koji je od navedenih materijala tipičan predstavnik poluvodiča?], [Kiselina], [Voda], [Silicij], [Teflon])
 #v(4pt)
-#qp(99, "P", [Koji element prikazuje simbol?], [Dioda], [Zener dioda], [Fotodioda], [Varikap dioda])
+#qp(99, "P", [Koji element prikazuje simbol?], [Dioda], [Zener dioda], [Fotodioda], [Varikap dioda], slika: "slike_zbirka/P_teh_Q99.png")
 #v(4pt)
-#qp(100, "P", [Koji element prikazuje simbol?], [Dioda], [Zener dioda], [Fotodioda], [Varikap dioda])
+#qp(100, "P", [Koji element prikazuje simbol?], [Dioda], [Zener dioda], [Fotodioda], [Varikap dioda], slika: "slike_zbirka/P_teh_Q100.png")
 #v(4pt)
 #qp(101, "P", [Varikap dioda djeluje kao?], [Promjenljivi kapacitet], [Promjenljivi induktivitet], [Promjenljivi otpor], [Naponski regulator])
 #v(4pt)
-#qp(102, "P", [Što prikazuje slika?], [Simbol za dvije diode], [Simbol bipolarnog NPN tranzistora], [Simbol bipolarnog PNP tranzistora], [Simbol za spojni fet tranzistor (UJT)])
+#qp(102, "P", [Što prikazuje slika?], [Simbol za dvije diode], [Simbol bipolarnog NPN tranzistora], [Simbol bipolarnog PNP tranzistora], [Simbol za spojni fet tranzistor (UJT)], slika: "slike_zbirka/P_teh_Q102.png")
 #v(4pt)
 #qp(103, "P", [Koje priključke ima bipolarni tranzistor?], [Anodu i katodu], [Anodu, katodu i vrata], [Bazu, kolektor i emiter], [Vrata, izvor i odvod])
 #v(4pt)
-#qp(104, "P", [Što prikazuje slika?], [Simbol za bipolarni tranzistor], [Simbol za MOSFET], [Simbol za jednospojni tranzistor], [Simbol za spojni FET])
+#qp(104, "P", [Što prikazuje slika?], [Simbol za bipolarni tranzistor], [Simbol za MOSFET], [Simbol za jednospojni tranzistor], [Simbol za spojni FET], slika: "slike_zbirka/P_teh_Q104.png")
 #v(4pt)
 #qp(105, "P", [Integrirani krugovi s pomoću kojih se izvode logičke funkcije svrstavaju se kao:], [Linearni krugovi], [Digitalni krugovi], [Hibridni krugovi], [Pojačala])
 #v(4pt)
@@ -314,13 +394,13 @@
 #v(4pt)
 #qp(110, "P", [Što su električni filtri?], [To su sklopovi koji nemaju kondenzatore i zavojnice], [To su sklopovi koji propuštaju izmjeničnu struju određenih frekvencija, dok druge frekvencije prigušuju ili ih uopće ne propuštaju], [To su sklopovi koji se upotrebljavaju za generiranje viših harmonika osnovnog signala], [To su sklopovi koji osciliraju])
 #v(4pt)
-#qp(111, "P", [Što prikazuje slika?], [Niskopropusni filtar T], [Niskopropusni filtar Pi], [Pojasnopropusni kristalni filtar], [Serijski oscilatorni krug])
+#qp(111, "P", [Što prikazuje slika?], [Niskopropusni filtar T], [Niskopropusni filtar Pi], [Pojasnopropusni kristalni filtar], [Serijski oscilatorni krug], slika: "slike_zbirka/P_teh_Q111.png")
 #v(4pt)
-#qp(112, "P", [Što prikazuje slika?], [Niskopropusni filtar T], [Niskpropusni filtar Pi], [Pojasno propusni kristalni filtar], [Serijski oscilatorski krug])
+#qp(112, "P", [Što prikazuje slika?], [Niskopropusni filtar T], [Niskpropusni filtar Pi], [Pojasno propusni kristalni filtar], [Serijski oscilatorski krug], slika: "slike_zbirka/P_teh_Q112.png")
 #v(4pt)
-#qp(113, "P", [Što prikazuje slika?], [Paralelni titrajni krug], [Serijski titrajni krug], [Niskopropusni filtar], [Visokopropusni filtar])
+#qp(113, "P", [Što prikazuje slika?], [Paralelni titrajni krug], [Serijski titrajni krug], [Niskopropusni filtar], [Visokopropusni filtar], slika: "slike_zbirka/P_teh_Q113.png")
 #v(4pt)
-#qp(114, "P", [Filtar na slici je:], [Niskopropusni], [Viskopropusni], [Pojasno propusni], [Pojasno zaporni])
+#qp(114, "P", [Filtar na slici je:], [Niskopropusni], [Visokopropusni], [Pojasno propusni], [Pojasno zaporni], slika: "slike_zbirka/P_teh_Q114.png")
 #v(4pt)
 #qp(115, "P", [Drugi parni harmonik od 1750 kHz je:], [7000 kHz], [3500 kHz], [5250 kHz], [8750 kH])
 #v(4pt)
@@ -330,11 +410,11 @@
 #v(4pt)
 #qp(118, "P", [Zašto se u ispravljaču nalazi transformator?], [Transformator ispravlja izmjeničnu struju], [Transformator služi za „peglanje“ pulsirajućih napona], [Transformator snižava ili povećava mrežni napon,], [Transformator stabilizira izlazni napon])
 #v(4pt)
-#qp(119, "P", [Zašto upotrebljavamo Greatzov most u ispravljaču?], [Greatzov most snižava mrežni napon], [Greatzov most služi za „peglanje“ pulsirajućih napona], [Greatzov most ispravlja izmjenični napon u istosmjerni], [Greatzov most i ispravljač su jedna te ista naprava])
+#qp(119, "P", [Zašto upotrebljavamo Graetzov most u ispravljaču?], [Graetzov most snižava mrežni napon], [Graetzov most služi za „peglanje“ pulsirajućih napona], [Graetzov most ispravlja izmjenični napon u istosmjerni], [Graetzov most i ispravljač su jedna te ista naprava])
 #v(4pt)
 #qp(120, "P", [Čemu služi stabilizator napona u ispravljaču?], [Stabilizator osigurava konstantan izlazni napon], [Stabilizator ispravlja izmjenični napon], [Stabilizator štiti trošilo od prevelike struje], [Stabilizator smanjuje mrežni napon])
 #v(4pt)
-#qp(121, "P", [Koji sklop se najčešće upotrebljava za punovalno ispravljanje?], [Dioda], [Transformator], [Greatzov most], [Zener dioda])
+#qp(121, "P", [Koji sklop se najčešće upotrebljava za punovalno ispravljanje?], [Dioda], [Transformator], [Graetzov most], [Zener dioda])
 #v(4pt)
 #qp(122, "P", [Nakon miješanja dva signala, željeni produkt miješanja izdvajamo:], [S stupnjem za umnožavanje], [S atenuatorom], [S filtrom], [S pojačivačem])
 #v(4pt)
@@ -342,13 +422,13 @@
 #v(4pt)
 #qp(124, "P", [Koji elektronske sklopove koristimo kao izvore radiofrekventnih (RF) signala?], [Detektore], [Stabilizatore napona], [Električne oscilatore i RF sintezatore], [Niskofrekventna pojačala])
 #v(4pt)
-#qp(125, "P", [Što je električni oscolator?], [To je izvor izmjenične struje ili napona određene frekvencije], [To je izvor istosmjerne struje ili napona], [To je sklop za pretvaranje frekvencije u napon], [To je stabilizirani izvor napona])
+#qp(125, "P", [Što je električni oscilator?], [To je izvor izmjenične struje ili napona određene frekvencije], [To je izvor istosmjerne struje ili napona], [To je sklop za pretvaranje frekvencije u napon], [To je stabilizirani izvor napona])
 #v(4pt)
 #qp(126, "P", [Što je VFO?], [To je oscilator, koji oscilira na točno određenoj frekvenciji], [To je oscilator promjenljive frekvencije], [To je oscilator, koji oscilira na vrlo visokim frekvencijama], [To je oscilator, koji ne može oscilirati])
 #v(4pt)
 #qp(127, "P", [Najčešće 1S jedinica znači:], [6 dB jači signal], [10 dB jači signal], [2 dB jači signal], [0 dB jači signal])
 #v(4pt)
-#qp(128, "P", [Susjedni kanal je:], [Kanal susjednog odašiljača], [Prva slijedeća niža ili viša frekvencija na kojoj može raditi drugi odašiljač], [Kanal na kojem ne radi odašiljač veće snage], [Kanal na kojemu je moguće istodobno primati i odašiljati])
+#qp(128, "P", [Susjedni kanal je:], [Kanal susjednog odašiljača], [Prva sljedeća niža ili viša frekvencija na kojoj može raditi drugi odašiljač], [Kanal na kojem ne radi odašiljač veće snage], [Kanal na kojemu je moguće istodobno primati i odašiljati])
 #v(4pt)
 #qp(129, "P", [Selektivnost prijamnika je dobra:], [Ako dobro prima signal susjednog kanal], [Ako ima dobro razdvajanje odašiljačke od prijamne frekvencije], [Ako može odijeliti signale postaja na bliskim frekvencijama], [Ako prijamnik ima dobru automatsku regulaciju pojačanja (AGC)])
 #v(4pt)
@@ -366,13 +446,13 @@
 #v(4pt)
 #qp(136, "P", [Detektor za AM:], [Zove se ratio detektor], [Zove se diskriminator], [To je sklop kristalnog filtra koji ne propušta val nositelj, nego samo amplitudno modulirani signal], [To je u najjednostavnijem obliku dioda koja odreže polovicu moduliranog signala i kondenzator na kojemu će biti napon proporcionalan modulacijskom signalu])
 #v(4pt)
-#qp(137, "P", [Sklop na slici je:], [Mrežni ispravljač], [FM diskriminator], [AM detektor], [Stabilizator napona])
+#qp(137, "P", [Sklop na slici je:], [Mrežni ispravljač], [FM diskriminator], [AM detektor], [Stabilizator napona], slika: "slike_zbirka/P_teh_Q137.png")
 #v(4pt)
 #qp(138, "P", [Što je radio odašiljač (predajnik)?], [To je dio radio-postaje koji proizvodi visokofrekventne signale i u vidu informacije pojačava i preko antene zrači do radio- prijemnika. (druge radio postaje)], [Uređaj koji iz radiofrekventnog signala izdvaja informaciju], [To je uređaj pomoću kojeg primamo informacije], [To je uređaj koji se gotovo nikad ne upotrebljava])
 #v(4pt)
-#qp(139, "P", [Koja je zadaća izlaznog stupnja odašiljača (predajnika)?], [Oslabiti signal na zahtijevanu razinu], [Pojačati izlazni signal na zahtijevanu razinu], [Omogućiti što veći utjecaj slijedećeg stupnja na oscilator], [Demodulirati amplitudno modulirani signal])
+#qp(139, "P", [Koja je zadaća izlaznog stupnja odašiljača (predajnika)?], [Oslabiti signal na zahtijevanu razinu], [Pojačati izlazni signal na zahtijevanu razinu], [Omogućiti što veći utjecaj sljedećeg stupnja na oscilator], [Demodulirati amplitudno modulirani signal])
 #v(4pt)
-#qp(140, "P", [Kolika je vrijednost impendance na antenskom priključku radioamaterskog odašiljača (predajnika)?], [240 Ohm], [300 Ohm], [75 Ohm], [50 Ohm])
+#qp(140, "P", [Kolika je vrijednost impedance na antenskom priključku radioamaterskog odašiljača (predajnika)?], [240 Ohm], [300 Ohm], [75 Ohm], [50 Ohm])
 #v(4pt)
 #qp(141, "P", [Što dobijemo na izlazu balansnog modulatora?], [USB signal], [LSB signal], [DSB signal], [SSB signal])
 #v(4pt)
@@ -388,15 +468,15 @@
 #v(4pt)
 #qp(147, "P", [S predajnikom snage 100 W napajamo antenu s pojačanjem 10 dB. Gubici u napojnom vodu iznose 10 dB. Kolika je efektivna izračena snaga?], [10 W], [100 W], [1000 W], [1 W])
 #v(4pt)
-#qp(148, "P", [Koja od antena ima vertikalni dijagram zračenja prikazan na slici?], [GP antena], [Yagi antena], [Vertikalni dipol], [Horizontalni dipol])
+#qp(148, "P", [Koja od antena ima vertikalni dijagram zračenja prikazan na slici?], [GP antena], [Yagi antena], [Vertikalni dipol], [Horizontalni dipol], slika: "slike_zbirka/P_teh_Q148.png")
 #v(4pt)
-#qp(149, "P", [Koja od antena ima vertikalni dijagram zračenja prikazan na slici?], [GP antena], [Helikoidalna antena], [Quad antena], [Horizontalni dipol])
+#qp(149, "P", [Koja od antena ima vertikalni dijagram zračenja prikazan na slici?], [GP antena], [Helikoidalna antena], [Quad antena], [Horizontalni dipol], slika: "slike_zbirka/P_teh_Q149.png")
 #v(4pt)
-#qp(150, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [GP antena], [Vertikalni dipol], [Horizontalni dipol], [Yagi antena])
+#qp(150, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [GP antena], [Vertikalni dipol], [Horizontalni dipol], [Yagi antena], slika: "slike_zbirka/P_teh_Q150.png")
 #v(4pt)
-#qp(151, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [Long wire antena], [Quad antena], [GP antena], [Yagi antena])
+#qp(151, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [Long wire antena], [Quad antena], [GP antena], [Yagi antena], slika: "slike_zbirka/P_teh_Q151.png")
 #v(4pt)
-#qp(152, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [Yagi antena], [Long wire antena], [Vertikalni dipol], [GP antena])
+#qp(152, "P", [Koja od antena ima horizontalni dijagram zračenja prikazan na slici?], [Yagi antena], [Long wire antena], [Vertikalni dipol], [GP antena], slika: "slike_zbirka/P_teh_Q152.png")
 #v(4pt)
 #qp(153, "P", [Antena λ/4 je u rezonanciji na frekvenciji 10 MHz. Približna duljina antene?], [7,5 m], [15 m], [22,5 m], [30 m])
 #v(4pt)
@@ -408,7 +488,7 @@
 #v(4pt)
 #qp(157, "P", [Koji od navedenih vodova ne predstavlja simetričan vod?], [Oklopljen dvožični vod], [Koaksijalni vod], [Dvožični vod s zračnom izolacijom], [TV dvojni vod])
 #v(4pt)
-#qp(158, "P", [Koja od navedenih impendaci nije karakteristična za koaksijalni vod?], [50 Ohm], [75 Ohm], [90 Ohm], [300 Ohm])
+#qp(158, "P", [Koja od navedenih impedanci nije karakteristična za koaksijalni vod?], [50 Ohm], [75 Ohm], [90 Ohm], [300 Ohm])
 #v(4pt)
 #qp(159, "P", [U podacima proizvođača stoji, da 100 metara koaksijalnog voda pri određenoj frekvenciji ima 8 dB slabljenja. Koliko slabljenje ima vod dužine 50 metara?], [11 dB], [6 dB], [5 dB], [4 dB])
 #v(4pt)
@@ -486,7 +566,7 @@
 #v(4pt)
 #qp(196, "P", [RF stupnjevi u kojima se stvaraju harmonici moraju biti:], [Neoklopljeni], [Zaštićeni epoksidnom smolom], [Zatvoreni u kućištu od tvrde plastike], [Propisno oklopljeni])
 #v(4pt)
-#qp(197, "P", [Smetnje na susjedovom TV prijamniku postoje i kad se odspoji njegova antena, a vremenski su istodobne s odašiljanjem našeg odašiljača. Pokušat ćemo to sprijećiti:], [Uporabom sobne TV antene], [Uporabom filtra u TV antenskom vodu], [Zamjenom TV antenskog kabla], [Ugradnjom mrežnog filtra])
+#qp(197, "P", [Smetnje na susjedovom TV prijamniku postoje i kad se odspoji njegova antena, a vremenski su istodobne s odašiljanjem našeg odašiljača. Pokušat ćemo to spriječiti:], [Uporabom sobne TV antene], [Uporabom filtra u TV antenskom vodu], [Zamjenom TV antenskog kabla], [Ugradnjom mrežnog filtra])
 #v(4pt)
 #qp(198, "P", [Radioamaterski odašiljač radi u području 7 MHz. Treći harmonik upada u:], [Radioamaterski pojas], [Frekvencijsko područje CB radija], [Frekvencijsko područje radiodifuzije], [Frekvencijsko područje zrakoplovne službe])
 #v(4pt)
@@ -555,7 +635,7 @@
 #v(4pt)
 #qp(16, "P", [Frekvencija simpleksnog kanala V40 (S20) je:], [145.525 MHz], [145.575 MHz], [145.500 MHz], [145.300 MHz])
 #v(4pt)
-#qp(17, "P", [Frekvencija simpleksnog kanala V16 (S8)) je:], [145.200 MHz], [145.575 MHz], [145.300 MHz], [145.475 MHz])
+#qp(17, "P", [Frekvencija simpleksnog kanala V16 (S8) je:], [145.200 MHz], [145.575 MHz], [145.300 MHz], [145.475 MHz])
 #v(4pt)
 #qp(18, "P", [Izlazna frekvencija repetitora RV 48 (R0) je:], [145.600 MHz], [145.000 MHz], [145.750 MHz], [145.100 MHz])
 #v(4pt)
@@ -625,7 +705,7 @@
 #v(4pt)
 #qp(51, "P", [Iz koje države je postaja G5LP?], [Iz Velike Britanije], [Iz Giorgije], [Iz Grčke], [Iz Irske])
 #v(4pt)
-#qp(52, "P", [Koji os slijedećih prefiksa pripada Grčkoj?], [HV], [RT], [SV], [CX])
+#qp(52, "P", [Koji od sljedećih prefiksa pripada Grčkoj?], [HV], [RT], [SV], [CX])
 #v(4pt)
 #qp(53, "P", [Koji od navedenih prefiksa pripada Norveškoj?], [NR], [LA], [NO], [LB])
 #v(4pt)
@@ -710,13 +790,13 @@
 #v(4pt)
 #qp(35, "P", [Dozvola za rad klupske amaterske postaje prestaje važiti:], [U slučaju prestanka postojanja kluba], [U slučaju neispravnosti amaterske radijske postaje], [U slučaju Odluke tijela upravljanja kluba], [U slučaju Odluke Skupštine kluba])
 #v(4pt)
-#qp(36, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na vozilu može svojoj pozivnoj oznaci pridodati slijedeće:], [Oznaku „/M“ za telegrafiju odnosno riječ „MOBILE“ za telefoniju], [Oznaku „/V“ za telegrafiju odnosno riječ „VOZILO“ za telefoniju], [Oznaku „/MM za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AUTOMOBIL“ za telefoniju])
+#qp(36, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na vozilu može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/M“ za telegrafiju odnosno riječ „MOBILE“ za telefoniju], [Oznaku „/V“ za telegrafiju odnosno riječ „VOZILO“ za telefoniju], [Oznaku „/MM za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AUTOMOBIL“ za telefoniju])
 #v(4pt)
-#qp(37, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na plovilu ili na prekooceanskoj sportskoj brodici može svojoj pozivnoj oznaci pridodati slijedeće:], [Oznaku „/P“ za telegrafiju odnosno riječ „PLOVILO“ za telefoniju], [Oznaku „/PB“ za telegrafiju odnosno riječ „PREKOOCENASKA BRODICA“ telefoniju], [Oznaku „/MM“ za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/PSB“ za telegrafiju odnosno riječ „PREKOOCENSKA SPORTSKA BRODICA“])
+#qp(37, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na plovilu ili na prekooceanskoj sportskoj brodici može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/P“ za telegrafiju odnosno riječ „PLOVILO“ za telefoniju], [Oznaku „/PB“ za telegrafiju odnosno riječ „PREKOOCENASKA BRODICA“ telefoniju], [Oznaku „/MM“ za telegrafiju odnosno riječ „MARITIME MOBILE“ za telefoniju], [Oznaku „/PSB“ za telegrafiju odnosno riječ „PREKOOCENSKA SPORTSKA BRODICA“])
 #v(4pt)
-#qp(38, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na zrakoplovu može svojoj pozivnoj oznaci pridodati slijedeće:], [Oznaku „/Z“ za telegrafiju odnosno riječ „ZRAKOPLOV“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AVION“ za telefoniju], [Oznaku „/ZP“ za telegrafiju odnosno riječ „ZRAČNO PLOVILO“ za telefoniju], [Oznaku „/AM“ za telegrafiju odnosno riječ „AIR MOBILE“ za telefoniju])
+#qp(38, "P", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na zrakoplovu može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/Z“ za telegrafiju odnosno riječ „ZRAKOPLOV“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AVION“ za telefoniju], [Oznaku „/ZP“ za telegrafiju odnosno riječ „ZRAČNO PLOVILO“ za telefoniju], [Oznaku „/AM“ za telegrafiju odnosno riječ „AIR MOBILE“ za telefoniju])
 #v(4pt)
-#qp(39, "P", [Ako radioamater privremeno radi s prenosivom amaterskom radijskom postajom može svojoj pozivnoj oznaci pridodati slijedeće:], [Oznaku „/PP“ za telegrafiju odnosno riječ „PRENOSIVA POSTAJA“ za telefoniju], [Oznaku „/RP“ za telegrafiju odnosno riječ „RUČNA POSTAJA“ za telefoniju], [Oznaku „/P“ za telegrafiju odnosno riječ „PORTABLE“ za telefoniju], [Oznaku „/M“ za telegrafiju odnosno riječ „MOTOROLA“ za telefoniju])
+#qp(39, "P", [Ako radioamater privremeno radi s prenosivom amaterskom radijskom postajom može svojoj pozivnoj oznaci pridodati sljedeće:], [Oznaku „/PP“ za telegrafiju odnosno riječ „PRENOSIVA POSTAJA“ za telefoniju], [Oznaku „/RP“ za telegrafiju odnosno riječ „RUČNA POSTAJA“ za telefoniju], [Oznaku „/P“ za telegrafiju odnosno riječ „PORTABLE“ za telefoniju], [Oznaku „/M“ za telegrafiju odnosno riječ „MOTOROLA“ za telefoniju])
 #v(4pt)
 #qp(40, "P", [Prigodom posjete drugim zemljama CEPT-a pozivnoj oznaci radioamatera se pridodaje pozivna oznaka MM:], [Za rad dulji od 4 tjedna na lokaciji koja nije navedena u dozvoli], [Za rad telegrafijom na plovilu ili prekooceanskoj sportskoj brodici], [Za rad s prenosivom amaterskom postajom], [Za rad telefonijom])
 #v(4pt)
@@ -794,7 +874,7 @@
 #v(4pt)
 #qp(77, "P", [Ako amaterska postaja izaziva štetnu smetnju radioamater mora:], [Prijaviti smetnju Hrvatskom radioamaterskom savezu], [Prijaviti smetnju radioamaterskom klubu], [Odmah prestati s radom i poduzeti mjere u svrhu uklanjanja utvrđene smetnje], [Čekati intervenciju inspekcijske službe])
 #v(4pt)
-#qp(78, "P", [Ako se ne postupi prema rješenju, inspektor telekomunikacija može:], [Upozoriti vlasnika postaje], [Privremeno zabraniti rad postaje], [Narediti uklanjane nedostataka], [Izreći upravnu mjeru novčane kazne u visini do dvadeseterostruke prosječne plače u RH u proteklom tromjesečju])
+#qp(78, "P", [Ako se ne postupi prema rješenju, inspektor telekomunikacija može:], [Upozoriti vlasnika postaje], [Privremeno zabraniti rad postaje], [Narediti uklanjanje nedostataka], [Izreći upravnu mjeru novčane kazne u visini do dvadeseterostruke prosječne plaće u RH u proteklom tromjesečju])
 #v(4pt)
 #qp(79, "P", [. Rad amaterske radijske postaje može se zabraniti u svako doba:], [Po zahtjevu susjeda radioamatera], [Po zahtjevu susjeda koji trpi smetnje], [Po zahtjevu odgovorne osobe iz inspekcijske službe], [Privatnog taksi vozila koji trpi smetnje])
 #v(4pt)
@@ -823,7 +903,7 @@
 #v(4pt)
 #qp(3, "A", [Koja je uobičajena radioamaterska standardna brzina prijenosa poruka teleprinterskim vrstom rada (RTTY)?], [45,45 Bd], [50 Bd], [75 Bd], [200 Bd])
 #v(4pt)
-#qp(4, "A", [Smije li radioamater A razreda na frekvencijskom pojasu 135,7 do 137,8 kHz raditi telefonijom?], [Da], [Samo u natjecanju], [Ne], [Samo ako tu radi korespodent])
+#qp(4, "A", [Smije li radioamater A razreda na frekvencijskom pojasu 135,7 do 137,8 kHz raditi telefonijom?], [Da], [Samo u natjecanju], [Ne], [Samo ako tu radi korespondent])
 #v(4pt)
 #qp(5, "A", [Na kojem 30- metarskom frekventnom području smijemo raditi telefonijom?], [10140 kHz – 10150 kHz], [10100 kHz – 10040 kHz], [10100 kHz – 10150 kHz], [Na tom frekventnom pojasu nije dozvoljeno raditi telefonijom])
 #v(4pt)
@@ -860,11 +940,11 @@
 #columns(2, gutter: 9pt)[
 #qp(1, "A", [Pod amaterskom radijskom postajom podrazumijeva se:], [Svaka radijska postaja], [Prijamnik i odašiljač], [Radijska postaja koja radi u radiofrekvencijskom pojasu namijenjenom amaterskoj službi i amaterskoj satelitskoj službi], [Nema pravila])
 #v(4pt)
-#qp(2, "A", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na zrakoplovu svojoj pozivnoj oznaci može pridodati slijedeće:], [Oznaku „/Z“ za telegrafiju odnosno riječ „ZRAKOPLOV“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AVION“ za telefoniju], [Oznaku „/ZP“ za telegrafiju odnosno riječ „ZRAČNO PLOVILO“ za telefoniju], [Oznaku „/AM“ za telegrafiju odnosno riječ „AIR MOBILE“ za telefoniju])
+#qp(2, "A", [Ako radioamater privremeno radi s pokretnom amaterskom radijskom postajom na zrakoplovu svojoj pozivnoj oznaci može pridodati sljedeće:], [Oznaku „/Z“ za telegrafiju odnosno riječ „ZRAKOPLOV“ za telefoniju], [Oznaku „/A“ za telegrafiju odnosno riječ „AVION“ za telefoniju], [Oznaku „/ZP“ za telegrafiju odnosno riječ „ZRAČNO PLOVILO“ za telefoniju], [Oznaku „/AM“ za telegrafiju odnosno riječ „AIR MOBILE“ za telefoniju])
 #v(4pt)
 #qp(3, "A", [Vršna snaga ovojnice odašiljača za rad na 70 MHz za A razred ne smije prijeći vrijednost:], [1500 W], [250 W], [10 W], [150 W])
 #v(4pt)
-#qp(4, "A", [Vršna snaga ovojnice odašiljača za rad na 50 MHz za A razred ne smije prijeći vrijednost:], [100 W], [1500 W], [10 W], [250 W])
+#qp(4, "A", [Vršna snaga ovojnice odašiljača za rad na 50 MHz za A razred ne smije prijeći vrijednost: (Napomena NN 150/22: 50,0–50,5 MHz ima 500 W PEP, a 50,5–51,9 MHz ima 100 W PEP; stara HRS banka navodi 100 W.)], [100 W], [1500 W], [10 W], [250 W])
 #v(4pt)
 #qp(5, "A", [Vršna snaga ovojnice odašiljača za rad od 24.890 do 24.990 MHz za A razred ne smije prijeći vrijednost:], [1500 W], [1 W], [250 W], [10 W])
 #v(4pt)
@@ -878,9 +958,9 @@
 #v(4pt)
 #qp(10, "A", [Smanjenje sporednih emisija za odašiljače s frekvencijama nižom od 30 MHz koje su stavljene na uporabu nakon 01.01.2003. treba biti:], [43+ 10 log(P) ili 60 dBc, primjenjuje se veličina manje stroga], [43+ 10 log(PEP) ili 40 dBc, primjenjuje se veličina manje stroga], [43 + 10 log(PEP) ili 50 dBc, primjenjuje se veličina manje stroga], [43 + 10 log(PEP) ili 30 dBc, primjenjuje se veličina manje stroga])
 #v(4pt)
-#qp(11, "A", [Hrvatska regulatorna agencija za mrežne djelatnosti (HAKOM)], [Telegrafija s izravnim ispisom (A1B)], [Faksimil (A1C)], [Telefonija (A3E)], [Morzeova telegrafija (F2 A ili G2 A)])
+#qp(11, "A", [Pozivna oznaka amaterske relejne postaje uključuje se u vrstu emisije:], [Telegrafija s izravnim ispisom (A1B)], [Faksimil (A1C)], [Telefonija (A3E)], [Morzeova telegrafija (F2 A ili G2 A)])
 #v(4pt)
-#qp(12, "A", [Ako se ne postupi prema donesenom rješenju po izvršenom nadzoru, inspektor telekomunikacija može:], [Upozoriti vlasnika postaje], [Privremeno zabraniti rad postaje], [Narediti uklanjane nedostataka], [Izreći upravnu mjeru novčane kazne u visini do dvadeseterostruke prosječne plače u RH u proteklom tromjesečju])
+#qp(12, "A", [Ako se ne postupi prema donesenom rješenju po izvršenom nadzoru, inspektor telekomunikacija može:], [Upozoriti vlasnika postaje], [Privremeno zabraniti rad postaje], [Narediti uklanjanje nedostataka], [Izreći upravnu mjeru novčane kazne u visini do dvadeseterostruke prosječne plaće u RH u proteklom tromjesečju])
 #v(4pt)
 ]
 #pagebreak()
@@ -967,7 +1047,7 @@
 #v(4pt)
 #qp(40, "A", [Koja je uloga ispravljačkog filtra u ispravljaču?], [Filtar služi za uklanjanje napona brujanja iz istosmjernog napona], [Filtar stabilizira izlazni napon], [Filtar pretvara izmjenični napon u istosmjerni], [Filtar smanjuje mrežni napon])
 #v(4pt)
-#qp(41, "A", [Koji elementi sačinjavaju najjednostavniji stabilizator napona?], [Žičani otpornici], [Zener dioda i otpornik], [Greatzov most], [Tranzistori])
+#qp(41, "A", [Koji elementi sačinjavaju najjednostavniji stabilizator napona?], [Žičani otpornici], [Zener dioda i otpornik], [Graetzov most], [Tranzistori])
 #v(4pt)
 #qp(42, "A", [Koja je uloga naponske i strujne zaštite u ispravljaču?], [Zaštita osigurava konstantan izlazni napon], [Štite ispravljač i potrošač od prevelikog napona i struje], [Brinu se da napon i struja ne padnu ispod određene vrijednosti], [Zaštita služi za smanjenje mrežnog napona])
 #v(4pt)
@@ -1037,7 +1117,7 @@
 #v(4pt)
 #qp(75, "A", [Sklop na slici je:], [RF pojačalo], [AF pojačalo], [Miješalo], [MF pojačalo], slika: "slike_zbirka/A_teh_155.png")
 #v(4pt)
-#qp(76, "A", [Što nam pokazuje koeficijent iskorištenja izlaznog stupnja odašiljač (predajnika)?], [Pokazuje nam, kolika korisna snaga (RF signal) i kolika je snaga gubitka (zagrijavanje tranzistora ili elektronske cijevi)], [Pokazuje nam, kolika je izlazna snaga predajnika], [Pokazuje nam, kolika je izlazna impendanca predajnika], [Pokazuje nam kolika je pobuda izlaznog stupnja predajnika])
+#qp(76, "A", [Što nam pokazuje koeficijent iskorištenja izlaznog stupnja odašiljač (predajnika)?], [Pokazuje nam, kolika korisna snaga (RF signal) i kolika je snaga gubitka (zagrijavanje tranzistora ili elektronske cijevi)], [Pokazuje nam, kolika je izlazna snaga predajnika], [Pokazuje nam, kolika je izlazna impedanca predajnika], [Pokazuje nam kolika je pobuda izlaznog stupnja predajnika])
 #v(4pt)
 #qp(77, "A", [Što prikazuje slika?], [Jednostavni SSB odašiljač (predajnik)], [Jednostavni CW odašiljač (predajnik)], [Iskrište], [Jednostavni FM odašiljač (predajnik)], slika: "slike_zbirka/A_teh_161.png")
 #v(4pt)
@@ -1057,9 +1137,9 @@
 #v(4pt)
 #qp(85, "A", [Koja je širina snopa zračenja antene prikazane na slici?], [120 stupnjeva], [60 stupnjeva], [90 stupnjeva], [30 stupnjeva], slika: "slike_zbirka/A_teh_176.png")
 #v(4pt)
-#qp(86, "A", [Koji je odnos napred-nazad kod antene s slijedećim dijagramom zračenja?], [20 dB], [10 dB], [3 dB], [0 dB], slika: "slike_zbirka/A_teh_177.png")
+#qp(86, "A", [Koji je odnos naprijed-nazad kod antene s sljedećim dijagramom zračenja?], [20 dB], [10 dB], [3 dB], [0 dB], slika: "slike_zbirka/A_teh_177.png")
 #v(4pt)
-#qp(87, "A", [Koliko iznosi slabljenje bočnih snopova kod antene s slijedećim dijagramom zračenja?], [10 dB], [20 dB], [5 dB], [3 dB], slika: "slike_zbirka/A_teh_178.png")
+#qp(87, "A", [Koliko iznosi slabljenje bočnih snopova kod antene s sljedećim dijagramom zračenja?], [10 dB], [20 dB], [5 dB], [3 dB], slika: "slike_zbirka/A_teh_178.png")
 #v(4pt)
 #qp(88, "A", [S predajnika snage 15 W napajamo antenu s pojačanjem od 10 dB. Gubici u napojnom vodu iznose 3 dB. Kolika je efektivna izračena snaga?], [75 W], [150 W], [30 W], [15 W])
 #v(4pt)
@@ -1067,7 +1147,7 @@
 #v(4pt)
 #qp(90, "A", [Duljina strane quad radijatora i polarizacija su:], [λ/4 vertikalna], [λ/2 horizontalna], [λ/2 vertikalna], [λ/4 horizontalna], slika: "slike_zbirka/A_teh_186b.png")
 #v(4pt)
-#qp(91, "A", [Koji od navedenih spojnih vodova je najpogodniji za napajanje savijenog dipola?], [Koaksijalni vod impendace 50 Ω], [Koaksijalni vod impendance 75 Ω], [Dvožični simetričan vod impendance 300 Ω], [Dvožični simetrični vod impendance 600 Ω])
+#qp(91, "A", [Koji od navedenih spojnih vodova je najpogodniji za napajanje savijenog dipola?], [Koaksijalni vod impedance 50 Ω], [Koaksijalni vod impedance 75 Ω], [Dvožični simetričan vod impedance 300 Ω], [Dvožični simetrični vod impedance 600 Ω])
 #v(4pt)
 #qp(92, "A", [Koja od navedenih antena je širokopojasna?], [Dipol], [Yagi], [Logaritamsko-periodična antena], [GP antena])
 #v(4pt)
@@ -1075,9 +1155,9 @@
 #v(4pt)
 #qp(94, "A", [Koliki je brzina elektromagnetskog vala u vodu koji ima koeficijent skraćenja 0,5?], [300000 km/s], [200000 km/s], [150000 km/s], [15000 km/s])
 #v(4pt)
-#qp(95, "A", [Vod na slici ima impendancu Z. S kolikim opterećenjem R dobijemo raspore napona uzduž voda, kao što prikazuje slika?], [R=Z], [R=0], [R=∞], [R\>Z], slika: "slike_zbirka/A_teh_199.png")
+#qp(95, "A", [Vod na slici ima impedancu Z. S kolikim opterećenjem R dobijemo raspored napona uzduž voda, kao što prikazuje slika?], [R=Z], [R=0], [R=∞], [R\>Z], slika: "slike_zbirka/A_teh_199.png")
 #v(4pt)
-#qp(96, "A", [Zašto je interesantan vod dužine ¼ valne dužine?], [Vod je kratak i ima male gubitke], [Upotrebljava se kao transformator impendance], [Rezonantan je i zato bolje prenosi energiju], [To je najkraća duljina koju ima smisla upotrebljavati])
+#qp(96, "A", [Zašto je interesantan vod dužine ¼ valne dužine?], [Vod je kratak i ima male gubitke], [Upotrebljava se kao transformator impedance], [Rezonantan je i zato bolje prenosi energiju], [To je najkraća duljina koju ima smisla upotrebljavati])
 #v(4pt)
 #qp(97, "A", [Transformator s pomoću kojeg se prijenosni vod od 75 Ω prilagođava na antensku impedanciju od 300 Ω treba imati omjer transformacije:], [1: 1], [1: 4], [1: 5], [1: 2])
 #v(4pt)

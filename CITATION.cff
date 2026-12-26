@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Ako koristiš ili citiraš ovaj priručnik, molimo navedi sljedeće podatke."
 title: "Radioamaterski ispit: vizualni vodič (Hrvatska, 9A — P i A razred)"
 type: book
-version: "1.2.0"
+version: "2.0.0"
 doi: "10.5281/zenodo.25639855"
-date-released: "2026-12-25"
+date-released: "2026-12-26"
 license: CC-BY-4.0
 repository-code: "https://github.com/dodozg/radioamaterski-ispit-vodic"
 url: "https://github.com/dodozg/radioamaterski-ispit-vodic"
@@ -23,6 +23,6 @@ keywords:
 abstract: >-
   Vizualni priručnik za pripremu hrvatskog radioamaterskog ispita (P i A razred)
   usklađen s Pravilnikom o amaterskim radijskim komunikacijama (NN 150/22),
-  CEPT preporukom T/R 61-02 i ERC izvješćem ERC Report 32. Sadrži 59 A4 stranica
+  CEPT preporukom T/R 61-02 i ERC izvješćem ERC Report 32. Sadrži 63 A4 stranice
   s čistim vektorskim SVG shemama, 100 službeno usklađenih ispitnih pitanja i
-  16 referentnih kartica za ispis.
+  16 referentnih A6 kartica (105 × 148 mm) za ispis.

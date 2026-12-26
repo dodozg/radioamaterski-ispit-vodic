@@ -239,3 +239,83 @@
     Kod digitalnih veza (*FT8, RTTY*) odašiljač se *puno brže grije* nego kod SSB govora jer nema prirodnih stanki između riječi — pazi na hlađenje i ne pregrijavaj izlazni stupanj!
   ]
 )
+
+#pagebreak()
+
+// =========================================================================
+// TEMA 3.7: PLL I DDS SINTEZA FREKVENCIJE (A RAZRED)
+// =========================================================================
+#zaglavlje-teme(
+  poglavlje: "Poglavlje 3 · Modulacija i odašiljač",
+  naslov: "PLL i DDS sinteza frekvencije",
+  razred: "A",
+  uvod: [
+    Stari analogni VFO oscilatori „plivali” su s temperaturom, a kristalni oscilator radi samo na jednoj frekvenciji. Suvremene radiopostaje spajaju *stabilnost kristala* i *slobodu ugađanja* pomoću *PLL petlje* i *DDS sintesajzera*.
+  ]
+)
+
+#vizualni-okvir(naslov: "Blok-shema fazno zaključane petlje (PLL) i izravne digitalne sinteze (DDS)")[
+  #image("../slike/pll_dds.svg", width: 100%)
+]
+
+#v(8pt)
+
+#okvir-primjer(naslov: "Izračun izlazne frekvencije PLL sintesajzera")[
+  Referentni kristalni oscilator daje korak *$f_"ref" = 12","5 "kHz"$* ($0","0125 "MHz"$). Na koju vrijednost procesor postavlja programabilni djelitelj *$N$* da VCO daje točno *$145","500 "MHz"$*?
+  #v(2pt)
+  $ N = f_"iz" / f_"ref" = (145","500 "MHz") / (0","0125 "MHz") = bold(11\,640) $
+  *(Kad okreneš gumb za jedan kanal više, $N$ se poveća za $1$ → frekvencija skoči za točno $+12","5 "kHz"$!)*
+]
+
+#v(8pt)
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 12pt,
+  okvir-zapamti[
+    U *PLL-u* fazni detektor stalno uspoređuje $f_"iz" / N$ s kristalnim $f_"ref"$, pa preko LPF-a i *varikap diode* u VCO-u drži frekvenciju zaključanom. *DDS* gradi sinus izravno iz tablice (LUT) + DAC-a s korakom manjim od *$1 "Hz"$*.
+  ],
+  okvir-zamka[
+    Ako PLL izgubi zaključavanje (*unlock*) ili ima loš LPF, nastaje *fazni šum* i neželjene sporedne emisije! U *FM* odašiljaču govor se često dovodi izravno na *VCO* unutar PLL petlje.
+  ]
+)
+
+#pagebreak()
+
+// =========================================================================
+// TEMA 3.8: OSNOVE DSP-a: ADC, DAC I NYQUIST (A RAZRED)
+// =========================================================================
+#zaglavlje-teme(
+  poglavlje: "Poglavlje 3 · Modulacija i odašiljač",
+  naslov: "Osnove DSP-a: ADC, DAC i Nyquistov teorem",
+  razred: "A",
+  uvod: [
+    U modernim *SDR* (Software Defined Radio) postajama većinu posla koji su nekad radile zavojnice i kristalni filtri danas radi računalo — *digitalna obrada signala (DSP)*. Da bi radio mogao računati sa signalom, najprije ga mora pretvoriti u niz brojeva pomoću *ADC-a*.
+  ]
+)
+
+#vizualni-okvir(naslov: "DSP/SDR lanac (Anti-aliasing → ADC → DSP → DAC) te Nyquistov teorem i aliasing")[
+  #image("../slike/dsp_osnove.svg", width: 100%)
+]
+
+#v(8pt)
+
+#okvir-primjer(naslov: "Kolika mora biti minimalna frekvencija uzorkovanja (Nyquist)?")[
+  Prema *Nyquistovu teoremu*, frekvencija uzorkovanja *$f_s$* mora biti najmanje *dvostruko veća* od najviše frekvencije u signalu (*$f_s >= 2 dot f_"max"$*):
+  #v(2pt)
+  - Za *govorni NF signal* do $f_"max" = 3","5 "kHz"$ → potrebno je najmanje $f_s >= 2 dot 3","5 = bold(7 "kHz")$ *(u praksi $8$–$48 "kHz"$ radi lakšeg filtriranja)*.
+  - Za *izravno uzorkovanje cijelog KV spektra* ($0$–$30 "MHz"$ u SDR-u) → ADC mora raditi na najmanje *$f_s > 60 "MHz"$* (npr. $122","88 "MHz"$)!
+]
+
+#v(8pt)
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 12pt,
+  okvir-zapamti[
+    *ADC* pretvara analogni signal u digitalne brojeve (*uzorkovanje* u vremenu + *kvantizacija* po amplitudi). *FFT* prikazuje spektar (slap/waterfall), *FIR/IIR* su digitalni filtri, a *DAC + LPF* vraćaju analogni zvuk.
+  ],
+  okvir-zamka[
+    Ako u ADC uđe frekvencija *viša od $f_s / 2$*, nastaje *aliasing* — lažni signal na pogrešnoj frekvenciji koji se više ne može ukloniti softverom! Zato *anti-aliasing LPF* mora stajati *prije ADC-a*.
+  ]
+)

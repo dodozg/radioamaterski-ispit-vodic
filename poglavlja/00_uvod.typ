@@ -19,26 +19,26 @@
 
 #table(
   columns: (20%, 66%, 14%),
-  inset: 7.5pt,
+  inset: 6.5pt,
   stroke: 0.5pt + c-border,
   fill: (_, y) => if y == 0 { c-tekst } else if calc.odd(y) { c-bg } else { white },
   text(fill: white, weight: "bold")[Poglavlje],
   text(fill: white, weight: "bold")[Teme unutar poglavlja],
   text(fill: white, weight: "bold")[Str.],
 
-  [*Uvod*], [Kazalo, Kako učiti iz knjige (3 staze), P razred vs. A razred (NN 150/22)], [*2 – 4*],
-  [*Poglavlje 1*], [*Struja bez tajni:* Napon/struja/otpor, Ohmov zakon, Snaga, Serijski i paralelni spoj, DC/AC sinusoida, Izvori napajanja i baterije], [*5 – 10*],
-  [*Poglavlje 2*], [*Komponente:* Kondenzator, Zavojnica i transformator, Reaktancija (A), Dioda i ispravljanje, Tranzistor, Titrajni krug, Filtri], [*11 – 17*],
-  [*Poglavlje 3*], [*Modulacija i odašiljač:* Decibeli (A), CW/SSB/AM/FM spektar, CW/FM odašiljač, SSB odašiljač (A), Harmonici i splatter, Digitalni rad], [*18 – 23*],
-  [*Poglavlje 4*], [*Prijamnik:* Superheterodin (1→7), Mješač i zrcalna frekvencija (A), Demodulatori, Osjetljivost/selektivnost, AGC i squelch], [*24 – 28*],
-  [*Poglavlje 5*], [*Antene i širenje valova:* Valna duljina, Poluvalni dipol, GP i Yagi, Napojni vodovi i balun, SWR i ATU, Polarizacija, Ionosfera, Repetitori], [*29 – 36*],
-  [*Poglavlje 6*], [*Mjerenja, smetnje i sigurnost:* Instrumenti, TVI/BCI po redu, Električna sigurnost, Munja i uzemljenje, RF zračenje, Rad na terenu], [*37 – 42*],
-  [*Poglavlje 7*], [*Propisi i prva veza:* ITU/CEPT/HAKOM/HRS, Bandplan i snage, 9A pozivne oznake, Fonetska abeceda, RST i Q-kodovi, Tijek QSO-a, Log/UTC/MAYDAY], [*43 – 49*],
-  [*Dodatak A*], [*Službena provjera znanja:* 100 ispitnih pitanja s objašnjenjima + simulacija ispita (P i A razred) prema službenim ispitnim pitanjima], [*50 – 55*],
-  [*Dodatak B*], [*Kartice za radiopostaju:* 16 referentnih A6 kartica spremnih za ispis i izrezivanje (formule, abeceda, Q-kodovi, kanali, sigurnost)], [*56 – 59*],
+  [*Uvod*], [Kazalo, Kako učiti (3 staze), Karta jedne radioveze, P vs. A razred (NN 150/22)], [*2 – 5*],
+  [*Poglavlje 1*], [*Struja bez tajni:* Napon/struja/otpor, Ohmov zakon, Snaga, Serijski i paralelni spoj, DC/AC sinusoida, Izvori napajanja i baterije], [*6 – 11*],
+  [*Poglavlje 2*], [*Komponente:* Kondenzator, Zavojnica i transformator, Reaktancija (A), Dioda, Tranzistor, Titrajni krug, Filtri, Elektronska cijev (A)], [*12 – 19*],
+  [*Poglavlje 3*], [*Modulacija i odašiljač:* Decibeli (A), CW/SSB/AM/FM, CW/FM TX, SSB TX (A), Harmonici, Digitalni rad, PLL/DDS (A), Osnove DSP-a (A)], [*20 – 27*],
+  [*Poglavlje 4*], [*Prijamnik:* Superheterodin (1→7), Mješač i zrcalna frekvencija (A), Demodulatori, Osjetljivost/selektivnost, AGC i squelch], [*28 – 32*],
+  [*Poglavlje 5*], [*Antene i širenje valova:* Valna duljina, Poluvalni dipol, GP i Yagi, Napojni vodovi i balun, SWR i ATU, Polarizacija, Ionosfera, Repetitori], [*33 – 40*],
+  [*Poglavlje 6*], [*Mjerenja, smetnje i sigurnost:* Instrumenti, TVI/BCI po redu, Električna sigurnost, Munja i uzemljenje, RF zračenje, Rad na terenu], [*41 – 46*],
+  [*Poglavlje 7*], [*Propisi i prva veza:* ITU/CEPT/HAKOM/HRS, Bandplan i snage, 9A pozivne oznake, Fonetska abeceda, RST i Q-kodovi, Tijek QSO-a, Log/UTC/MAYDAY], [*47 – 53*],
+  [*Dodatak A*], [*Službena provjera znanja:* 100 ispitnih pitanja s objašnjenjima + simulacija ispita (P i A razred) prema službenim ispitnim pitanjima], [*54 – 59*],
+  [*Dodatak B*], [*Kartice za radiopostaju:* 16 referentnih kartica u točnom A6 formatu (105 × 148 mm) — ispiši na 100 % bez smanjivanja i izreži], [*60 – 63*],
 )
 
-#v(6pt)
+#v(5pt)
 
 #okvir-zapamti[
   *Službeni ispit u RH (HRS / HAKOM 2026.):* tri cjeline — *(a) Tehnički sadržaj*, *(b) Propisi* i *(c) Operativna pravila*. *P razred:* 60 pitanja (20+20+20), 3×30 min, prolaz *≥ 60% iz svakog područja*, *besplatno (0 €)*. *A razred:* 80 pitanja (40+20+20), 45+30+30 min, prolaz *≥ 70% iz svakog područja*, naknada *30 €* (popravni *11 €*; −30% za HRVI i osobe s invaliditetom). Maloljetnici (< 18 g.) prilažu odobrenje roditelja; kod pada ponovno se rješavaju sva tri područja (najranije nakon 2 mj.).
@@ -47,7 +47,7 @@
 #v(6pt)
 #block(width: 100%, fill: c-bg, stroke: 0.5pt + c-border, radius: 4pt, inset: (x: 8pt, y: 5pt))[
   #set text(size: 7.5pt, fill: c-muted)
-  *Impresum:* Autor i urednik: *Domagoj Zoričić* · Izdanje 2027. · Priprema i prijelom: Typst + SVG (uz podršku AI alata) · Izvori: Pravilnik NN 150/22, HRS, HAKOM · Licenca: *CC BY 4.0* · DOI: `10.5281/zenodo.25639855`.
+  *Impresum:* Autor i urednik: *Domagoj Zoričić* (u suradnji s Google Antigravity / Gemini) · Izdanje *v2.0.0* (2026./2027.) · Priprema i prijelom: Typst + SVG · Izvori: Pravilnik NN 150/22, HRS, HAKOM · Licenca: *CC BY 4.0* · DOI: `10.5281/zenodo.25639855`.
 ]
 
 #pagebreak()
@@ -91,7 +91,36 @@
 
 #pagebreak()
 
-// --- STRANICA 4: P RAZRED VS. A RAZRED ---
+// --- STRANICA 4: KARTA JEDNE RADIOVEZE ---
+#zaglavlje-teme(
+  poglavlje: "Uvod · Velika slika",
+  naslov: "Karta jedne radioveze: od mikrofona do zvučnika",
+  razred: "P + A",
+  uvod: [
+    Prije nego što zaroniš u formule i komponente, pogledaj cijelo putovanje radijskog signala na jednoj karti. Svaki sklop na crtežu odgovara točno jednom poglavlju ove knjige — kad god učiš novu temu, vrati se ovamo i vidi gdje se uklapa!
+  ]
+)
+
+#vizualni-okvir(naslov: "Cijeli put signala od Operatora A kroz prostor do Operatora B")[
+  #image("../slike/karta_radioveze.svg", width: 100%)
+]
+
+#v(8pt)
+
+#grid(
+  columns: (1fr, 1fr),
+  gutter: 12pt,
+  okvir-zapamti[
+    *Zašto ova karta štedi vrijeme:* radioamaterska tehnika nije skup nepovezanih definicija. *Odašiljač* utiskuje tvoj glas na visokofrekvencijski nosilac, *antena* ga pretvara u elektromagnetski val, a *prijamnik* na drugoj strani svijeta radi točno obrnuto!
+  ],
+  okvir-zamka[
+    Veza je uspješna tek kad rade *sve karike lanca*: savršen odašiljač ne vrijedi bez usklađene antene (nizak SWR), dobrog širenja valova i poštovanja pravila rada u eteru!
+  ]
+)
+
+#pagebreak()
+
+// --- STRANICA 5: P RAZRED VS. A RAZRED ---
 #zaglavlje-teme(
   poglavlje: "Uvod · Propisi u Hrvatskoj",
   naslov: "P razred i A razred na jednom mjestu",

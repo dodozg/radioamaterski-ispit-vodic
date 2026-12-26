@@ -53,41 +53,54 @@
   <text x="197" y="241" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="13" font-weight="bold" fill="#D97706">f₀ = 1 / (2 · π · √(L · C))</text>
   <text x="197" y="259" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" fill="#0F172A">Veći L ili C → NIŽA f₀    ·    Manji L ili C → VIŠA f₀</text>
 
-  <!-- DESNI PANEL: KRIVULJA REZONANCIJE -->
+  <!-- DESNI PANEL: KRIVULJA REZONANCIJE I POMAK S 2×C -->
   <rect x="400" y="6" width="374" height="273" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
-  <text x="416" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. KRIVULJA REZONANCIJE I ŠIRINA POJASA (B)</text>
+  <text x="416" y="28" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#D97706">2. REZONANCIJA, ŠIRINA POJASA (B) I POMAK C</text>
 
   <!-- Osi -->
-  <line x1="440" y1="224" x2="440" y2="54" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
-  <line x1="432" y1="216" x2="752" y2="216" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
-  <text x="434" y="65" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#0F172A">Odziv</text>
-  <text x="738" y="236" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="bold" fill="#0F172A">f [Hz]</text>
+  <line x1="436" y1="224" x2="436" y2="50" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <line x1="428" y1="216" x2="756" y2="216" stroke="#64748B" stroke-width="1.8" marker-end="url(#arr-g)"/>
+  <text x="430" y="62" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0F172A">Odziv</text>
+  <text x="742" y="236" font-family="Inter, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#0F172A">f [Hz]</text>
+
+  <!-- Pomaknuta krivulja (2× C = 200 pF → niža frekvencija, vrh ULJEVO) -->
+  <path d="M 446,215 Q 486,211 504,138 Q 524,58 544,138 Q 562,211 604,215" fill="none" stroke="#D97706" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <circle cx="524" cy="98" r="4" fill="#D97706"/>
+  <line x1="524" y1="102" x2="524" y2="216" stroke="#D97706" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <text x="524" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.5" font-weight="bold" fill="#D97706">0,71·f₀</text>
+  <text x="454" y="84" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#D97706">200 pF (2×C)</text>
+  <text x="454" y="96" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">vrh ide ulijevo</text>
+
+  <!-- Strelica pomaka u lijevo -->
+  <line x1="628" y1="68" x2="536" y2="68" stroke="#D97706" stroke-width="2"/>
+  <polygon points="536,68 544,64 544,72" fill="#D97706"/>
+  <text x="582" y="61" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="bold" fill="#D97706">C: 100→200 pF</text>
 
   <!-- Široka krivulja (nizak Q) -->
-  <path d="M 454,214 Q 520,206 552,158 Q 588,108 624,158 Q 656,206 728,214" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5,3"/>
-  <text x="676" y="152" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#64748B">Nizak Q</text>
-  <text x="676" y="164" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#64748B">(široki pojas)</text>
+  <path d="M 520,214 Q 584,205 610,162 Q 640,122 670,162 Q 696,205 744,214" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="698" y="168" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="bold" fill="#64748B">Nizak Q</text>
+  <text x="698" y="180" font-family="Inter, Arial, sans-serif" font-size="8.1" fill="#64748B">(široki)</text>
 
-  <!-- Uska krivulja (visok Q) -->
-  <path d="M 468,215 Q 548,212 566,138 Q 588,52 610,138 Q 628,212 708,215" fill="none" stroke="#0B5394" stroke-width="3"/>
-  <text x="626" y="84" font-family="Inter, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#0B5394">Visok Q</text>
-  <text x="626" y="96" font-family="Inter, Arial, sans-serif" font-size="8.4" fill="#64748B">(uska selektivnost)</text>
+  <!-- Uska krivulja (visok Q, C = 100 pF) -->
+  <path d="M 550,215 Q 604,211 620,138 Q 640,52 660,138 Q 676,211 730,215" fill="none" stroke="#0B5394" stroke-width="3"/>
+  <text x="670" y="84" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#0B5394">100 pF</text>
+  <text x="670" y="96" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0B5394">Visok Q</text>
 
   <!-- Vrh f0 -->
-  <circle cx="588" cy="95" r="4.5" fill="#D97706"/>
-  <line x1="588" y1="99" x2="588" y2="216" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <text x="588" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="bold" fill="#D97706">f₀</text>
+  <circle cx="640" cy="95" r="4.5" fill="#0B5394"/>
+  <line x1="640" y1="99" x2="640" y2="216" stroke="#0B5394" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text x="640" y="236" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="bold" fill="#0B5394">f₀</text>
 
   <!-- -3 dB razina i širina pojasa B -->
-  <line x1="557" y1="138" x2="619" y2="138" stroke="#15803D" stroke-width="2"/>
-  <circle cx="557" cy="138" r="3" fill="#15803D"/>
-  <circle cx="619" cy="138" r="3" fill="#15803D"/>
-  <text x="550" y="135" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="8.6" font-weight="bold" fill="#15803D">0,707 (−3 dB)</text>
-  <line x1="557" y1="142" x2="557" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
-  <line x1="619" y1="142" x2="619" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
-  <text x="588" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#15803D">B</text>
+  <line x1="613" y1="138" x2="667" y2="138" stroke="#15803D" stroke-width="2"/>
+  <circle cx="613" cy="138" r="3" fill="#15803D"/>
+  <circle cx="667" cy="138" r="3" fill="#15803D"/>
+  <text x="674" y="141" font-family="JetBrains Mono, monospace" font-size="8.4" font-weight="bold" fill="#15803D">−3 dB</text>
+  <line x1="613" y1="142" x2="613" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
+  <line x1="667" y1="142" x2="667" y2="216" stroke="#15803D" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="640" y="156" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9.8" font-weight="bold" fill="#15803D">B</text>
 
   <!-- Formula faktora dobrote Q -->
   <rect x="416" y="244" width="342" height="26" rx="5" fill="#F0FDF4" stroke="#86EFAC"/>
-  <text x="587" y="261" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10.2" font-weight="bold" fill="#15803D">Q = f₀ / B   (faktor dobrote: veći Q → uži filtar)</text>
+  <text x="587" y="261" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="bold" fill="#15803D">Q = f₀ / B  (veći Q → uži filtar · 2×C → f₀ / √2)</text>
 </svg>

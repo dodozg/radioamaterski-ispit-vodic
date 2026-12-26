@@ -109,7 +109,7 @@
   columns: (1fr, 1fr),
   gutter: 12pt,
   okvir-zapamti[
-    Zaštitna *FID/RCD sklopka ($30 "mA"$)* spasit će ti život ako neispravan uređaj dovede mrežni napon na metalno kućište ili ako slučajno dodirneš fazu.
+    Zaštitna *FID/RCD sklopka ($30 "mA"$)* značajno smanjuje rizik pri dodiru faze prema zemlji ili metalnom kućištu, *ali NE štiti* ako istodobno dodirneš *fazu i nulu* (tada struja kroz tijelo izgleda kao normalno trošilo).
   ],
   okvir-zamka[
     Nikad ne pretpostavljaj da je uređaj siguran čim pritisneš gumb *POWER OFF*! Veliki *elektrolitski kondenzatori* u ispravljačima i linearnim pojačalima mogu zadržati smrtonosan napon ako otpornik za pražnjenje (bleeder) ne radi.
