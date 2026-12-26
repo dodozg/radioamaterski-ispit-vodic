@@ -34,10 +34,22 @@
   <rect x="528" y="6" width="246" height="246" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
   <text x="651" y="27" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="bold" fill="#B91C1C">3. OMMETAR (BEZ NAPONA!)</text>
   <rect x="568" y="66" width="166" height="106" rx="6" fill="#FEF2F2" stroke="#FECACA"/>
-  <circle cx="651" cy="108" r="22" fill="white" stroke="#B91C1C" stroke-width="2.2"/>
-  <text x="651" y="114" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="bold" fill="#B91C1C">Ω</text>
-  <text x="651" y="150" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B91C1C">ISKLJUČI NAPAJANJE!</text>
+  <!-- Izdvojeni otpornik R (bez izvora) -->
+  <line x1="594" y1="88" x2="630" y2="88" stroke="#0F172A" stroke-width="2"/>
+  <rect x="630" y="78" width="42" height="20" fill="white" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="651" y="92" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" font-weight="bold" fill="#0F172A">R</text>
+  <line x1="672" y1="88" x2="708" y2="88" stroke="#0F172A" stroke-width="2"/>
+  <!-- Otvorene stezaljke (odvojeno od kruga) -->
+  <circle cx="592" cy="88" r="3" fill="white" stroke="#B91C1C" stroke-width="1.5"/>
+  <circle cx="710" cy="88" r="3" fill="white" stroke="#B91C1C" stroke-width="1.5"/>
+  <!-- Ommetar spojen izravno na krajeve R -->
+  <line x1="612" y1="88" x2="612" y2="132" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="690" y1="88" x2="690" y2="132" stroke="#B91C1C" stroke-width="2"/>
+  <line x1="612" y1="132" x2="690" y2="132" stroke="#B91C1C" stroke-width="2"/>
+  <circle cx="651" cy="132" r="17" fill="white" stroke="#B91C1C" stroke-width="2.2"/>
+  <text x="651" y="137" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B91C1C">Ω</text>
+  <text x="651" y="164" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="7.8" font-weight="bold" fill="#B91C1C">IZDVOJI ELEMENT · ISKLJUČI NAPON!</text>
   <rect x="544" y="186" width="214" height="52" rx="6" fill="#F0FDF4" stroke="#86EFAC"/>
-  <text x="651" y="206" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Umjetna antena (50 Ω)</text>
-  <text x="651" y="222" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Za testiranje TX bez smetnji u eteru</text>
+  <text x="651" y="206" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#15803D">Spaja se na krajeve bez napona</text>
+  <text x="651" y="222" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.2" fill="#0F172A">Instrument sam šalje malu mjernu struju</text>
 </svg>
